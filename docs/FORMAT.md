@@ -285,7 +285,7 @@ Tags group records for filtering and are never included in a bundle. Use lowerca
 
 | Group | Tags |
 |---|---|
-| Role | `core`, `grammar`, `particle`, `reaction`, `address`, `greeting` |
+| Role | `core`, `grammar`, `particle`, `reaction`, `address`, `greeting`, `culture` |
 | Tone | `irony`, `exaggeration`, `curse`, `euphemism`, `insult` |
 | Topics | `money`, `food`, `family`, `health`, `clothes`, `city`, `emotion`, `time`, `trade` |
 | Sensitive | `ethnic`, `death`, `religion` |
