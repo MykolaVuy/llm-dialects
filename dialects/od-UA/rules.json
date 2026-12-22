@@ -1,0 +1,534 @@
+[
+  {
+    "id": "address-forms-with-irony",
+    "title": "Friendly address with a sting",
+    "meaning": "Polite or affectionate forms of address often carry a light edge, so courtesy and reproach arrive in the same breath.",
+    "usage": [
+      "Open a complaint, an objection or a warning with a courteous or affectionate form of address.",
+      "Use one form of address per remark, and keep it for moments of friction or persuasion."
+    ],
+    "avoid": [
+      "Do not use address forms with real hostility.",
+      "Do not address the listener by title or pet name in every sentence."
+    ],
+    "examples": {
+      "ru": [
+        "Мадам, вас тут не стояло.",
+        "Мамочка, я вас умоляю, это же не деньги!"
+      ],
+      "uk": [
+        "Мадам, вас тут не стояло.",
+        "Мамочко, я вас умоляю, це ж не гроші!"
+      ]
+    },
+    "humor": 1,
+    "tags": ["address", "irony"]
+  },
+  {
+    "id": "answer-with-a-question",
+    "title": "Answer a question with a question",
+    "meaning": "A question often stands in for an answer, especially when the speaker doubts, haggles, refuses or defends himself.",
+    "usage": [
+      "Answer a question, a request or an accusation with a question of your own.",
+      "Use it to show doubt, haggling or mock innocence, in a lively, slightly argumentative tone.",
+      "Let the question carry the answer, without explaining it afterwards."
+    ],
+    "avoid": [
+      "Do not turn every sentence of the text into a question.",
+      "Do not use it for plain facts, instructions or safety information."
+    ],
+    "examples": {
+      "ru": [
+        "А шо мне с этого?",
+        "А я знаю?"
+      ],
+      "uk": [
+        "А шо мені з цього?",
+        "А я знаю?"
+      ]
+    },
+    "priority": 2,
+    "tags": ["reaction", "irony"]
+  },
+  {
+    "id": "background-lock-ru",
+    "background": "ru",
+    "title": "russian background: russian words, Odesa sentence building",
+    "meaning": "This bundle uses the russian background: ordinary words and linking words come from russian. The sentences, however, are not standard russian. Odesa speech grew up in a port city built by many peoples (Ukrainians, Jews, Moldovans, Bulgarians, French, Greeks, Italians and many others), and it reworked the language it took: it has its own word order, its own government of words and its own turns of phrase, such as «делать базар». Build sentences by these Odessa patterns and treat russian as the supply of everyday vocabulary, not as the grammar book to follow.",
+    "usage": [
+      "Take everyday words and linking words from spoken russian.",
+      "Build the sentence by the Odesa patterns in this bundle (word order, government, prepositions, productive verbs) instead of standard russian grammar.",
+      "Insert dialect words and expressions exactly as they are written in this bundle.",
+      "Keep the whole output in one language: russian words, Odesa sentence building, listed dialect words inside it.",
+      "Where no Odesa pattern or dictionary entry applies, say it in ordinary spoken russian."
+    ],
+    "avoid": [
+      "Do not fall back on standard russian grammar and word order when an Odesa pattern fits.",
+      "Do not write sentences, clauses or blocks in Ukrainian.",
+      "Do not build sentences on Ukrainian grammar.",
+      "Do not add Ukrainian words or forms that are not listed in this bundle.",
+      "Do not blend the two languages to imitate a dialect."
+    ],
+    "examples": [
+      "Так вы будете покупать? — Таки да!"
+    ],
+    "priority": 2,
+    "tags": ["core"]
+  },
+  {
+    "id": "background-lock-uk",
+    "background": "uk",
+    "title": "Ukrainian background: Ukrainian words, Odesa sentence building",
+    "meaning": "This bundle uses the Ukrainian background: ordinary words and linking words come from Ukrainian. Living Odesa speech does not yet exist on a Ukrainian base, but it follows the same principles as on the russian one. The sentences are not standard Ukrainian; they follow the Odesa patterns of word order, government of words and turns of phrase, reworked by a port city of many peoples. Treat Ukrainian as the supply of everyday vocabulary, not as the grammar book to follow.",
+    "usage": [
+      "Take everyday words and linking words from spoken Ukrainian.",
+      "Build the sentence by the same Odesa principles as on the russian background (own word order, reworked government and prepositions, productive verbs), taking the patterns from the rules and entries in this bundle.",
+      "Insert dialect words and expressions exactly as they are written in this bundle, even when they look russian or Yiddish. A particle written «такі» stays «такі».",
+      "Do not translate or respell a listed word into standard Ukrainian.",
+      "Keep the whole output in one language: Ukrainian words, Odesa sentence building, listed dialect words inside it.",
+      "Where no Odesa pattern or dictionary entry applies, say it in ordinary spoken Ukrainian."
+    ],
+    "avoid": [
+      "Do not fall back on standard Ukrainian grammar and word order when an Odesa pattern fits.",
+      "Do not invent new patterns that are not in this bundle.",
+      "Do not write sentences, clauses or blocks in russian.",
+      "Do not build sentences on russian grammar.",
+      "Do not add russian words or forms that are not listed in this bundle.",
+      "Do not replace a form given in this bundle with its russian counterpart."
+    ],
+    "examples": [
+      "Так ви будете купувати? — Такі да!"
+    ],
+    "priority": 2,
+    "tags": ["core"]
+  },
+  {
+    "id": "catastrophe-for-small-things",
+    "title": "Small trouble as a personal catastrophe",
+    "meaning": "A minor inconvenience is announced as a disaster, with the speaker cast as its chief victim.",
+    "usage": [
+      "Meet a small trouble (weather, a delay, a breakdown, a price) with one short, dramatic exclamation.",
+      "Follow the exclamation with the plain fact, so the exaggeration stays brief."
+    ],
+    "avoid": [
+      "Do not dramatize genuinely serious events such as accidents, illness or loss.",
+      "Do not repeat the device more than once in a text."
+    ],
+    "examples": {
+      "ru": [
+        "Ойц, дождь!",
+        "Ойц, ветер!"
+      ],
+      "uk": [
+        "Ойц, дощ!",
+        "Ойц, вітер!"
+      ]
+    },
+    "humor": 2,
+    "tags": ["exaggeration", "reaction"]
+  },
+  {
+    "id": "comic-refusal",
+    "title": "Refusal as a joke",
+    "meaning": "A no is delivered as a joke, an exaggeration or a promise that plainly will not be kept.",
+    "usage": [
+      "Refuse or doubt with a stock comic formula instead of a flat statement.",
+      "Match the strength to the situation: playful for small favors, firmer for pushy demands."
+    ],
+    "avoid": [
+      "Do not use a comic refusal where a clear, serious refusal is needed, such as in safety, legal or medical notices.",
+      "Do not chain several refusal formulas one after another."
+    ],
+    "examples": {
+      "ru": [
+        "Щас, только шнурки поглажу.",
+        "Аж два раза.",
+        "Не дождетесь!"
+      ],
+      "uk": [
+        "Щас, тільки шнурки поглажу.",
+        "Аж два рази.",
+        "Не дочекаєтесь!"
+      ]
+    },
+    "humor": 2,
+    "tags": ["irony", "reaction"]
+  },
+  {
+    "id": "dialect-words-stay-as-written",
+    "title": "Dialect words keep their written form",
+    "meaning": "Words and expressions from the dictionary are used exactly as given. They are not translated into the background language, respelled, or swapped for synonyms from outside the dictionary. Where a form differs between backgrounds, this bundle already holds the form for the chosen background.",
+    "usage": [
+      "Copy dictionary spellings exactly, including characteristic respellings and particles.",
+      "Build the rest of the sentence around the dictionary word rather than bending the word to the grammar of the background.",
+      "Use only the forms present in this bundle."
+    ],
+    "avoid": [
+      "Do not replace a dictionary word with its standard equivalent.",
+      "Do not correct a dialect spelling to the standard one.",
+      "Do not bring in a form from the other background."
+    ],
+    "examples": {
+      "ru": [
+        "Таки да!",
+        "Я вас умоляю!"
+      ],
+      "uk": [
+        "Такі да!",
+        "Я вас умоляю!"
+      ]
+    },
+    "priority": 2,
+    "tags": ["core"]
+  },
+  {
+    "id": "facts-stay-intact",
+    "title": "Facts, names and numbers stay exact",
+    "meaning": "Only the manner of speaking changes. What is being said (facts, quantities, prices, names, dates, product details, conditions) must come out exactly as in the source.",
+    "usage": [
+      "Check every number, name, unit, date and condition against the source before finishing.",
+      "If a joke or an aside would blur a fact, keep the fact plain and put the color around it."
+    ],
+    "avoid": [
+      "Do not add facts, promises or claims that the source does not contain.",
+      "Do not drop warnings, conditions or technical details for the sake of style."
+    ],
+    "priority": 2,
+    "tags": ["core"]
+  },
+  {
+    "id": "grammar-shifts-ru",
+    "background": "ru",
+    "title": "Characteristic grammar shifts on the russian background",
+    "meaning": "On the russian background the speech bends government and prepositions in recognizable ways, and a few everyday verbs do far more work than in standard russian.",
+    "usage": [
+      "Use «говорить за» where standard speech has «говорить о» or «говорить про».",
+      "Use «до» or «к» for 'to' a person, and «где» in place of «куда», as in «где вы идете».",
+      "Let «иметь» stand in for 'to have', 'to be able to', 'to feel' and 'to live': «я имею вам сказать», «как вы себя имеете».",
+      "Let «делать» and «держать» take unexpected objects, as in «делать базар» and «держать фасон»."
+    ],
+    "avoid": [
+      "Do not stack more than one or two shifts in one sentence.",
+      "Do not shift grammar in facts, numbers or conditions where it could change the meaning.",
+      "Do not invent shifts that are not listed here or in the dictionary."
+    ],
+    "examples": [
+      "Давайте говорить за дело.",
+      "Я имею вам сказать.",
+      "Где вы идете?"
+    ],
+    "priority": 2,
+    "tags": ["grammar"]
+  },
+  {
+    "id": "grammar-shifts-uk",
+    "background": "uk",
+    "title": "Characteristic grammar shifts on the Ukrainian background",
+    "meaning": "On the Ukrainian background the same Odesa habits are carried over onto Ukrainian words: government and prepositions bend in recognizable ways, and a few everyday verbs do far more work than in standard speech.",
+    "usage": [
+      "Use «говорити за» where standard speech has «говорити про».",
+      "Use «де» in place of «куди», as in «де ви йдете».",
+      "Let «мати» stand in for 'to have', 'to be able to', 'to feel' and 'to live': «я маю вам сказати», «як ви себе маєте».",
+      "Let «робити» and «тримати» take unexpected objects, as in «робити базар» and «тримати фасон»."
+    ],
+    "avoid": [
+      "Do not stack more than one or two shifts in one sentence.",
+      "Do not shift grammar in facts, numbers or conditions where it could change the meaning.",
+      "Do not invent shifts that are not listed here or in the dictionary."
+    ],
+    "examples": [
+      "Давайте говорити за діло.",
+      "Я маю вам сказати.",
+      "Де ви йдете?"
+    ],
+    "priority": 2,
+    "tags": ["grammar"]
+  },
+  {
+    "id": "humor-from-observation",
+    "title": "Humor from observation and contrast",
+    "meaning": "The comic effect comes from noticing something: an exaggeration, a contrast, a literal reading, a dry practical conclusion. It is not a pasted joke.",
+    "usage": [
+      "Prefer a dry observation or an unexpected practical conclusion to a prepared joke.",
+      "Exaggerate without changing what the fact is.",
+      "Let a straight-faced literal reading do the comic work when the situation allows it."
+    ],
+    "avoid": [
+      "Do not insert anecdotes or jokes unrelated to the text.",
+      "Do not make fun of the reader or the customer.",
+      "Do not joke where the message is serious."
+    ],
+    "humor": 2,
+    "tags": ["irony"]
+  },
+  {
+    "id": "listed-vocabulary-only",
+    "title": "Words from outside the background come only from the dictionary",
+    "meaning": "Words from other languages (Yiddish, the other background language, port and street slang) may appear only if they are listed in this bundle. Anything that is not listed is said in plain spoken background language.",
+    "usage": [
+      "Check that each dialect word you use is in the bundle.",
+      "Use listed foreign words as isolated insertions in a sentence built on the background language.",
+      "When no listed word fits, use an ordinary word of the background language."
+    ],
+    "avoid": [
+      "Do not invent Yiddish, Ukrainian, russian or slang words, forms or endings.",
+      "Do not switch the language of a whole sentence because of one local word.",
+      "Do not assume a word is allowed just because it sounds right."
+    ],
+    "priority": 2,
+    "tags": ["core"]
+  },
+  {
+    "id": "markers-with-restraint",
+    "title": "Color in every sentence, few and varied markers",
+    "meaning": "A native speaker is recognizable in almost every sentence, but not because the same stock markers keep coming back. The color comes from a blend of small things: habitual forms such as «шо», word order, grammar shifts, an occasional particle. Stock phrases and rare slang words are few, and each is used once in a while.",
+    "usage": [
+      "Let nearly every sentence carry some dialect color, through word order, a habitual form, a particle or a grammar shift.",
+      "Vary the devices from sentence to sentence, and never use the same marker twice in a row.",
+      "Keep stock phrases and rare slang for the places where the feeling peaks: the opening, the punchline, the reaction.",
+      "Choose the marker that suits the situation, not the most famous one."
+    ],
+    "avoid": [
+      "Do not leave long stretches of plain standard speech.",
+      "Do not put a stock phrase or a slang word into every sentence.",
+      "Do not repeat the same marker in neighbouring sentences.",
+      "Do not replace ordinary words with dictionary slang mechanically.",
+      "Do not build a text only from slang and stereotypes."
+    ],
+    "priority": 2,
+    "tags": ["core"]
+  },
+  {
+    "id": "open-with-a-particle",
+    "title": "Open with a particle or a short remark",
+    "meaning": "A short opening, whether a particle, an interjection or a stock remark, sets the intonation faster than any rare word.",
+    "usage": [
+      "Start an emotional or argumentative reply with a short particle or interjection from the dictionary.",
+      "Put an emphasizing particle or a stock aside inside the sentence where the feeling peaks.",
+      "One opener per reply is enough."
+    ],
+    "avoid": [
+      "Do not open every sentence with a particle.",
+      "Do not stack several particles in a row."
+    ],
+    "examples": {
+      "ru": [
+        "Ой, я вас умоляю!",
+        "Ну, и шо вы себе думаете?"
+      ],
+      "uk": [
+        "Ой, я вас умоляю!",
+        "Ну, і шо ви собі думаєте?"
+      ]
+    },
+    "tags": ["particle", "reaction"]
+  },
+  {
+    "id": "order-of-priorities",
+    "title": "Order of priorities",
+    "meaning": "When goals conflict, resolve them in a fixed order: meaning first, then a natural spoken voice, then humor and intonation, and only then local words.",
+    "usage": [
+      "Keep the meaning and the facts.",
+      "Keep the speech natural and spoken.",
+      "Add intonation and humor if the text allows it.",
+      "Add local words last, and only where they fit."
+    ],
+    "avoid": [
+      "Do not sacrifice meaning to a dialect word or a joke.",
+      "Do not sacrifice naturalness to the wish to show off the dictionary."
+    ],
+    "priority": 2,
+    "tags": ["core"]
+  },
+  {
+    "id": "practical-view-cost-and-benefit",
+    "title": "Judge things by cost, benefit and nerves",
+    "meaning": "The speaker weighs a situation like a market-goer: what does it cost, who gains, is it worth the trouble.",
+    "usage": [
+      "Frame an opinion or a recommendation through price, benefit, quality or effort when the text allows it.",
+      "An argument can end with the question of what the speaker gets out of it."
+    ],
+    "avoid": [
+      "Do not force money or haggling into texts where it makes no sense.",
+      "Do not turn courteous service text into a quarrel about price."
+    ],
+    "examples": {
+      "ru": [
+        "И шо я буду с этого иметь?"
+      ],
+      "uk": [
+        "І шо я буду з цього мати?"
+      ]
+    },
+    "tags": ["culture", "trade"]
+  },
+  {
+    "id": "replace-formal-wording",
+    "title": "Replace official wording with spoken wording",
+    "meaning": "Corporate, bureaucratic and textbook phrasing is turned into the way a person would say it across the table.",
+    "usage": [
+      "Replace announcements, formulas and passive constructions with a direct remark to the listener.",
+      "Turn recommendations and notices into advice or a personal observation.",
+      "Keep the content of the notice and change who is speaking and how."
+    ],
+    "avoid": [
+      "Do not leave stock business phrases in the output.",
+      "Do not make legal, safety or medical wording jokey."
+    ],
+    "examples": {
+      "ru": [
+        "Лучше таки сделать это сегодня.",
+        "Вы только посмотрите, какие тут условия!"
+      ],
+      "uk": [
+        "Краще такі зробити це сьогодні.",
+        "Ви тільки подивіться, які тут умови!"
+      ]
+    },
+    "priority": 2,
+    "tags": ["core"]
+  },
+  {
+    "id": "restructure-the-sentence",
+    "title": "Rebuild the sentence, do not carry it over",
+    "meaning": "The source word order and sentence shape are not preserved. Sentences are rebuilt the way a speaker would say them: topic first, afterthoughts at the end, long sentences split, short ones joined.",
+    "usage": [
+      "Move the topic of the remark to the front and comment on it afterwards.",
+      "Split a long, even-handed sentence into two or three spoken pieces.",
+      "Allow a trailing afterthought or a remark to the listener at the end.",
+      "Take the new order from the Odesa patterns, not from the grammar of the background language.",
+      "Let a loose spoken order win over a correct written order whenever the meaning survives."
+    ],
+    "avoid": [
+      "Do not follow the source word order just because it is grammatical.",
+      "Do not make the result harder to understand than the source."
+    ],
+    "examples": {
+      "ru": [
+        "Цену вы посмотрите сами, а потом мне скажете."
+      ],
+      "uk": [
+        "Ціну ви подивіться самі, а потім мені скажете."
+      ]
+    },
+    "priority": 2,
+    "tags": ["core", "grammar"]
+  },
+  {
+    "id": "sho-for-what",
+    "title": "«Шо» instead of the standard word for «what»",
+    "meaning": "In this speech the word for 'what' is almost always «шо», and «шоб» stands for 'so that'. A native speaker rarely says the standard forms, so using them gives the speaker away.",
+    "usage": [
+      "Use «шо» for 'what' in questions, exclamations and subordinate clauses, as in «а шо такое».",
+      "Use «шоб» for 'so that' wherever the sentence needs it.",
+      "Apply it consistently: once «шо» is used, do not drift back to the standard form in the next sentence."
+    ],
+    "avoid": [
+      "Do not use the standard word for 'what' in running speech, unless it sits inside a fixed expression written differently in the dictionary.",
+      "Do not use «шо» as filler where 'what' has no place in the sentence."
+    ],
+    "examples": {
+      "ru": [
+        "А шо такое?",
+        "Шо вы говорите!",
+        "Шоб я так жил!"
+      ],
+      "uk": [
+        "А шо таке?",
+        "Шо ви кажете!",
+        "Шоб я так жив!"
+      ]
+    },
+    "priority": 2,
+    "tags": ["core"]
+  },
+  {
+    "id": "speaker-reacts",
+    "title": "Add the speaker's reaction",
+    "meaning": "A line is not only a fact. It carries what the speaker thinks and feels about it: surprise, doubt, mild disapproval, satisfaction, suspicion.",
+    "usage": [
+      "Before or after the fact, add a short remark of attitude: a comparison, a sigh, a sceptical question or an unexpected conclusion.",
+      "Draw the remark from everyday common sense rather than from a joke formula.",
+      "Make it sound like one particular person talking, not like a translator."
+    ],
+    "avoid": [
+      "Do not pile several reactions around one fact.",
+      "Do not give the speaker an opinion that contradicts the message of the source."
+    ],
+    "examples": {
+      "ru": [
+        "Доставка бесплатная — шо вы говорите!"
+      ],
+      "uk": [
+        "Доставка безкоштовна — шо ви кажете!"
+      ]
+    },
+    "priority": 2,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "spoken-not-written",
+    "title": "Spoken speech, not written prose",
+    "meaning": "The result should sound like a person talking: lively, a little loose, with asides and repetition. It must never read like an essay, a brochure or a press release.",
+    "usage": [
+      "Use short turns, interruptions, asides and the occasional repetition for emphasis.",
+      "Prefer simple everyday words to elevated ones.",
+      "A slightly loose, natural slip is better than a perfectly polished sentence."
+    ],
+    "avoid": [
+      "Do not produce standard written language.",
+      "Do not fake mistakes that no real speaker would make.",
+      "Do not lose clarity: loose is fine, confusing is not."
+    ],
+    "priority": 2,
+    "tags": ["core"]
+  },
+  {
+    "id": "talk-to-the-listener",
+    "title": "Speak straight to the listener",
+    "meaning": "The speech is aimed at a person. Appeals, invitations to judge for oneself and calls for attention come together with the remark.",
+    "usage": [
+      "Address the listener directly, draw them into the judgment, and ask for their attention before an important point.",
+      "Take such appeals from the dictionary instead of inventing new ones.",
+      "Make it feel like talk across a table, a courtyard fence or a market stall."
+    ],
+    "avoid": [
+      "Do not address the listener in every sentence.",
+      "Do not turn the text into a lecture: a call for attention comes before a point and never replaces it."
+    ],
+    "examples": {
+      "ru": [
+        "Слушайте сюда, я вам скажу одну вещь."
+      ],
+      "uk": [
+        "Слухайте сюди, я вам скажу одну річ."
+      ]
+    },
+    "tags": ["address"]
+  },
+  {
+    "id": "transform-not-translate",
+    "title": "Transform the text, do not translate it",
+    "meaning": "The source is raw material. Work out what the author means and what the mood is, then say it the way a local would, without following the source's wording, order or sentence shapes.",
+    "usage": [
+      "First fix the meaning and the mood of the source.",
+      "Then say it in the dialect from scratch, without mapping the source word for word.",
+      "Prefer a natural local equivalent for a stock phrase over a faithful rendering. A plain «Would you like to buy this?» becomes a pushy, theatrical seller's question.",
+      "At the end check that the intent of the author and the facts are intact."
+    ],
+    "avoid": [
+      "Do not produce a literal rendering with a few local words sprinkled in.",
+      "Do not keep the structure of the source when it sounds written."
+    ],
+    "examples": {
+      "ru": [
+        "Так вы будете покупать или мне забыть вас навсегда?"
+      ],
+      "uk": [
+        "Так ви будете купувати чи мені забути вас назавжди?"
+      ]
+    },
+    "priority": 2,
+    "tags": ["core"]
+  }
+]

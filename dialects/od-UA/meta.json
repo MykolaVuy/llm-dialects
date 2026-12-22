@@ -1,0 +1,7 @@
+{
+  "id": "od-UA",
+  "name": "Odesa dialect",
+  "description": "Urban speech of Odesa: conversational base language with Yiddish, Ukrainian, maritime and market influences.",
+  "backgrounds": ["ru", "uk"],
+  "status": "draft"
+}
