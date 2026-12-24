@@ -49,7 +49,7 @@ Grammar constructions are not a separate file: put them in `phrases.json` with t
 - **No comments:** JSON does not support comments. Explanations belong in this document.
 - **Explanations are in English** (`title`, `meaning`, `usage`, `avoid`). Dialect forms and examples are written in the dialect itself.
 - **Spelling:** write dialect forms the way they are pronounced and commonly written. Do not "correct" them to the standard spelling of the background language.
-- **Omit defaults.** A field that has its default value is simply not written.
+- **Defaults.** In `rules.json` and `concepts.json` a field that has its default value is simply not written. In `words.json` and `phrases.json` the opposite holds: `origin`, `vulgarity`, `humor`, `priority` and `tags` are written in **every** record, even when the value is the default, so that bundles can always be filtered reliably.
 
 ---
 
@@ -180,8 +180,10 @@ These fields are used for filtering when a bundle is built. They are **service f
 How filters read them:
 
 - `max-vulgarity N` keeps records with `vulgarity <= N`.
-- `max-humor N` keeps records with `humor <= N`. Records without `humor` (`0`) always pass.
+- `max-humor N` keeps records with `humor <= N`. Records with `humor` `0` always pass.
 - `min-priority N` keeps records with `priority >= N`.
+
+In `words.json` and `phrases.json` all three fields are always written explicitly. The default values apply only to `rules.json` and `concepts.json`, where an absent field means the default.
 
 ### Choosing values
 
@@ -217,11 +219,13 @@ Fields available in `rules.json`, `words.json`, `phrases.json` and `concepts.jso
 | `examples` | object or list | no | yes | See 3.3 and 5.2 |
 | `variants` | list or object | no | yes | Interchangeable forms. See 5.3 |
 | `background` | string | no | no | **Rules only**, several backgrounds only. See 3.4 |
-| `origin` | string | no | yes | Where the word or phrase comes from. See 5.5 |
-| `vulgarity` | 0-2 | no | no | See section 4 |
-| `humor` | 0-2 | no | no | See section 4 |
-| `priority` | 0-2 | no | no | See section 4 |
-| `tags` | list of strings | no | no | Grouping used only for filtering |
+| `origin` | string | words, phrases | yes | Where the word or phrase comes from. See 5.5 |
+| `vulgarity` | 0-2 | words, phrases | no | See section 4 |
+| `humor` | 0-2 | words, phrases | no | See section 4 |
+| `priority` | 0-2 | words, phrases | no | See section 4 |
+| `tags` | list of strings | words, phrases | no | Grouping used only for filtering. At least one tag |
+
+A field marked "words, phrases" is required in those two files and optional in the other files where it is allowed.
 
 "In bundle" describes the default. Any bundled field can be removed on request when building (for example `origin`).
 
@@ -273,11 +277,21 @@ Bad: `"Very typical."`
 
 ### 5.5 `origin`
 
-A lowercase Latin label for the source of the record: the English name of a source language, or a layer of speech.
+A lowercase Latin label for the source of the record. It is **required** in `words.json` and `phrases.json`.
 
-Generic layer labels: `slang`, `local`, `regional`, `professional`, `archaic`.
+Use the English name of the source language when the source is clear. Otherwise use one of the layer labels:
 
-Each dialect lists the labels it actually uses in its own `README.md`. Keep labels consistent inside a dialect.
+| Label | Meaning |
+|---|---|
+| `common` | An ordinary word or expression of the background language that is used in a local way |
+| `slang` | General slang or street speech |
+| `local` | A local coinage, or a word tied to the realities of the place |
+| `maritime` | Port and sea words |
+| `regional` | A form from the wider region |
+| `professional` | Jargon of a trade |
+| `archaic` | A word that is going out of use |
+
+Each dialect lists the labels it actually uses in its own `README.md`. Keep labels consistent inside a dialect. If the exact source is uncertain, choose the layer rather than guess an etymology.
 
 ### 5.6 `tags`
 
@@ -387,8 +401,8 @@ Single words. Uses `text`. No `background` field.
 
 | Field | Required |
 |---|---|
-| `id`, `text`, `meaning` | yes |
-| `usage`, `avoid`, `examples`, `variants`, `origin`, `vulgarity`, `humor`, `priority`, `tags` | no |
+| `id`, `text`, `meaning`, `examples`, `origin`, `vulgarity`, `humor`, `priority`, `tags` | yes |
+| `usage`, `avoid`, `variants` | no |
 
 A word adapted per background:
 
@@ -404,6 +418,7 @@ A word adapted per background:
     "yy": ["Snik yes!"]
   },
   "origin": "slang",
+  "vulgarity": 0,
   "humor": 1,
   "priority": 2,
   "tags": ["particle", "core"]
@@ -424,6 +439,8 @@ A word that is identical on every background, with interchangeable synonyms:
     "yy": ["Where will I find that much blorf?"]
   },
   "origin": "slang",
+  "vulgarity": 0,
+  "humor": 0,
   "priority": 1,
   "tags": ["money"]
 }
@@ -442,6 +459,7 @@ A rude word, excluded from "clean" bundles:
     "xx": ["Look at this zonk!"],
     "yy": ["Look at that zonk!"]
   },
+  "origin": "slang",
   "vulgarity": 1,
   "humor": 1,
   "priority": 1,
@@ -453,7 +471,7 @@ A rude word, excluded from "clean" bundles:
 
 ### 6.4 `phrases.json`
 
-Fixed expressions, idioms and grammar constructions. Same fields as `words.json`. No `background` field: a phrase must be adapted for every background.
+Fixed expressions, idioms and grammar constructions. Same fields as `words.json`, with the same required ones. No `background` field: a phrase must be adapted for every background.
 
 A phrase adapted per background:
 
@@ -468,6 +486,8 @@ A phrase adapted per background:
     "xx": ["Oh, come on, really, it's not that expensive!"],
     "yy": ["Oh, come on, truly, it's not that expensive!"]
   },
+  "origin": "common",
+  "vulgarity": 0,
   "humor": 2,
   "priority": 2,
   "tags": ["reaction", "irony"]
@@ -487,6 +507,9 @@ A grammar construction. It exists for every background, even if the forms differ
     "xx": ["Let's talk for business."],
     "yy": ["Let's speak for business."]
   },
+  "origin": "common",
+  "vulgarity": 0,
+  "humor": 0,
   "priority": 1,
   "tags": ["grammar"]
 }
@@ -592,6 +615,8 @@ A file is valid when all of this is true.
 - Every record has `meaning`, and `text` (words, phrases) or `title` (rules, concepts).
 - `vulgarity`, `humor`, `priority` are integers from 0 to 2.
 - `tags` come from section 5.6.
+- In `words.json` and `phrases.json` every record has `examples`, `origin`, `vulgarity`, `humor`, `priority` and at least one tag, with no field left out because it equals the default.
+- `origin` uses the labels of section 5.5.
 
 **Dialect with several backgrounds**
 - `background` appears only in `rules.json`, and its value is a declared background.
@@ -610,7 +635,7 @@ A file is valid when all of this is true.
 - [ ] In a multi-background dialect, forms that differ are adapted for **every** background.
 - [ ] `background` is used only in a rule, and only when the rule really applies to one background.
 - [ ] `examples` are natural sentences, not lines copied from authored works; one or more for each background.
-- [ ] `vulgarity`, `humor`, `priority` are set only when they differ from the defaults.
+- [ ] In words and phrases, `origin`, `vulgarity`, `humor`, `priority` and `tags` are all written, even at their default values.
 - [ ] `origin` and `tags` follow the allowed lists.
 - [ ] Sensitive content is tagged.
 - [ ] The file is valid JSON and records stay sorted by `id`.
