@@ -21,7 +21,10 @@ LICENSE-DATA            # CC BY 4.0, for the data
 LICENSE-CODE            # MIT, for the code
 ai/rules/               # instructions for AI agents (you are reading one)
 docs/FORMAT.md          # specification of the data format
-tools/                  # build and validation code (may not exist yet)
+docs/BUILD.md           # how to build a bundle and check the data
+tools/build.py          # entry point of the build tool
+tools/src/app/          # its code
+tools/tests/            # its tests
 dialects/
 └── <dialect-id>/
     ├── meta.json
@@ -46,7 +49,7 @@ dialects/
 ## Status
 
 - The first dialect is Odessa speech, id `od-UA`, status `draft`.
-- The build tool may not exist yet. Check `tools/` before relying on it.
+- The build tool works: see [`docs/BUILD.md`](../../docs/BUILD.md).
 
 ## Who you work with
 

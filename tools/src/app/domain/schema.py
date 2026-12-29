@@ -1,0 +1,53 @@
+"""The data contract described in docs/FORMAT.md. Keep the two in sync."""
+import re
+
+from .kinds import Kind
+
+SCALE_FIELDS = ("vulgarity", "humor", "priority")
+SCALE_DEFAULTS = {"vulgarity": 0, "humor": 0, "priority": 1}
+SCALE_VALUES = (0, 1, 2)
+
+SERVICE_FIELDS = frozenset({"id", "background", "vulgarity", "humor", "priority", "tags"})
+CONTENT_FIELDS = ("title", "text", "variants", "meaning", "usage", "avoid", "examples", "origin")
+LOCALIZED_FIELDS = ("text", "variants", "examples")          # may depend on the background
+DROPPABLE_FIELDS = frozenset({"variants", "usage", "avoid", "examples", "origin"})
+
+_LEXICAL_FIELDS = frozenset({"id", "text", "variants", "meaning", "usage", "avoid", "examples", "origin",
+                             "vulgarity", "humor", "priority", "tags"})
+_LEXICAL_REQUIRED = frozenset({"id", "text", "meaning"})
+_LEXICAL_EXPLICIT = frozenset({"examples", "origin", "vulgarity", "humor", "priority", "tags"})
+
+ALLOWED_FIELDS = {
+    Kind.RULES: frozenset({"id", "title", "meaning", "usage", "avoid", "examples", "background", "humor", "priority", "tags"}),
+    Kind.CONCEPTS: frozenset({"id", "title", "meaning", "usage", "avoid", "humor", "priority", "tags"}),
+    Kind.PHRASES: _LEXICAL_FIELDS,
+    Kind.WORDS: _LEXICAL_FIELDS,
+}
+REQUIRED_FIELDS = {
+    Kind.RULES: frozenset({"id", "title", "meaning"}),
+    Kind.CONCEPTS: frozenset({"id", "title", "meaning"}),
+    Kind.PHRASES: _LEXICAL_REQUIRED,
+    Kind.WORDS: _LEXICAL_REQUIRED,
+}
+# Expected in every record, but a bundle can be built without them.
+EXPLICIT_FIELDS = {
+    Kind.RULES: frozenset(),
+    Kind.CONCEPTS: frozenset(),
+    Kind.PHRASES: _LEXICAL_EXPLICIT,
+    Kind.WORDS: _LEXICAL_EXPLICIT,
+}
+
+REQUIRED_META_FIELDS = ("id", "name", "description", "backgrounds", "status")
+DIALECT_STATUSES = frozenset({"draft", "reviewed", "stable"})
+
+KNOWN_TAGS = frozenset({
+    "core", "grammar", "particle", "reaction", "address", "greeting", "culture",
+    "irony", "exaggeration", "curse", "euphemism", "insult",
+    "money", "food", "family", "health", "clothes", "city", "emotion", "time", "trade",
+    "ethnic", "death", "religion",
+})
+
+ID_PATTERN = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
+BACKGROUND_PATTERN = re.compile(r"[a-z]+(-[a-z0-9]+)*")
+ORIGIN_PATTERN = re.compile(r"[a-z]+")
+DIALECT_ID_PATTERN = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]*")
