@@ -4,7 +4,7 @@ Read this before you tell the maintainer that a change is finished. Check every 
 
 ## Tool first
 
-If `tools/` contains a build or validation script, run it on every dialect you touched and fix everything it reports. If no tool exists yet, check by hand using the lists below. For many records, write a small throwaway script (for example in Python) and do not commit it unless asked.
+Run `python3 tools/build.py --check --dialect <dialect-id>` on every dialect you touched and fix everything it reports. If you changed the code, run `python3 -m unittest discover -s tools/tests -t tools` too. The tool does not judge content, so check the rest by hand using the lists below. For many records, write a small throwaway script (for example in Python) and do not commit it unless asked.
 
 ## Every file
 

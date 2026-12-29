@@ -43,10 +43,18 @@ The project is at an early stage:
 
 - [x] Data format specification
 - [ ] First dialect (Odessa): initial set of rules, words, phrases and concepts
-- [ ] Build tool that assembles a compact bundle by filters
-- [ ] Ready-made bundles attached to releases
+- [x] Build tool that assembles a compact bundle by filters
 
-The way to use the data in a project will be documented once the build tool and the first release exist.
+## Building a bundle
+
+Bundles are not stored anywhere: everyone builds the one they need. Python 3.8+ is enough, there is nothing to install.
+
+```bash
+python3 tools/build.py --background uk --max-vulgarity 0 -o od-UA.json
+python3 tools/build.py --background ru --tags trade -insult --max-tokens 3000 --format text
+```
+
+All the options are described in [`docs/BUILD.md`](docs/BUILD.md).
 
 ## Contributing: join us
 
