@@ -2389,11 +2389,11 @@
     "priority": 1,
     "tags": ["curse", "euphemism"]
   },
-  {"TODO fix":  "Слово кабак имеет 2 значения в зависимости от контекста 1 - тыква(гарбуз), 2 ресторан, надо переделать чтоб в этом обьекте было 2 знвчения в зависимости от контекста"},
   {
     "id": "kabak",
     "text": "кабак",
     "meaning": "A pumpkin.",
+    "usage": "The context tells it apart from the restaurant: people buy, cut or cook it.",
     "examples": {
       "ru": [
         "Она из одного кабака и кашу сварит, и пирог испечёт."
@@ -2407,6 +2407,25 @@
     "humor": 0,
     "priority": 1,
     "tags": ["food"]
+  },
+  {
+    "id": "kabak-restoran",
+    "text": "кабак",
+    "meaning": "A restaurant, a place to eat, drink and have a good time.",
+    "usage": "Casual. The context tells it apart from the pumpkin: people go to it, sit in it or celebrate in it.",
+    "examples": {
+      "ru": [
+        "Получил зарплату — и сразу в кабак, гулять!"
+      ],
+      "uk": [
+        "Отримав зарплату — і одразу в кабак, гуляти!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city", "food"]
   },
   {
     "id": "kadr",
@@ -3034,17 +3053,16 @@
     "priority": 1,
     "tags": ["money"]
   },
-  {"TODO fix": "лобан не кит) переделай examples"},
   {
     "id": "loban",
     "text": "лобан",
     "meaning": "A big grey mullet, a prized catch.",
     "examples": {
       "ru": [
-        "Вытащил такого лобана, шо три дня весь двор угощал."
+        "Взяла на Привозе лобана на два кило: и пожарить хватит, и на уху."
       ],
       "uk": [
-        "Витягнув такого лобана, шо три дні весь двір частував."
+        "Взяла на Привозі лобана на два кіло: і посмажити вистачить, і на юшку."
       ]
     },
     "origin": "local",
@@ -3435,7 +3453,6 @@
     "priority": 1,
     "tags": ["clothes"]
   },
-  {"TODO fix": "Мені не подобається examples"},
   {
     "id": "marcipany",
     "text": {
@@ -3445,10 +3462,12 @@
     "meaning": "Delicacies; also used ironically for what is good compared with what is bad.",
     "examples": {
       "ru": [
-        "После той столовки мамин борщ — это таки марципаны!"
+        "Ешь, шо дали, тут тебе не ресторан с марципанами!",
+        "Ему мамин борщ уже не борщ, ему марципаны подавай!"
       ],
       "uk": [
-        "Після тієї їдальні мамин борщ — це такі марципани!"
+        "Їж, шо дали, тут тобі не ресторан з марципанами!",
+        "Йому мамин борщ вже не борщ, йому марципани подавай!"
       ]
     },
     "origin": "common",
@@ -3764,6 +3783,28 @@
     "humor": 0,
     "priority": 1,
     "tags": ["reaction"]
+  },
+  {
+    "id": "nashkodit",
+    "text": {
+      "ru": "нашкодить",
+      "uk": "нашкодити"
+    },
+    "meaning": "To get up to mischief, to do some petty damage.",
+    "usage": "Mostly about children and pets.",
+    "examples": {
+      "ru": [
+        "Нашкодил и сидит тихо, как будто это не он."
+      ],
+      "uk": [
+        "Нашкодив і сидить тихо, наче це не він."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["family"]
   },
   {
     "id": "nehaj",
@@ -4185,7 +4226,6 @@
     "priority": 1,
     "tags": ["irony"]
   },
-  {"TODO fix": "examples перероби"},
   {
     "id": "pamoroki",
     "text": "памороки",
@@ -4193,10 +4233,10 @@
     "usage": "Typical in the expression about confusing someone's head.",
     "examples": {
       "ru": [
-        "И не забивай мне памороки, говори, сколько надо!"
+        "Он мне так забил памороки, шо я забыла, зачем пришла."
       ],
       "uk": [
-        "І не забивай мені памороки, кажи, скільки треба!"
+        "Він мені так забив памороки, шо я забула, чого прийшла."
       ]
     },
     "origin": "ukrainian",
@@ -5120,7 +5160,6 @@
     "priority": 0,
     "tags": ["insult"]
   },
-  {"TODO fix": "слово шкода можна употреблять в нескольких контекстах: баловство, он большая шкода, нашкодить"},
   {
     "id": "shkoda",
     "text": "шкода",
@@ -5138,6 +5177,25 @@
     "humor": 0,
     "priority": 1,
     "tags": ["reaction"]
+  },
+  {
+    "id": "shkoda-person",
+    "text": "шкода",
+    "meaning": "A mischief-maker, a prankster, usually a child or a pet.",
+    "usage": "Said of a man or a boy too; the word itself stays feminine. The tone is more fond than angry.",
+    "examples": {
+      "ru": [
+        "Он у нас большая шкода: вчера кота зелёнкой покрасил."
+      ],
+      "uk": [
+        "Він у нас велика шкода: вчора кота зеленкою пофарбував."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["family"]
   },
   {
     "id": "shkvarit",
@@ -6068,17 +6126,20 @@
     "priority": 1,
     "tags": ["insult"]
   },
-  {"TODO fix examples": "тюлька, синоним килька как правило консервы, в Одессе свежая с моря это берегоавя сардель или анчоус которую гости города по незнанию ногда называют тюлькой, но это две большие разницы"},
   {
     "id": "tyulka",
     "text": "тюлька",
     "meaning": "A small fish; also an image of smallness.",
+    "usage": "The same as kilka, as a rule the canned fish.",
+    "avoid": "Do not use it for the fresh local catch: that is sardel or anchovy, which visitors call tyulka by mistake.",
     "examples": {
       "ru": [
-        "Шо вы мне даёте? Это не рыба, а тюлька!"
+        "Какая тюлька? Тюлька в банке, а это свежая сардель, только с моря!",
+        "Открой банку тюльки, порежь лук — вот тебе и ужин."
       ],
       "uk": [
-        "Шо ви мені даєте? Це не риба, а тюлька!"
+        "Яка тюлька? Тюлька в банці, а це свіжа сардель, тільки з моря!",
+        "Відкрий банку тюльки, поріж цибулю — ось тобі й вечеря."
       ]
     },
     "origin": "local",

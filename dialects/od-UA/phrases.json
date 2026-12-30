@@ -2034,7 +2034,6 @@
     "priority": 1,
     "tags": ["particle", "reaction"]
   },
-  {"TODO fix examples": "не подпбається"},
   {
     "id": "na-polnom-sereze",
     "text": {
@@ -2044,10 +2043,12 @@
     "meaning": "No kidding, in all seriousness.",
     "examples": {
       "ru": [
-        "И он мне это на полном серьёзе говорит, в тапочках!"
+        "Он на полном серьёзе хочет за эту развалюху десять тысяч!",
+        "Ты это на полном серьёзе или шутишь?"
       ],
       "uk": [
-        "І він мені це на повному серйозі каже, в тапочках!"
+        "Він на повному серйозі хоче за цю розвалюху десять тисяч!",
+        "Ти це на повному серйозі чи жартуєш?"
       ]
     },
     "origin": "common",
@@ -3249,27 +3250,29 @@
     "priority": 1,
     "tags": ["irony"]
   },
-  {"TODO fix all": "Я лично не слышал такой фразы целиком 'С видом на море и обратно', есть фраза 'на море и обратно' но это про одежду в которой кроме как на пляж идти не серьезно"},
   {
     "id": "s-vidom-na-more",
     "text": {
-      "ru": "С видом на море и обратно",
-      "uk": "З видом на море і назад"
+      "ru": "На море и обратно",
+      "uk": "На море і назад"
     },
-    "meaning": "A comic addition to any grand promise: the view is there, and also not there.",
+    "meaning": "About clothes that are good only for a trip to the beach and not serious enough for anywhere else.",
+    "usage": "Use it about a dress, shorts or flip-flops that someone wants to wear somewhere more serious.",
     "examples": {
       "ru": [
-        "Снял комнату с видом на море и обратно: если встать на стул, видно порт."
+        "И куда ты в этом собралась? Это же на море и обратно, а не в театр!",
+        "Шорты нормальные, но только на море и обратно."
       ],
       "uk": [
-        "Зняв кімнату з видом на море і назад: якщо стати на стілець, видно порт."
+        "І куди ти в цьому зібралася? Це ж на море і назад, а не в театр!",
+        "Шорти нормальні, але тільки на море і назад."
       ]
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
-    "tags": ["city", "irony"]
+    "tags": ["clothes", "irony"]
   },
   {
     "id": "sdaetsya-mne",
@@ -3571,7 +3574,6 @@
     "priority": 1,
     "tags": ["irony"]
   },
-  {"TODO fix examples": "Це шутковий проклен"},
   {
     "id": "shob-k-tebe-letom-rodstvenniki-priehali",
     "text": {
@@ -3583,10 +3585,10 @@
     "avoid": "Do not use it for real ill will, or toward the reader or the customer.",
     "examples": {
       "ru": [
-        "Шоб к тебе летом родственники приехали, ты мне опять не позвонил."
+        "Опять съел последний пирожок? Шоб к тебе летом родственники приехали, и все с детьми!"
       ],
       "uk": [
-        "Шоб до тебе влітку родичі приїхали, ти мені знову не подзвонив."
+        "Знову з'їв останній пиріжок? Шоб до тебе влітку родичі приїхали, і всі з дітьми!"
       ]
     },
     "origin": "local",
@@ -3595,7 +3597,6 @@
     "priority": 0,
     "tags": ["curse", "family"]
   },
-  {"TODO fix examples": ""},
   {
     "id": "shob-ty-zhil-na-odnu-zarplatu",
     "text": {
@@ -3607,10 +3608,10 @@
     "avoid": "Do not use it for real ill will, or toward the reader or the customer.",
     "examples": {
       "ru": [
-        "Ах ты торгуешься? Шоб ты жил на одну зарплату!"
+        "Сколько ты хочешь за эти помидоры? Шоб ты жил на одну зарплату!"
       ],
       "uk": [
-        "Ах ти торгуєшся? Шоб ти жив на одну зарплату!"
+        "Скільки ти хочеш за ці помідори? Шоб ти жив на одну зарплату!"
       ]
     },
     "origin": "local",
@@ -3897,17 +3898,16 @@
     "priority": 1,
     "tags": ["irony"]
   },
-  {"TODO fix examples": "не зрозуміле"},
   {
     "id": "tak-na-tak",
     "text": "Так на так",
     "meaning": "Even: with neither profit nor loss.",
     "examples": {
       "ru": [
-        "Купил, продал, заплатил за место — вышло так на так."
+        "Купил за сто, продал за сто — вышло так на так."
       ],
       "uk": [
-        "Купив, продав, заплатив за місце — вийшло так на так."
+        "Купив за сто, продав за сто — вийшло так на так."
       ]
     },
     "origin": "common",
