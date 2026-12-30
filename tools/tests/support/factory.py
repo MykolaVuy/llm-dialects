@@ -17,11 +17,13 @@ def word(id="snek", **changes):
 
 
 def rule(id="tone", **changes):
-    return {"id": id, "title": "Tone", "meaning": "Speech is lively.", **changes}
+    return {"id": id, "title": "Tone", "meaning": "Speech is lively.",
+            "humor": 0, "priority": 1, "tags": ["core"], **changes}
 
 
 def concept(id="trade", **changes):
-    return {"id": id, "title": "Trade", "meaning": "Bargaining shapes speech.", **changes}
+    return {"id": id, "title": "Trade", "meaning": "Bargaining shapes speech.",
+            "humor": 0, "priority": 1, "tags": ["trade"], **changes}
 
 
 def documents(meta_document=None, rules=None, concepts=None, phrases=None, words=None):

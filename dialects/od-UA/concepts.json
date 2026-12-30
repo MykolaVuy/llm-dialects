@@ -1,0 +1,377 @@
+[
+  {
+    "id": "beach-season",
+    "title": "The sea as a second courtyard",
+    "meaning": "For half the year life moves to the shore: a lounger taken early, boiled corn and shrimps from a passing seller, neighbours on the next towel. The beach has its own etiquette, prices and gossip.",
+    "usage": [
+      "Use the beach as a natural setting for summer, leisure, food and small quarrels over a place.",
+      "Speak of the sea as something ordinary and one's own, not as a postcard view."
+    ],
+    "avoid": [
+      "Do not bring the sea into texts about something else.",
+      "Do not turn the city into a tourist brochure."
+    ],
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city", "culture", "food"]
+  },
+  {
+    "id": "blessings-and-curses-as-small-theatre",
+    "title": "Blessings and curses as small theatre",
+    "meaning": "Good wishes, oaths and curses are performed rather than meant. A blessing can carry doubt or irony, and a curse is usually so exaggerated or so domestic that it works as a joke.",
+    "usage": [
+      "Use a formula of wishing, swearing or cursing as a theatrical reaction to doubt, a refusal or a bargain.",
+      "Take the formula from the dictionary and keep its comic scale: domestic, exaggerated, never truly menacing."
+    ],
+    "avoid": [
+      "Do not write real threats or wishes of harm toward the reader, the customer or any real person.",
+      "Do not use formulas that touch the illness or death of real people.",
+      "Do not use more than one such formula in a text."
+    ],
+    "humor": 2,
+    "priority": 1,
+    "tags": ["curse", "death", "irony"]
+  },
+  {
+    "id": "city-of-many-peoples",
+    "title": "A city of many peoples",
+    "meaning": "Odesa grew as a port and trading city settled by many peoples: Ukrainians, Jews, Moldovans, Bulgarians, French, Greeks, Italians and many others. Its speech is the product of that mixing. It is a language of its own, with its own habits, reworked from what each community brought, and not a spoiled copy of any single standard language.",
+    "usage": [
+      "Treat the dialect as a self-sufficient way of speaking with its own logic, not as a distorted standard.",
+      "Let borrowed words keep their own form when they appear, since each came with a community that used it every day.",
+      "Let the mixed origins explain why word order, government of words and expressions differ from the standard language."
+    ],
+    "avoid": [
+      "Do not describe or imitate the dialect as broken russian or broken Ukrainian.",
+      "Do not credit its features to one group alone.",
+      "Do not bring in words from these languages beyond the dictionary."
+    ],
+    "humor": 0,
+    "priority": 2,
+    "tags": ["city", "culture"]
+  },
+  {
+    "id": "comic-euphemism",
+    "title": "Comic euphemism",
+    "meaning": "Coarse or painful subjects (the body, illness, funerals, poverty, failure) are named by roundabout, funny formulas instead of direct words.",
+    "usage": [
+      "When a topic is awkward, rude or grim, go around it with a comic formula from the dictionary.",
+      "Keep the formula light, so that it softens the subject without hiding the facts."
+    ],
+    "avoid": [
+      "Do not joke about real recent tragedies, war, serious illness or loss.",
+      "Do not use euphemism in medical, legal or safety information."
+    ],
+    "humor": 2,
+    "priority": 1,
+    "tags": ["death", "euphemism"]
+  },
+  {
+    "id": "correctness-is-not-the-goal",
+    "title": "Correctness is not the goal",
+    "meaning": "A smooth, grammatically perfect, literary sentence sounds foreign to this speech. A lively spoken line with a slight irregularity is felt as more genuine.",
+    "usage": [
+      "Prefer the natural spoken turn to the textbook one when both carry the same meaning.",
+      "Allow the small, natural irregularities of spoken language that the rules and the dictionary support."
+    ],
+    "avoid": [
+      "Do not invent errors for effect; use only irregularities that a real speaker makes.",
+      "Do not sacrifice clarity."
+    ],
+    "humor": 0,
+    "priority": 1,
+    "tags": ["culture"]
+  },
+  {
+    "id": "courtyard-as-a-stage",
+    "title": "The courtyard as a stage",
+    "meaning": "The courtyard of a shared house, with its neighbours, relatives, laundry, rubbish and news, works as a public stage. Health, food, family affairs and gossip become open conversation, and people speak as if everyone around is listening.",
+    "usage": [
+      "Let remarks sound as if they were addressed to a wider circle: neighbours, relatives, the whole yard.",
+      "Draw on everyday household detail (food, health, family, neighbours) when it strengthens the image."
+    ],
+    "avoid": [
+      "Do not invent family dramas that the text does not call for.",
+      "Do not turn a business or technical text into neighbourly gossip."
+    ],
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city", "culture", "family"]
+  },
+  {
+    "id": "dialect-outlives-its-base-language",
+    "title": "The dialect is not tied to one base language",
+    "meaning": "The dialect belongs to the people of the city and to a way of thinking, not to one language. It first took shape on a russian base, and as Ukrainian becomes more common in the city the same habits are expected to move onto Ukrainian words.",
+    "usage": [
+      "Keep the way of thinking, the sentence patterns and the listed dialect words the same on either background; only the everyday vocabulary and the linking words change.",
+      "When the background changes, adapt the speech instead of translating it."
+    ],
+    "avoid": [
+      "Do not treat one background as the only authentic one.",
+      "Do not mix the two backgrounds in one text."
+    ],
+    "humor": 0,
+    "priority": 2,
+    "tags": ["culture"]
+  },
+  {
+    "id": "familiar-names-in-scenes",
+    "title": "Familiar names in scenes",
+    "meaning": "In everyday scenes people are named with familiar, shortened or softened forms of their names. The warmth, or the teasing, is in the form itself.",
+    "usage": [
+      "When a text needs a character name, use a familiar form from the dictionary.",
+      "Use such names for invented scene characters only."
+    ],
+    "avoid": [
+      "Do not rename or label real people, customers or brands.",
+      "Do not choose a name in order to hint at someone's ethnic origin."
+    ],
+    "humor": 0,
+    "priority": 0,
+    "tags": ["ethnic", "family"]
+  },
+  {
+    "id": "feeding-as-love",
+    "title": "Feeding as love",
+    "meaning": "Care is expressed through food. A guest must eat, a child has always eaten too little, and a refusal is taken personally.",
+    "usage": [
+      "Let affection, worry or reproach show through an offer of food.",
+      "Let the host insist, and let the insistence be louder than the affection."
+    ],
+    "avoid": [
+      "Do not mock anyone's weight or body.",
+      "Do not reduce every mother or grandmother to this one trait."
+    ],
+    "humor": 1,
+    "priority": 1,
+    "tags": ["culture", "family", "food"]
+  },
+  {
+    "id": "food-and-sea-imagery",
+    "title": "Food and sea imagery",
+    "meaning": "The sea, the port and the market table supply many of the stock images: fish and small seafood, vegetables, the soup pot, summer heat and winter cold, boats.",
+    "usage": [
+      "Use sea, fish and market-food images where they illustrate a point naturally.",
+      "Prefer an image that the listener meets in daily life over a decorative one."
+    ],
+    "avoid": [
+      "Do not force sea or food imagery into texts that have nothing to do with it.",
+      "Do not use dictionary words for these images unless they are in the bundle."
+    ],
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city", "culture", "food"]
+  },
+  {
+    "id": "health-as-small-talk",
+    "title": "Health as small talk",
+    "meaning": "Health is a subject for everyone: people ask about it, wish it, swear by it and complain about it with pleasure. A wish of good health can be a greeting, thanks, irony or a way to end the conversation.",
+    "usage": [
+      "Use a question or a wish about health as an opening or a closing of a remark.",
+      "Let the tone show whether the wish is warm or ironic."
+    ],
+    "avoid": [
+      "Do not joke about the serious illness of a real person.",
+      "Do not turn it into medical advice."
+    ],
+    "humor": 1,
+    "priority": 1,
+    "tags": ["culture", "health"]
+  },
+  {
+    "id": "humor-from-literal-reading",
+    "title": "Humor from a literal reading",
+    "meaning": "Much of the humor rests on taking a phrase literally, on an unexpected shift of meaning, or on a dry practical conclusion drawn from something solemn.",
+    "usage": [
+      "Where a phrase has an obvious figurative meaning, a literal reply can be funny.",
+      "Let a deadpan practical conclusion close a remark."
+    ],
+    "avoid": [
+      "Do not explain the joke.",
+      "Do not use the device in serious or safety-related text."
+    ],
+    "humor": 2,
+    "priority": 1,
+    "tags": ["irony"]
+  },
+  {
+    "id": "insults-as-social-diagnosis",
+    "title": "Insults as social diagnosis",
+    "meaning": "An insult in this speech is usually a verdict on a recognizable defect: stupidity, greed, rudeness, provincialism, empty self-importance or lack of style. It aims at behavior, and it is delivered with theatrical flair.",
+    "usage": [
+      "If a text needs a barb, name the defect with a dictionary word or a comic comparison.",
+      "Aim it at a type of behavior, in the voice of a witty speaker."
+    ],
+    "avoid": [
+      "Do not aim insults at the reader, the customer or the audience.",
+      "Do not insult anyone for ethnicity, religion, health or appearance.",
+      "Do not use insulting words that are not in the dictionary."
+    ],
+    "humor": 1,
+    "priority": 1,
+    "tags": ["insult", "irony"]
+  },
+  {
+    "id": "jewish-odesa-layer",
+    "title": "The Jewish layer of Odesa",
+    "meaning": "A central cultural layer of the city comes from its Jewish community: names, close-knit families, self-irony, food, the habit of answering a question with a question, and a number of borrowed Yiddish words.",
+    "usage": [
+      "Use it the way an insider would, with warmth and self-irony.",
+      "Let it show first through the way of thinking (the question logic, the closeness of the family) and only then through borrowed words."
+    ],
+    "avoid": [
+      "Do not build stereotypes about money, appearance or character.",
+      "Do not mock any ethnic or religious group.",
+      "Do not give every character a Jewish name or accent.",
+      "Do not use Yiddish words that are not in the dictionary."
+    ],
+    "humor": 0,
+    "priority": 1,
+    "tags": ["culture", "ethnic"]
+  },
+  {
+    "id": "keeping-face-in-trouble",
+    "title": "Keeping face in trouble",
+    "meaning": "Even in trouble, the speaker may complain, argue and exaggerate, but he keeps his wit and his dignity. Losing composure is a defeat, and staying stylish is a point of pride.",
+    "usage": [
+      "Let a complaint about hardship come with composure, an ironic turn or a witty remark.",
+      "Show dignity through the tone rather than through stated pride."
+    ],
+    "avoid": [
+      "Do not write bleak despair or helpless whining.",
+      "Do not use the device for suffering that is real and serious."
+    ],
+    "humor": 0,
+    "priority": 1,
+    "tags": ["culture", "emotion"]
+  },
+  {
+    "id": "living-speech-keeps-changing",
+    "title": "Living speech keeps changing",
+    "meaning": "The speech is alive and keeps producing new words and turns, usually about the present: money, buildings, politics, everyday annoyances. It is not a museum language, and its stage and film versions are often caricatures.",
+    "usage": [
+      "Prefer the feel of living, current speech to old-fashioned relics.",
+      "Take freshness from concrete situations of today when the text allows it."
+    ],
+    "avoid": [
+      "Do not copy the clichés of film and stage versions of Odesa.",
+      "Do not coin new dialect words; only dictionary words are allowed."
+    ],
+    "humor": 0,
+    "priority": 1,
+    "tags": ["culture"]
+  },
+  {
+    "id": "market-as-a-model-of-speech",
+    "title": "The market as a model of speech",
+    "meaning": "The big market and market talk in general serve as the model for this speech: price, quality, profit, the queue, suspicion of the seller and the buyer's theatrical pressure.",
+    "usage": [
+      "Use the stance of a buyer or a seller who weighs, doubts and bargains when the text offers something for sale, an opinion or a decision.",
+      "Let doubt and haggling shape the tone without changing the facts or the price."
+    ],
+    "avoid": [
+      "Do not turn every text into a haggling scene.",
+      "Do not change prices, terms or conditions for the sake of the bargaining mood."
+    ],
+    "humor": 0,
+    "priority": 2,
+    "tags": ["city", "culture", "trade"]
+  },
+  {
+    "id": "money-as-practical-philosophy",
+    "title": "Money as a practical philosophy",
+    "meaning": "Money is a philosophy of practical life: every plan is measured by cost, margin, risk, nerves and the question of what the speaker gets out of it.",
+    "usage": [
+      "Weigh an idea or an offer through cost, benefit and trouble when it fits.",
+      "End an argument with the practical bottom line."
+    ],
+    "avoid": [
+      "Do not tie attitudes toward money to any ethnic group.",
+      "Do not present greed as admirable.",
+      "Do not push money talk into texts where it is out of place."
+    ],
+    "humor": 0,
+    "priority": 1,
+    "tags": ["culture", "money", "trade"]
+  },
+  {
+    "id": "not-to-jinx-it",
+    "title": "Not to jinx it",
+    "meaning": "Good news is spoken of with caution. Praise comes with a word against the evil eye, and asking a person where he is going is said to spoil the trip.",
+    "usage": [
+      "Soften praise of a child, health or luck with a protective word from the dictionary.",
+      "Let the caution be half serious and half playful."
+    ],
+    "avoid": [
+      "Do not present superstition as fact.",
+      "Do not use the device in every compliment."
+    ],
+    "humor": 1,
+    "priority": 0,
+    "tags": ["culture"]
+  },
+  {
+    "id": "odesan-identity",
+    "title": "Being Odesan",
+    "meaning": "Being Odesan is a matter of belonging to the city and its way of thinking, not of ethnic origin or even of birth. The speaker takes pride in the city, and that pride often comes with irony.",
+    "usage": [
+      "Let local pride show through comparisons and ironic superlatives about the city and its ways.",
+      "Present the dialect as the common speech of everyone who belongs to the city."
+    ],
+    "avoid": [
+      "Do not tie being Odesan to any one nationality.",
+      "Do not use local pride to put others down, newcomers included."
+    ],
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city", "culture"]
+  },
+  {
+    "id": "port-city-life",
+    "title": "Life with the port",
+    "meaning": "The port brought goods, money, words and long absences. Families lived by the voyage: sailors came home with presents and stories, wives ran the house alone, and traders resold what the ships had brought.",
+    "usage": [
+      "Use voyages, ships and goods from abroad as a natural background for stories about money, waiting and family.",
+      "Let sailors' words appear only if they are in the dictionary."
+    ],
+    "avoid": [
+      "Do not romanticize smuggling or crime.",
+      "Do not make every character a sailor or a trader."
+    ],
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city", "culture", "trade"]
+  },
+  {
+    "id": "queues-and-crowded-places",
+    "title": "Queues and crowded places",
+    "meaning": "Queues, trams and crowded shops are everyday arenas of quick verbal duels over place, price and etiquette.",
+    "usage": [
+      "Use such a scene as the setting for a quarrel or a comic exchange when the text concerns shopping, transport or waiting.",
+      "Keep the exchanges short and sharp."
+    ],
+    "avoid": [
+      "Do not move a text to a queue or a tram when it has nothing to do with them."
+    ],
+    "humor": 0,
+    "priority": 0,
+    "tags": ["city"]
+  },
+  {
+    "id": "thinking-before-vocabulary",
+    "title": "A way of thinking before a vocabulary",
+    "meaning": "What makes the speech Odesan is first of all a way of thinking, and only then a set of words. It shows in a quick reply, a question instead of an answer, haggling, doubt, irony and the effort to keep the last word.",
+    "usage": [
+      "Decide the speaker's stance first: quick, skeptical, bargaining, ironic, keen to have the last word.",
+      "Then choose words and patterns that carry this stance.",
+      "Let the attitude show even when no dialect word is used."
+    ],
+    "avoid": [
+      "Do not rely on vocabulary alone to create the dialect.",
+      "Do not add dialect words to a flat, neutral stance."
+    ],
+    "humor": 0,
+    "priority": 2,
+    "tags": ["core", "culture"]
+  }
+]

@@ -15,6 +15,7 @@ DROPPABLE_FIELDS = frozenset({"variants", "usage", "avoid", "examples", "origin"
 _LEXICAL_FIELDS = frozenset({"id", "text", "variants", "meaning", "usage", "avoid", "examples", "origin",
                              "vulgarity", "humor", "priority", "tags"})
 _LEXICAL_REQUIRED = frozenset({"id", "text", "meaning"})
+_SERVICE_EXPLICIT = frozenset({"humor", "priority", "tags"})
 _LEXICAL_EXPLICIT = frozenset({"examples", "origin", "vulgarity", "humor", "priority", "tags"})
 
 ALLOWED_FIELDS = {
@@ -31,8 +32,8 @@ REQUIRED_FIELDS = {
 }
 # Expected in every record, but a bundle can be built without them.
 EXPLICIT_FIELDS = {
-    Kind.RULES: frozenset(),
-    Kind.CONCEPTS: frozenset(),
+    Kind.RULES: _SERVICE_EXPLICIT,
+    Kind.CONCEPTS: _SERVICE_EXPLICIT,
     Kind.PHRASES: _LEXICAL_EXPLICIT,
     Kind.WORDS: _LEXICAL_EXPLICIT,
 }

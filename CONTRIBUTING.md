@@ -46,7 +46,7 @@ Credit for the data goes to the project as a whole ("LLM Dialects and contributo
 2. Copy an example record from [`docs/FORMAT.md`](docs/FORMAT.md) and fill it in.
 3. Give the record a stable `id` and keep the file sorted by `id`.
 4. In a dialect with several backgrounds, adapt words and phrases for **every** background. Only rules may belong to a single background.
-5. Set `vulgarity`, `humor`, `priority` and `tags` (leave the defaults out).
+5. Set `humor`, `priority` and `tags` in every record, and also `origin` and `vulgarity` in words and phrases. Write them even at their usual values.
 6. Explain `usage` and, wherever it helps, `avoid`: knowing **when not to use** an entry is as valuable as knowing when to use it.
 7. Check your record against the checklist at the end of `FORMAT.md` and make sure the JSON is valid.
 

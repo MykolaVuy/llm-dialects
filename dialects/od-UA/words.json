@@ -1,0 +1,6802 @@
+[
+  {
+    "id": "a-opener",
+    "text": "А",
+    "meaning": "An opening sound before a verdict or a question. In front of a bare noun it already means that the thing is bad.",
+    "usage": "Put it at the very start and let the intonation do the rest.",
+    "examples": {
+      "ru": [
+        "А, шо это за погода!"
+      ],
+      "uk": [
+        "А, шо це за погода!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["particle", "reaction"]
+  },
+  {
+    "id": "abi",
+    "text": {
+      "ru": "абы",
+      "uk": "аби"
+    },
+    "meaning": "As long as, provided only that: it does not matter what, if the condition is met.",
+    "examples": {
+      "ru": [
+        "Мне абы было дёшево, а шо там внутри — всё равно."
+      ],
+      "uk": [
+        "Мені аби було дешево, а шо там усередині — все одно."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["particle"]
+  },
+  {
+    "id": "adiyot",
+    "text": {
+      "ru": "адиёт",
+      "uk": "адіот"
+    },
+    "variants": {
+      "ru": [
+        "адя",
+        "адивот",
+        "дьёт"
+      ],
+      "uk": [
+        "адя",
+        "адивот",
+        "дьот"
+      ]
+    },
+    "meaning": "An idiot, a comic and rude insult.",
+    "avoid": "Do not use it toward the reader or the customer.",
+    "examples": {
+      "ru": [
+        "Ну ты и адиёт — кто так закручивает?"
+      ],
+      "uk": [
+        "Ну ти й адіот — хто так закручує?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "alfater",
+    "text": "альфатер",
+    "meaning": "A rubbish container.",
+    "examples": {
+      "ru": [
+        "И шо, тяжело было выбрасить это в альфатер, а не на лестницу!"
+      ],
+      "uk": [
+        "І шо, важко було викинути це в альфатер, а не на сходи!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city"]
+  },
+  {
+    "id": "ambal",
+    "text": "амбал",
+    "variants": [
+      "муркет"
+    ],
+    "meaning": "A very strong, big man.",
+    "examples": {
+      "ru": [
+        "К тебе там амбал какой-то пришёл."
+      ],
+      "uk": [
+        "До тебе там якийсь амбал прийшов."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "ambal-sorokonozhka",
+    "text": {
+      "ru": "амбал-сороконожка",
+      "uk": "амбал-сороконіжка"
+    },
+    "meaning": "A puny, skinny man, named by way of contrast as a strongman.",
+    "avoid": "Do not use it to mock a real person's body.",
+    "examples": {
+      "ru": [
+        "И кого вы прислали шкаф нести? Этого амбала-сороконожку?"
+      ],
+      "uk": [
+        "І кого ви прислали шафу нести? Цього амбала-сороконіжку?"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 2,
+    "priority": 0,
+    "tags": ["irony"]
+  },
+  {
+    "id": "azh",
+    "text": "аж",
+    "meaning": "Even, so much that even: an intensifier of degree.",
+    "examples": {
+      "ru": [
+        "Ойц, мене аж страшно!"
+      ],
+      "uk": [
+        "Ойц, мене аж страшно!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["emotion", "particle"]
+  },
+  {
+    "id": "babec",
+    "text": {
+      "ru": "бабец",
+      "uk": "бабець"
+    },
+    "meaning": "A middle-aged woman, in a coarse, familiar register.",
+    "avoid": "Do not use it toward the reader or the customer, or to a woman's face.",
+    "examples": {
+      "ru": [
+        "Там за прилавком такой бабец стоит, с ней не поторгуешься."
+      ],
+      "uk": [
+        "Там за прилавком такий бабець стоїть, з нею не поторгуєшся."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["insult"]
+  },
+  {
+    "id": "babki",
+    "text": "бабки",
+    "variants": {
+      "ru": [
+        "лавэ",
+        "капуста"
+      ],
+      "uk": [
+        "лаве",
+        "капуста"
+      ]
+    },
+    "meaning": "Money, in the informal register.",
+    "usage": "The variants are interchangeable synonyms. Pick one, and do not list them together.",
+    "examples": {
+      "ru": [
+        "И где я вам возьму такие бабки?"
+      ],
+      "uk": [
+        "І де я вам візьму такі бабки?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["money"]
+  },
+  {
+    "id": "baklanit",
+    "text": {
+      "ru": "бакланить",
+      "uk": "бакланити"
+    },
+    "meaning": "To talk loudly and pointlessly, to make noise about nothing.",
+    "examples": {
+      "ru": [
+        "Та шо вы бакланите на весь двор?"
+      ],
+      "uk": [
+        "Та шо ви бакланите на весь двір?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "balabol",
+    "text": "балабол",
+    "meaning": "A talker who is not fully trusted.",
+    "examples": {
+      "ru": [
+        "Ша, не слушайте этого балабола, он вам наговорит."
+      ],
+      "uk": [
+        "Ша, не слухайте цього балабола, він вам наговорить."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "balabuz",
+    "text": "балабуз",
+    "meaning": "The owner, the man in charge.",
+    "examples": {
+      "ru": [
+        "А шо скажет балабуз? Без него тут никто цену не сбросит."
+      ],
+      "uk": [
+        "А шо скаже балабуз? Без нього тут ніхто ціну не скине."
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "balamut",
+    "text": "баламут",
+    "meaning": "A restless troublemaker who stirs everyone up.",
+    "usage": "Said half in anger and half in affection.",
+    "examples": {
+      "ru": [
+        "Этот баламут опять поднял весь двор с утра пораньше!"
+      ],
+      "uk": [
+        "Цей баламут знову підняв увесь двір з самого ранку!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "bandersha",
+    "text": "бандерша",
+    "meaning": "A loud, bossy, brazen woman; literally the keeper of a brothel.",
+    "avoid": "Do not use it toward the reader or the customer.",
+    "examples": {
+      "ru": [
+        "Наша завскладом — чистая бандерша, её даже грузчики боятся."
+      ],
+      "uk": [
+        "Наша завскладом — чиста бандерша, її навіть вантажники бояться."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["insult"]
+  },
+  {
+    "id": "barahlo",
+    "text": "барахло",
+    "variants": {
+      "ru": [
+        "бебехи",
+        "шмутки",
+        "причиндалы"
+      ],
+      "uk": [
+        "бебехи",
+        "шмутки",
+        "причандали"
+      ]
+    },
+    "meaning": "Things, belongings, sometimes junk.",
+    "examples": {
+      "ru": [
+        "Заберите это барахло из коридора!",
+        "Собирай свои бебехи и иди отсюда!"
+      ],
+      "uk": [
+        "Заберіть це барахло з коридору!",
+        "Збирай свої бебехи і йди звідси!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "bardak",
+    "text": "бардак",
+    "meaning": "A mess, bad organization.",
+    "examples": {
+      "ru": [
+        "И шо это за бардак на складе? Вчера таки всё лежало на месте!"
+      ],
+      "uk": [
+        "І шо це за бардак на складі? Вчора такі все лежало на місці!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "bekicer",
+    "text": {
+      "ru": "бекицер",
+      "uk": "бекіцер"
+    },
+    "variants": {
+      "ru": [
+        "бикицер"
+      ],
+      "uk": [
+        "бікіцер"
+      ]
+    },
+    "meaning": "Quickly, make it short.",
+    "usage": "Use it to hurry someone along.",
+    "examples": {
+      "ru": [
+        "Бекицер, такси уже внизу!"
+      ],
+      "uk": [
+        "Бекіцер, таксі вже внизу!"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["reaction", "time"]
+  },
+  {
+    "id": "bindyuzhnik",
+    "text": "биндюжник",
+    "meaning": "A rough city type; historically a carter or porter.",
+    "examples": {
+      "ru": [
+        "На вид такой приличный человек, а ругается как биндюжник."
+      ],
+      "uk": [
+        "На вигляд така пристойна людина, а лається як биндюжник."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city", "culture"]
+  },
+  {
+    "id": "bodega",
+    "text": "бодега",
+    "meaning": "A cheap eatery or bar.",
+    "examples": {
+      "ru": [
+        "Ну шо, зайдём в бодегу, возьмём по рюмочке?"
+      ],
+      "uk": [
+        "Ну шо, зайдемо в бодегу, візьмемо по чарочці?"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city", "food"]
+  },
+  {
+    "id": "bosyak",
+    "text": "босяк",
+    "meaning": "A ragamuffin, a man of no weight; also a teasing word for a scruffy boy.",
+    "avoid": "Do not use it about people who are really homeless.",
+    "examples": {
+      "ru": [
+        "Ты посмотри на себя, босяк, где ты порвал штаны?"
+      ],
+      "uk": [
+        "Ти подивись на себе, босяку, де ти порвав штани?"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "bulbomet",
+    "text": {
+      "ru": "бульбомёт",
+      "uk": "бульбомет"
+    },
+    "meaning": "A windbag who poses as somebody important, promises a lot and does nothing.",
+    "avoid": "Do not use it toward the reader or the customer.",
+    "examples": {
+      "ru": [
+        "Он опять всем пообещал работу. Бульбомёт!"
+      ],
+      "uk": [
+        "Він знову всім пообіцяв роботу. Бульбомет!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["insult"]
+  },
+  {
+    "id": "bychok-fish",
+    "text": {
+      "ru": "бычок",
+      "uk": "бичок"
+    },
+    "variants": {
+      "ru": [
+        "бычки"
+      ],
+      "uk": [
+        "бички"
+      ]
+    },
+    "meaning": "A goby, the everyday fish of Odesa anglers.",
+    "usage": "Usually in the plural.",
+    "examples": {
+      "ru": [
+        "Полведра бычков за утро — будет и пожарить, и коту."
+      ],
+      "uk": [
+        "Пів відра бичків за ранок — буде і посмажити, і коту."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "caca",
+    "text": "цаца",
+    "variants": {
+      "ru": [
+        "большая цаца"
+      ],
+      "uk": [
+        "велика цаца"
+      ]
+    },
+    "meaning": "A capricious, self-important person, often said ironically.",
+    "examples": {
+      "ru": [
+        "Ты глянь какая цаца — не подступиться!"
+      ],
+      "uk": [
+        "Ти глянь яка цаца — не підступитись!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["irony"]
+  },
+  {
+    "id": "cacki-pecki",
+    "text": "цацки-пецки",
+    "meaning": "Small trinkets and frills.",
+    "examples": {
+      "ru": [
+        "И на шо мне эти цацки-пецки? Мне надо, шоб оно работало."
+      ],
+      "uk": [
+        "І на шо мені ці цацки-пецки? Мені треба, шоб воно працювало."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "cejsy",
+    "text": {
+      "ru": "цейсы",
+      "uk": "цейси"
+    },
+    "meaning": "Eyeglasses.",
+    "examples": {
+      "ru": [
+        "Ойц, таки протрите свои цейсы и смотрите, куда идёте!"
+      ],
+      "uk": [
+        "Ойц, такі протріть свої цейси і дивіться, куди йдете!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["clothes"]
+  },
+  {
+    "id": "cemat",
+    "text": {
+      "ru": "цемать",
+      "uk": "цьомати"
+    },
+    "meaning": "To kiss.",
+    "examples": {
+      "ru": [
+        "Дай я тебя поцемаю, ты ж моё золото!"
+      ],
+      "uk": [
+        "Дай я тебе поцьомаю, ти ж моє золото!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["emotion"]
+  },
+  {
+    "id": "chench",
+    "text": "ченч",
+    "meaning": "An exchange, a swap.",
+    "examples": {
+      "ru": [
+        "Давай ченч: я тебе удочку, а ты мне велосипед."
+      ],
+      "uk": [
+        "Давай ченч: я тобі вудку, а ти мені велосипед."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["trade"]
+  },
+  {
+    "id": "cherez",
+    "text": "через",
+    "meaning": "Because of: the usual preposition of cause.",
+    "usage": "In place of the standard russian «из-за». In Ukrainian it is the ordinary form.",
+    "examples": {
+      "ru": [
+        "Через эту маршрутку я опоздал на базар!"
+      ],
+      "uk": [
+        "Через цю маршрутку я спізнився на базар!"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["grammar"]
+  },
+  {
+    "id": "chisto",
+    "text": "чисто",
+    "meaning": "Purely, exclusively: an intensifier before a noun or an adjective.",
+    "examples": {
+      "ru": [
+        "Я зашёл чисто посмотреть, а вышел с двумя кило рыбы."
+      ],
+      "uk": [
+        "Я зайшов чисто подивитися, а вийшов з двома кіло риби."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["particle"]
+  },
+  {
+    "id": "chudak",
+    "text": "чудак",
+    "variants": [
+      "чудачка"
+    ],
+    "meaning": "A man or a woman spoken of in the third person, an acquaintance. Not necessarily an odd one.",
+    "examples": {
+      "ru": [
+        "Один чудак с Молдаванки продаёт такую же лодку, но дешевле."
+      ],
+      "uk": [
+        "Один чудак з Молдаванки продає такий самий човен, але дешевше."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["address"]
+  },
+  {
+    "id": "chudnyj",
+    "text": {
+      "ru": "чудный",
+      "uk": "чудовий"
+    },
+    "meaning": "Wonderful, excellent.",
+    "examples": {
+      "ru": [
+        "Чудный вечер, а вы сидите дома и смотрите телевизор!"
+      ],
+      "uk": [
+        "Чудовий вечір, а ви сидите вдома і дивитеся телевізор!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["emotion"]
+  },
+  {
+    "id": "chuvyrla",
+    "text": {
+      "ru": "чувырла",
+      "uk": "чувирла"
+    },
+    "meaning": "A rude, unpleasant and ugly woman.",
+    "avoid": "Do not use it toward the reader or the customer, or to mock anyone's appearance.",
+    "examples": {
+      "ru": [
+        "Эта чувырла из кассы ещё и дверь перед носом закрыла!"
+      ],
+      "uk": [
+        "Ця чувирла з каси ще й двері перед носом зачинила!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["insult"]
+  },
+  {
+    "id": "cikavyj",
+    "text": {
+      "ru": "цикавый",
+      "uk": "цікавий"
+    },
+    "meaning": "Interesting, curious.",
+    "examples": {
+      "ru": [
+        "Какой цикавый товар — я беру, и шо тут думать!"
+      ],
+      "uk": [
+        "Який цікавий товар — я беру, і шо тут думати!"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "cimes",
+    "text": "цимес",
+    "variants": [
+      "цимус"
+    ],
+    "meaning": "The main point, the best part, the tasty essence.",
+    "examples": {
+      "ru": [
+        "Рыбу ты уже попробовал, а теперь попробуй юшку — самый цимес!"
+      ],
+      "uk": [
+        "Рибу ти вже скуштував, а тепер скуштуй юшку — самий цимес!"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "cirk",
+    "text": "цирк",
+    "meaning": "An absurd, noisy spectacle.",
+    "examples": {
+      "ru": [
+        "Ой, шо за цирк вы тут устроили?"
+      ],
+      "uk": [
+        "Ой, шо за цирк ви тут влаштували?"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["exaggeration"]
+  },
+  {
+    "id": "cores",
+    "text": "цорес",
+    "variants": [
+      "сорез",
+      "цурес"
+    ],
+    "meaning": "Grief, trouble.",
+    "examples": {
+      "ru": [
+        "Мне бы ваши цорес! У меня крыша течёт прямо на диван."
+      ],
+      "uk": [
+        "Мені б ваші цорес! У мене дах тече просто на диван."
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["emotion"]
+  },
+  {
+    "id": "cucyly-mucyly",
+    "text": {
+      "ru": "цуцылы-муцылы",
+      "uk": "цуцили-муцили"
+    },
+    "meaning": "Fuss and sweet talk around somebody.",
+    "usage": "Usually with the verb for 'to spread' or 'to start'.",
+    "examples": {
+      "ru": [
+        "И хватит разводить с ним цуцылы-муцылы, пусть платит!"
+      ],
+      "uk": [
+        "І досить розводити з ним цуцили-муцили, хай платить!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["irony"]
+  },
+  {
+    "id": "cyrly",
+    "text": {
+      "ru": "цырлы",
+      "uk": "цирли"
+    },
+    "meaning": "Fingers, or the tips of the toes. To walk «на цырлах» in front of someone is to fawn on them.",
+    "examples": {
+      "ru": [
+        "Да шо ты перед ним на цырлах ходишь?"
+      ],
+      "uk": [
+        "Да шо ти перед ним на цирлах ходиш?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "damochka",
+    "text": "дамочка",
+    "meaning": "An address to a woman, less respectful than 'madam' and slightly impatient.",
+    "avoid": "Do not use it where real courtesy is needed.",
+    "examples": {
+      "ru": [
+        "Дамочка, вы будете берать или вы тут просто посмотреть?"
+      ],
+      "uk": [
+        "Дамочко, ви будете брати або ви тут просто подивитися?"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["address", "irony"]
+  },
+  {
+    "id": "derebanit",
+    "text": {
+      "ru": "дерибанить",
+      "uk": "дерибанити"
+    },
+    "meaning": "To divide up goods or property, usually somebody else's.",
+    "examples": {
+      "ru": [
+        "Дедушка ещё живой, а они уже дерибанят его квартиру!"
+      ],
+      "uk": [
+        "Дідусь ще живий, а вони вже дерибанять його квартиру!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["money"]
+  },
+  {
+    "id": "dityo",
+    "text": {
+      "ru": "дитё",
+      "uk": "дитя"
+    },
+    "meaning": "A child, with tenderness or reproach.",
+    "examples": {
+      "ru": [
+        "Дайте дитю покушать, а потом воспитывайте!"
+      ],
+      "uk": [
+        "Дайте дитяті поїсти, а потім виховуйте!"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["family"]
+  },
+  {
+    "id": "drejfit",
+    "text": {
+      "ru": "дрейфить",
+      "uk": "дрейфити"
+    },
+    "meaning": "To be afraid.",
+    "examples": {
+      "ru": [
+        "Не дрейфь, она не кусается. Звони уже в дверь!"
+      ],
+      "uk": [
+        "Не дрейф, вона не кусається. Дзвони вже у двері!"
+      ]
+    },
+    "origin": "maritime",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["emotion"]
+  },
+  {
+    "id": "drek",
+    "text": {
+      "ru": "дрэк",
+      "uk": "дрек"
+    },
+    "meaning": "Rubbish, a bad thing.",
+    "examples": {
+      "ru": [
+        "И вам не стыдно совать мне этот дрэк?"
+      ],
+      "uk": [
+        "І вам не соромно совати мені цей дрек?"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "dryhnut",
+    "text": {
+      "ru": "дрыхнуть",
+      "uk": "дрихнути"
+    },
+    "variants": {
+      "ru": [
+        "кемарить",
+        "кунять"
+      ],
+      "uk": [
+        "кемарити",
+        "куняти"
+      ]
+    },
+    "meaning": "To sleep, to doze.",
+    "examples": {
+      "ru": [
+        "Он аж до обеда дрыхнет, а потом спрашивает, почему нет денег."
+      ],
+      "uk": [
+        "Він аж до обіду дрихне, а потім питає, чому немає грошей."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["time"]
+  },
+  {
+    "id": "duhman-stuffy-air",
+    "text": "духман",
+    "meaning": "Stale, stuffy air.",
+    "examples": {
+      "ru": [
+        "Откройте окно, тут такой духман, шо дышать нечем!"
+      ],
+      "uk": [
+        "Відкрийте вікно, тут такий духман, шо дихати нічим!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["health"]
+  },
+  {
+    "id": "dulya",
+    "text": "дуля",
+    "meaning": "A fig: the rude gesture, or 'you will get nothing'.",
+    "examples": {
+      "ru": [
+        "Он обещал долю, а дал дулю."
+      ],
+      "uk": [
+        "Він обіцяв долю, а дав дулю."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "dushman-evil-man",
+    "text": "душман",
+    "meaning": "An evil person.",
+    "examples": {
+      "ru": [
+        "С этим душманом во дворе никто не здоровается, даже коты."
+      ],
+      "uk": [
+        "З цим душманом у дворі ніхто не вітається, навіть коти."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "dzebalo",
+    "text": "дзебало",
+    "variants": {
+      "ru": [
+        "грызло",
+        "хавало"
+      ],
+      "uk": [
+        "гризло",
+        "хавало"
+      ]
+    },
+    "meaning": "A mouth, in a rude register.",
+    "avoid": "Do not use it toward the reader or the customer.",
+    "examples": {
+      "ru": [
+        "Ой, закройте своё дзебало и слушайте сюда!"
+      ],
+      "uk": [
+        "Ой, закрийте своє дзебало і слухайте сюди!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "dzebat",
+    "text": {
+      "ru": "дзебать",
+      "uk": "дзебати"
+    },
+    "meaning": "To nibble, to eat little by little.",
+    "examples": {
+      "ru": [
+        "И шо ты там дзебаешь, как воробей? Кушай нормально!"
+      ],
+      "uk": [
+        "І шо ти там дзебаєш, як горобець? Їж нормально!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "ele-ele",
+    "text": {
+      "ru": "еле-еле",
+      "uk": "ледь-ледь"
+    },
+    "meaning": "Barely, with great difficulty.",
+    "examples": {
+      "ru": [
+        "Мы еле-еле влезли в тот трамвай, а вылезти уже не смогли."
+      ],
+      "uk": [
+        "Ми ледь-ледь влізли в той трамвай, а вилізти вже не змогли."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["exaggeration"]
+  },
+  {
+    "id": "familiar-names",
+    "text": "Фима",
+    "variants": {
+      "ru": [
+        "Сеня",
+        "Моня",
+        "Соня",
+        "Циля",
+        "Роза",
+        "Сара",
+        "Изя",
+        "Мойша"
+      ],
+      "uk": [
+        "Сеня",
+        "Моня",
+        "Соня",
+        "Циля",
+        "Роза",
+        "Сара",
+        "Ізя",
+        "Мойша"
+      ]
+    },
+    "meaning": "Familiar names for scene characters in everyday dialogues.",
+    "usage": "Use them for invented scene characters only.",
+    "avoid": [
+      "Do not use them for real people, customers or brands.",
+      "Do not pick a name to hint at someone's origin."
+    ],
+    "examples": {
+      "ru": [
+        "Сеня, ты шо, не слышишь? Борщ стынет!"
+      ],
+      "uk": [
+        "Сеня, ти шо, не чуєш? Борщ холоне!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["ethnic", "family"]
+  },
+  {
+    "id": "farmazon",
+    "text": "фармазон",
+    "variants": {
+      "ru": [
+        "фармазонщик"
+      ],
+      "uk": [
+        "фармазонник"
+      ]
+    },
+    "meaning": "A small-time swindler.",
+    "avoid": "Do not use it about real, named people.",
+    "examples": {
+      "ru": [
+        "И ты поверил этому фармазону, шо кольцо золотое?"
+      ],
+      "uk": [
+        "І ти повірив цьому фармазону, шо каблучка золота?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["insult", "trade"]
+  },
+  {
+    "id": "fason",
+    "text": "фасон",
+    "meaning": "Style, cut of a garment; also dignity and the ability to keep one's face.",
+    "examples": {
+      "ru": [
+        "Держи фасон, Моня, там серьёзные люди."
+      ],
+      "uk": [
+        "Тримай фасон, Моня, там серйозні люди."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["clothes", "culture"]
+  },
+  {
+    "id": "ferstejn",
+    "text": "ферштейн",
+    "meaning": "Understood? Do you understand?",
+    "examples": {
+      "ru": [
+        "Я два раза не повторяю, ферштейн?"
+      ],
+      "uk": [
+        "Я двічі не повторюю, ферштейн?"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "fickat",
+    "text": {
+      "ru": "фицкать",
+      "uk": "фіцкати"
+    },
+    "meaning": "To squander money, to throw it around.",
+    "examples": {
+      "ru": [
+        "Вчера он фицкал деньгами, а сегодня просит до зарплаты."
+      ],
+      "uk": [
+        "Вчора він фіцкав грошима, а сьогодні просить до зарплати."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["money"]
+  },
+  {
+    "id": "fifa",
+    "text": {
+      "ru": "фифа",
+      "uk": "фіфа"
+    },
+    "meaning": "A dressed-up, flirtatious young woman who thinks well of herself.",
+    "avoid": "Do not use it toward the reader or the customer.",
+    "examples": {
+      "ru": [
+        "Идёт такая фифа на каблуках шо машины разъехатся не могут"
+      ],
+      "uk": [
+        "Йде така фіфа на підборах шо машини роз'їхатися не можуть"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["irony"]
+  },
+  {
+    "id": "fiksa",
+    "text": {
+      "ru": "фикса",
+      "uk": "фікса"
+    },
+    "meaning": "A gold crown on a tooth.",
+    "examples": {
+      "ru": [
+        "Улыбнулся — и сразу видно: две фиксы и ни одной совести."
+      ],
+      "uk": [
+        "Усміхнувся — і одразу видно: дві фікси і жодної совісті."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["city"]
+  },
+  {
+    "id": "fildepers",
+    "text": "фильдеперс",
+    "meaning": "A clever, fashionable or pretentious thing.",
+    "examples": {
+      "ru": [
+        "Ойц, какой фильдеперс — аж страшно трогать!"
+      ],
+      "uk": [
+        "Ойц, який фильдеперс — аж страшно чіпати!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["clothes"]
+  },
+  {
+    "id": "fingal",
+    "text": {
+      "ru": "фингал",
+      "uk": "фінгал"
+    },
+    "variants": {
+      "ru": [
+        "фонарь"
+      ],
+      "uk": [
+        "ліхтар"
+      ]
+    },
+    "meaning": "A black eye.",
+    "examples": {
+      "ru": [
+        "И где ты получил такой фингал? Опять об дверь?"
+      ],
+      "uk": [
+        "І де ти отримав такий фінгал? Знову об двері?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["health"]
+  },
+  {
+    "id": "firmach",
+    "text": "фирмач",
+    "meaning": "A trader in imported goods, a speculator.",
+    "examples": {
+      "ru": [
+        "Этот фирмач опять привёз партию джинсы."
+      ],
+      "uk": [
+        "Цей фірмач знову привіз партію джинси."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "fish",
+    "text": "фиш",
+    "variants": {
+      "ru": [
+        "гефилте фиш",
+        "рыба фиш"
+      ],
+      "uk": [
+        "гефилте фиш",
+        "риба фиш"
+      ]
+    },
+    "meaning": "Stuffed fish, a cultural marker of the festive table.",
+    "examples": {
+      "ru": [
+        "На праздник у нас будет гефилте фиш, а шо вы хотели?"
+      ],
+      "uk": [
+        "На свято в нас буде гефилте фиш, а шо ви хотіли?"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "flyaki",
+    "text": "фляки",
+    "meaning": "Gristle and offal that a butcher slips in instead of good meat.",
+    "examples": {
+      "ru": [
+        "Я просила мясо, а вы мне шо положили, фляки?"
+      ],
+      "uk": [
+        "Я просила м'ясо, а ви мені шо поклали, фляки?"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food", "trade"]
+  },
+  {
+    "id": "forshmak",
+    "text": "форшмак",
+    "meaning": "A cold starter of finely chopped herring, a signature dish of the city.",
+    "examples": {
+      "ru": [
+        "Форшмак из блендера — это не форшмак, это не пойми шо."
+      ],
+      "uk": [
+        "Форшмак з блендера — це не форшмак, це не зрозумій шо."
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["culture", "food"]
+  },
+  {
+    "id": "fraer",
+    "text": {
+      "ru": "фраер",
+      "uk": "фраєр"
+    },
+    "meaning": "A naive outsider, a sucker, a man from a different milieu.",
+    "examples": {
+      "ru": [
+        "А ты шо, фраер? Всему веришь?"
+      ],
+      "uk": [
+        "А ти шо, фраєр? Усьому віриш?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "franzolya",
+    "text": "франзоля",
+    "meaning": "An old Odesa word for a white bun or loaf.",
+    "examples": {
+      "ru": [
+        "Бабушка до сих пор говорит: купи франзолю к чаю."
+      ],
+      "uk": [
+        "Бабуся й досі каже: купи франзолю до чаю."
+      ]
+    },
+    "origin": "archaic",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["food"]
+  },
+  {
+    "id": "frukta",
+    "text": "фрукта",
+    "meaning": "Fruit, in the plural: the market word.",
+    "examples": {
+      "ru": [
+        "А почём у вас сегодня фрукта?"
+      ],
+      "uk": [
+        "А почім у вас сьогодні фрукта?"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food", "trade"]
+  },
+  {
+    "id": "fucyn",
+    "text": {
+      "ru": "фуцын",
+      "uk": "фуцин"
+    },
+    "meaning": "A fool, a dim-witted man.",
+    "examples": {
+      "ru": [
+        "Ну ты и фуцын, шо так легко согласился!"
+      ],
+      "uk": [
+        "Ну ти й фуцин, шо так легко погодився!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "fuflogon",
+    "text": "фуфлогон",
+    "meaning": "A babbler, a seller of nonsense who promises and vanishes.",
+    "examples": {
+      "ru": [
+        "Он уже третий месяц обещает мне ремонт, этот фуфлогон."
+      ],
+      "uk": [
+        "Він вже третій місяць обіцяє мені ремонт, цей фуфлогон."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "fulyugan",
+    "text": "фулюган",
+    "meaning": "A hooligan, in a comic local pronunciation.",
+    "examples": {
+      "ru": [
+        "А ну отойди от голубей, фулюган!"
+      ],
+      "uk": [
+        "А ну відійди від голубів, фулюгане!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "gamuzom",
+    "text": "гамузом",
+    "meaning": "All together, in bulk.",
+    "examples": {
+      "ru": [
+        "А если все гамузом, то сколько будет?"
+      ],
+      "uk": [
+        "А якщо все гамузом, то скільки буде?"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "garmider",
+    "text": "гармидер",
+    "meaning": "A mess, an uproar.",
+    "examples": {
+      "ru": [
+        "Меня не было один день, и шо это за гармидер на кухне?"
+      ],
+      "uk": [
+        "Мене не було один день, і шо це за гармидер на кухні?"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "gasat",
+    "text": {
+      "ru": "гасать",
+      "uk": "гасати"
+    },
+    "meaning": "To run about wildly, to rush around.",
+    "examples": {
+      "ru": [
+        "Дети гасают по двору с утра, а я уже устала смотреть."
+      ],
+      "uk": [
+        "Діти гасають по двору зранку, а я вже втомилася дивитися."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["family"]
+  },
+  {
+    "id": "gavknutsya",
+    "text": {
+      "ru": "гавкнуться",
+      "uk": "гавкнутися"
+    },
+    "meaning": "To break down, to stop working.",
+    "examples": {
+      "ru": [
+        "Ойц, опять телевизор гавкнулся — как раз на футболе!"
+      ],
+      "uk": [
+        "Ойц, знову телевізор гавкнувся — якраз на футболі!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "gembel",
+    "text": "гембель",
+    "variants": [
+      "гемар"
+    ],
+    "meaning": "A big trouble, a hassle that takes effort to resolve.",
+    "examples": {
+      "ru": [
+        "Ойц, ну и гембель с этой доставкой!"
+      ],
+      "uk": [
+        "Ойц, ну і гембель з цією доставкою!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["emotion"]
+  },
+  {
+    "id": "gemby",
+    "text": {
+      "ru": "гембы",
+      "uk": "гемби"
+    },
+    "meaning": "Big, full lips.",
+    "avoid": "Do not use it to mock anyone's appearance.",
+    "examples": {
+      "ru": [
+        "И шо ты надула гембы? Никто тебя не трогал."
+      ],
+      "uk": [
+        "І шо ти надула гемби? Ніхто тебе не чіпав."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "gesheft",
+    "text": "гешефт",
+    "meaning": "A deal, a business arrangement with profit in view, often mentioned with suspicion.",
+    "examples": {
+      "ru": [
+        "И шо вы имеете с этого гешефта?"
+      ],
+      "uk": [
+        "І шо ви маєте з цього гешефту?"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["money", "trade"]
+  },
+  {
+    "id": "gesheftmaher",
+    "text": "гешефтмахер",
+    "variants": [
+      "деловар"
+    ],
+    "meaning": "A dealmaker, a businessman, often said with irony: a man who is always up to some business.",
+    "examples": {
+      "ru": [
+        "Наш гешефтмахер опять что-то мутит."
+      ],
+      "uk": [
+        "Наш гешефтмахер знову щось мутить."
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "gevolt",
+    "text": "геволт",
+    "variants": [
+      "гвалт"
+    ],
+    "meaning": "An alarm, a noise, a scandal.",
+    "examples": {
+      "ru": [
+        "И шо ж вы поднимаете геволт из-за пустяка?"
+      ],
+      "uk": [
+        "І шо ж ви піднімаєте геволт через дрібницю?"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "gilit",
+    "text": {
+      "ru": "гилить",
+      "uk": "гилити"
+    },
+    "meaning": "To raise the price.",
+    "examples": {
+      "ru": [
+        "И шо ж ты гилишь цену, как будто это золото?"
+      ],
+      "uk": [
+        "І шо ж ти гилиш ціну, нібито це золото?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["money", "trade"]
+  },
+  {
+    "id": "glosik",
+    "text": "глосик",
+    "meaning": "A small local flounder.",
+    "examples": {
+      "ru": [
+        "Возьмите глосика, мадам, утром ещё в море гулял!"
+      ],
+      "uk": [
+        "Візьміть глосика, мадам, вранці ще в морі гуляв!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["food"]
+  },
+  {
+    "id": "gogoshary",
+    "text": {
+      "ru": "гогошары",
+      "uk": "гогошари"
+    },
+    "meaning": "Round sweet peppers, a must for home preserves.",
+    "examples": {
+      "ru": [
+        "Взяла мешок гогошаров, теперь три дня буду крутить банки."
+      ],
+      "uk": [
+        "Взяла мішок гогошарів, тепер три дні крутитиму банки."
+      ]
+    },
+    "origin": "regional",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "goldyak",
+    "text": "голдяк",
+    "variants": [
+      "голдик"
+    ],
+    "meaning": "A massive gold ring; also gold in general.",
+    "examples": {
+      "ru": [
+        "На каждом пальце по голдяку, а на чай не оставил."
+      ],
+      "uk": [
+        "На кожному пальці по голдяку, а на чай не залишив."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["money"]
+  },
+  {
+    "id": "golovnyak",
+    "text": "головняк",
+    "variants": {
+      "ru": [
+        "головная боль"
+      ],
+      "uk": [
+        "головний біль"
+      ]
+    },
+    "meaning": "A problem that someone now has to deal with.",
+    "examples": {
+      "ru": [
+        "С этой справкой один сплошной головняк!"
+      ],
+      "uk": [
+        "З цією довідкою один суцільний головняк!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "gonyf",
+    "text": {
+      "ru": "гоныф",
+      "uk": "гониф"
+    },
+    "meaning": "A thief, a crook.",
+    "avoid": "Do not use it about real, named people.",
+    "examples": {
+      "ru": [
+        "Шоб этому гоныфу мой кошелёк счастья не принёс!"
+      ],
+      "uk": [
+        "Шоб цьому гонифу мій гаманець щастя не приніс!"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["insult"]
+  },
+  {
+    "id": "grablya",
+    "text": "грабля",
+    "meaning": "A hand, in a rude or jocular register.",
+    "examples": {
+      "ru": [
+        "Убери свои грабли от товара!"
+      ],
+      "uk": [
+        "Прибери свої граблі від товару!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "gronка",
+    "text": {
+      "ru": "гронка",
+      "uk": "гронка"
+    },
+    "meaning": "Clusters, usually of grapes.",
+    "examples": {
+      "ru": [
+        "Возьмите вот эту гронку, она сладкая, как мёд!"
+      ],
+      "uk": [
+        "Візьміть цю гронку, вона солодка, як мед!"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "ha",
+    "text": "Ха!",
+    "meaning": "A scoffing reply: and you are telling this to me?",
+    "examples": {
+      "ru": [
+        "Ха! И он будет меня учить жарить бычки!"
+      ],
+      "uk": [
+        "Ха! І він буде мене вчити смажити бички!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["particle", "reaction"]
+  },
+  {
+    "id": "habalka",
+    "text": "хабалка",
+    "meaning": "A rude, loud, quarrelsome woman.",
+    "avoid": "Do not use it toward the reader or the customer.",
+    "examples": {
+      "ru": [
+        "Я ей вежливо, а эта хабалка сразу на весь рынок орёт!"
+      ],
+      "uk": [
+        "Я їй ввічливо, а ця хабалка одразу на весь ринок кричить!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "habar",
+    "text": "хабар",
+    "meaning": "A bribe.",
+    "examples": {
+      "ru": [
+        "Пока не занесёшь хабар, справку будут искать до Нового года."
+      ],
+      "uk": [
+        "Поки не занесеш хабар, довідку шукатимуть до Нового року."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["money"]
+  },
+  {
+    "id": "hablo",
+    "text": "хабло",
+    "meaning": "A cheeky, impudent person.",
+    "examples": {
+      "ru": [
+        "Влез без очереди, ещё и рот открывает. Ну и хабло!"
+      ],
+      "uk": [
+        "Вліз без черги, ще й рота відкриває. Ну і хабло!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "hahal",
+    "text": "хахаль",
+    "meaning": "A suitor or a lover, said with disapproval.",
+    "examples": {
+      "ru": [
+        "Опять её хахаль под окнами сигналит!"
+      ],
+      "uk": [
+        "Знову її хахаль під вікнами сигналить!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["family"]
+  },
+  {
+    "id": "halabuda",
+    "text": "халабуда",
+    "variants": [
+      "хибара"
+    ],
+    "meaning": "A shabby little house, a shed.",
+    "examples": {
+      "ru": [
+        "И шо вы это называете дачей? Это же халабуда!"
+      ],
+      "uk": [
+        "І шо ви це називаєте дачею? Це ж халабуда!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city"]
+  },
+  {
+    "id": "halamidnik",
+    "text": "халамидник",
+    "meaning": "A slovenly, careless person.",
+    "examples": {
+      "ru": [
+        "И шо ты ходишь как халамидник?"
+      ],
+      "uk": [
+        "І шо ти ходиш як халамидник?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "haloimes",
+    "text": "халоймес",
+    "variants": {
+      "ru": [
+        "халоймыс"
+      ],
+      "uk": [
+        "халоймис"
+      ]
+    },
+    "meaning": "Rubbish, nonsense, poor quality; very often a mess, a disorder.",
+    "examples": {
+      "ru": [
+        "И шо ты купил за халоймес, этот лапсердак разлезется при первой стирке.",
+        "И не вляпайся опять в халоймес.",
+        "Он в своём кабинете развёл такой халоймес, шо не пройти ни проехать."
+      ],
+      "uk": [
+        "І шо ти купив за халоймес, цей лапсердак розлізеться при першому пранні.",
+        "І не вляпайся знову в халоймес.",
+        "Він у своєму кабінеті розвів такий халоймес, шо не пройти ні проїхати."
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "havec",
+    "text": {
+      "ru": "хавец",
+      "uk": "хавець"
+    },
+    "variants": [
+      "хавчик"
+    ],
+    "meaning": "An expert, a connoisseur of his trade.",
+    "examples": {
+      "ru": [
+        "За рыбалку на банке спросите у Додика, он в этом хавец."
+      ],
+      "uk": [
+        "За рибалку на банці питайте у Додика, він в цьому хавець."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "havira",
+    "text": {
+      "ru": "хавира",
+      "uk": "хавіра"
+    },
+    "variants": {
+      "ru": [
+        "хватера"
+      ],
+      "uk": [
+        "хватера"
+      ]
+    },
+    "meaning": "A flat, a place to live.",
+    "examples": {
+      "ru": [
+        "И шо, у тебя уже своя хавира или всё с мамой?"
+      ],
+      "uk": [
+        "І шо, у тебе вже своя хавіра чи все з мамою?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["city"]
+  },
+  {
+    "id": "hekat",
+    "text": {
+      "ru": "хекать",
+      "uk": "хекати"
+    },
+    "meaning": "To pant or cough heavily.",
+    "examples": {
+      "ru": [
+        "Третий этаж, а ты уже хекаешь, как паровоз."
+      ],
+      "uk": [
+        "Третій поверх, а ти вже хекаєш, як паровоз."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["health"]
+  },
+  {
+    "id": "himichit",
+    "text": {
+      "ru": "химичить",
+      "uk": "хімічити"
+    },
+    "variants": {
+      "ru": [
+        "захимичить"
+      ],
+      "uk": [
+        "захімічити"
+      ]
+    },
+    "meaning": "To pull off a doubtful trick, to cheat cleverly.",
+    "examples": {
+      "ru": [
+        "И не надо химичить мне с весами — я всё вижу!"
+      ],
+      "uk": [
+        "І не треба хімічити мені з вагами — я все бачу!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "hipish",
+    "text": "хипиш",
+    "meaning": "Noise, a scandal, a commotion.",
+    "examples": {
+      "ru": [
+        "А шо за хипиш на весь двор? Кого-то обокрали или шо?"
+      ],
+      "uk": [
+        "А шо за хипиш на весь двір? Когось обікрали чи шо?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "hipishit",
+    "text": {
+      "ru": "хипишить",
+      "uk": "хипишити"
+    },
+    "meaning": "To make a fuss and a noise, to kick up a row.",
+    "examples": {
+      "ru": [
+        "И шо вы хипишите из-за копейки?"
+      ],
+      "uk": [
+        "І шо ви хипишите через копійку?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "hitrovan",
+    "text": "хитрован",
+    "meaning": "A person who looks for his own advantage.",
+    "examples": {
+      "ru": [
+        "Вот же хитрован: пришёл помочь, а ушёл с моей дрелью."
+      ],
+      "uk": [
+        "От же хитрован: прийшов допомогти, а пішов з моїм дрилем."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "hohma",
+    "text": "хохма",
+    "meaning": "A joke, a funny thing.",
+    "examples": {
+      "ru": [
+        "Изя рассказал очередную хохму, и дальше уже никто не работал."
+      ],
+      "uk": [
+        "Ізя розповів чергову хохму, і далі вже ніхто не працював."
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["irony"]
+  },
+  {
+    "id": "hohmach",
+    "text": "хохмач",
+    "meaning": "A joker, a witty man.",
+    "examples": {
+      "ru": [
+        "А у нас на работе есть свой хохмач — не соскучишься."
+      ],
+      "uk": [
+        "А в нас на роботі є свій хохмач — не занудьгуєш."
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["irony"]
+  },
+  {
+    "id": "holera",
+    "text": "холера",
+    "meaning": "A trouble; a mild, emotional curse.",
+    "examples": {
+      "ru": [
+        "Ойц, холера, опять ключи дома забыл!"
+      ],
+      "uk": [
+        "Ойц, холера, знову ключі вдома забув!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["curse", "emotion"]
+  },
+  {
+    "id": "homyachit",
+    "text": {
+      "ru": "хомячить",
+      "uk": "хомячити"
+    },
+    "variants": {
+      "ru": [
+        "маламурить",
+        "хавать"
+      ],
+      "uk": [
+        "маламурити",
+        "хавати"
+      ]
+    },
+    "meaning": "To eat with appetite.",
+    "examples": {
+      "ru": [
+        "Ой, он всё хомячит и хомячит. Скоро лопнет."
+      ],
+      "uk": [
+        "Ой, він усе хомячить і хомячить. Скоро лопне."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "hryapnut",
+    "text": {
+      "ru": "хряпнуть",
+      "uk": "хряпнути"
+    },
+    "meaning": "To down a drink in one go.",
+    "examples": {
+      "ru": [
+        "Хряпнули по сто грамм и пошли купаться. Умные люди!"
+      ],
+      "uk": [
+        "Хряпнули по сто грамів і пішли купатися. Розумні люди!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "hutor",
+    "text": {
+      "ru": "хутор",
+      "uk": "хутір"
+    },
+    "meaning": "A distant residential district or a dacha, said by people from the centre.",
+    "examples": {
+      "ru": [
+        "Он живёт на таком хуторе, шо туда маршрутка едет час."
+      ],
+      "uk": [
+        "Він живе на такому хуторі, шо туди маршрутка їде годину."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["city", "irony"]
+  },
+  {
+    "id": "i-at-sentence-start",
+    "text": {
+      "ru": "И",
+      "uk": "І"
+    },
+    "meaning": "A sentence-initial 'and' that opens an emotional reply or a challenge instead of linking clauses.",
+    "examples": {
+      "ru": [
+        "И шо вы мне скажете за эту цену?"
+      ],
+      "uk": [
+        "І шо ви мені скажете за цю ціну?"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["particle", "reaction"]
+  },
+  {
+    "id": "ili-of-course",
+    "text": {
+      "ru": "Или",
+      "uk": "Или"
+    },
+    "meaning": "Of course! You need not even ask.",
+    "usage": "A one-word answer, with a strong falling tone.",
+    "examples": {
+      "ru": [
+        "— Вы придёте на именины? — Или!"
+      ],
+      "uk": [
+        "— Ви прийдете на іменини? — Или!"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 2,
+    "tags": ["particle", "reaction"]
+  },
+  {
+    "id": "interesnyj-handsome",
+    "text": {
+      "ru": "интересный",
+      "uk": "цікавий"
+    },
+    "meaning": "Good-looking, attractive.",
+    "usage": "Said of a man or a woman.",
+    "examples": {
+      "ru": [
+        "Она такая интересная женщина, и до сих пор одна!"
+      ],
+      "uk": [
+        "Вона така цікава жіночка, і досі одна!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["emotion"]
+  },
+  {
+    "id": "interesy",
+    "text": {
+      "ru": "интересы",
+      "uk": "інтереси"
+    },
+    "meaning": "A share, a cut, one's own benefit in a deal.",
+    "examples": {
+      "ru": [
+        "А шо мои интересы, или я тут так, для красоты?"
+      ],
+      "uk": [
+        "А шо мої інтереси, чи я тут так, для краси?"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["money", "trade"]
+  },
+  {
+    "id": "jokalamene",
+    "text": "йокаламене",
+    "meaning": "A softened substitute for a strong oath: the start of the alphabet instead of the word itself.",
+    "examples": {
+      "ru": [
+        "Йокаламене, я же утюг не выключил!"
+      ],
+      "uk": [
+        "Йокаламене, я ж праску не вимкнув!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 2,
+    "priority": 1,
+    "tags": ["curse", "euphemism"]
+  },
+  {
+    "id": "kabak",
+    "text": "кабак",
+    "meaning": "A pumpkin.",
+    "usage": "The context tells it apart from the restaurant: people buy, cut or cook it.",
+    "examples": {
+      "ru": [
+        "Она из одного кабака и кашу сварит, и пирог испечёт."
+      ],
+      "uk": [
+        "Вона з одного кабака і кашу зварить, і пиріг спече."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "kabak-restoran",
+    "text": "кабак",
+    "meaning": "A restaurant, a place to eat, drink and have a good time.",
+    "usage": "Casual. The context tells it apart from the pumpkin: people go to it, sit in it or celebrate in it.",
+    "examples": {
+      "ru": [
+        "Получил зарплату — и сразу в кабак, гулять!"
+      ],
+      "uk": [
+        "Отримав зарплату — і одразу в кабак, гуляти!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city", "food"]
+  },
+  {
+    "id": "kadr",
+    "text": "кадр",
+    "meaning": "A man, a fellow, a type.",
+    "examples": {
+      "ru": [
+        "А шо это за кадр ходит до нашей Сони?"
+      ],
+      "uk": [
+        "А шо це за кадр ходить до нашої Соні?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["address"]
+  },
+  {
+    "id": "kadrit",
+    "text": {
+      "ru": "кадрить",
+      "uk": "кадрити"
+    },
+    "meaning": "To chat someone up, to court.",
+    "examples": {
+      "ru": [
+        "Он кадрил её всё лето, а женился на соседке."
+      ],
+      "uk": [
+        "Він кадрив її все літо, а одружився з сусідкою."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["emotion"]
+  },
+  {
+    "id": "kagal",
+    "text": "кагал",
+    "meaning": "A big noisy company. The word comes from the name of a Jewish community.",
+    "avoid": "Do not use it about Jewish people as a group, or about any ethnic group.",
+    "examples": {
+      "ru": [
+        "Мы пришли вдвоём, а они явились целым кагалом, ещё и с детьми."
+      ],
+      "uk": [
+        "Ми прийшли вдвох, а вони з'явилися цілим кагалом, ще й з дітьми."
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["ethnic", "family"]
+  },
+  {
+    "id": "kastryulit",
+    "text": {
+      "ru": "кастрюлить",
+      "uk": "кастрюлити"
+    },
+    "meaning": "To work as a private cab driver; also said of taxi drivers.",
+    "examples": {
+      "ru": [
+        "Он как тачку купил, так и кастрюлит ночами."
+      ],
+      "uk": [
+        "Він як тачку купив, так і кастрюлить ночами."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["money", "trade"]
+  },
+  {
+    "id": "kayuk",
+    "text": "каюк",
+    "variants": [
+      "капец"
+    ],
+    "meaning": "The end, the finish.",
+    "examples": {
+      "ru": [
+        "Ойц, если пойдёт дождь, то нам каюк!"
+      ],
+      "uk": [
+        "Ойц, якщо піде дощ, то нам каюк!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["emotion"]
+  },
+  {
+    "id": "kazenit",
+    "text": {
+      "ru": "казенить",
+      "uk": "казенити"
+    },
+    "meaning": "To skip classes.",
+    "examples": {
+      "ru": [
+        "Все дети в школе, а этот казенит и ловит бычков на море."
+      ],
+      "uk": [
+        "Усі діти в школі, а цей казенить і ловить бичків на морі."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["family"]
+  },
+  {
+    "id": "kecyk",
+    "text": {
+      "ru": "кецык",
+      "uk": "кецик"
+    },
+    "meaning": "A little piece.",
+    "examples": {
+      "ru": [
+        "Дай хоть кецык попробовать, а то съешь и не скажешь, шо это было!"
+      ],
+      "uk": [
+        "Дай хоч кецик скуштувати, бо з'їси і не скажеш, шо це було!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "kent",
+    "text": "кент",
+    "meaning": "A pal, a mate.",
+    "examples": {
+      "ru": [
+        "Это мой кент, мы с ним с одного двора."
+      ],
+      "uk": [
+        "Це мій кент, ми з ним з одного двору."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["address"]
+  },
+  {
+    "id": "kicha",
+    "text": "кича",
+    "variants": [
+      "кичман"
+    ],
+    "meaning": "Prison.",
+    "examples": {
+      "ru": [
+        "Твои гешефты доведут тебя до кичи."
+      ],
+      "uk": [
+        "Твої гешефти доведуть тебе до кічі."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "kikat",
+    "text": {
+      "ru": "кикать",
+      "uk": "кикати"
+    },
+    "meaning": "To understand, to grasp.",
+    "examples": {
+      "ru": [
+        "Я тебе уже полчаса объясняю, а ты таки не кикаешь."
+      ],
+      "uk": [
+        "Я тобі вже пів години пояснюю, а ти такі не кикаєш."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "kishenya",
+    "text": "кишеня",
+    "meaning": "A pocket.",
+    "examples": {
+      "ru": [
+        "И шо ты держишь руки в кишенях? Бери сумку!"
+      ],
+      "uk": [
+        "І шо ти тримаєш руки в кишенях? Бери сумку!"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["clothes"]
+  },
+  {
+    "id": "kishkomot",
+    "text": "кишкомот",
+    "meaning": "A boring, tedious person who wears people out.",
+    "examples": {
+      "ru": [
+        "Он мне два часа рассказывал за свои болячки. Чистый кишкомот!"
+      ],
+      "uk": [
+        "Він мені дві години розповідав за свої болячки. Чистий кишкомот!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "knizhka-market",
+    "text": "Книжка",
+    "meaning": "The open-air book market of the city.",
+    "examples": {
+      "ru": [
+        "Я этот учебник нашёл на Книжке за полцены."
+      ],
+      "uk": [
+        "Я цей підручник знайшов на Книжці за пів ціни."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["city", "trade"]
+  },
+  {
+    "id": "kocanyj",
+    "text": {
+      "ru": "коцаный",
+      "uk": "коцаний"
+    },
+    "variants": {
+      "ru": [
+        "покоцаный"
+      ],
+      "uk": [
+        "покоцаний"
+      ]
+    },
+    "meaning": "Battered, chipped or scratched: said of a thing that has clearly seen better days.",
+    "examples": {
+      "ru": [
+        "Машина вся покоцаная, а просят как за новую!"
+      ],
+      "uk": [
+        "Машина вся покоцана, а просять, як за нову!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "kosherny",
+    "text": {
+      "ru": "кошерный",
+      "uk": "кошерний"
+    },
+    "meaning": "Excellent, exactly as it should be: high praise for goods, a place or a deal. It has nothing to do with dietary rules here.",
+    "examples": {
+      "ru": [
+        "Возьмите этого судака, мадам, кошерный товар, я себе такой же оставил."
+      ],
+      "uk": [
+        "Візьміть цього судака, мадам, кошерний товар, я собі такого ж лишив."
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["emotion"]
+  },
+  {
+    "id": "krajnij",
+    "text": {
+      "ru": "крайний",
+      "uk": "крайній"
+    },
+    "meaning": "The last one in a queue.",
+    "usage": "Used to ask who is last: the one to stand behind.",
+    "examples": {
+      "ru": [
+        "Кто крайний до врача? Я буду за вами."
+      ],
+      "uk": [
+        "Хто крайній до лікаря? Я буду за вами."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city"]
+  },
+  {
+    "id": "krohkij",
+    "text": {
+      "ru": "крохкий",
+      "uk": "крихкий"
+    },
+    "meaning": "Fragile, crumbly.",
+    "examples": {
+      "ru": [
+        "Осторожно с печеньем, оно такое крохкое!"
+      ],
+      "uk": [
+        "Обережно з печивом, воно таке крихке!"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "ksiva",
+    "text": "ксива",
+    "variants": [
+      "корочки"
+    ],
+    "meaning": "A document, an ID.",
+    "examples": {
+      "ru": [
+        "И шо вы передо мною машете этой ксивой? Тут общая очередь!"
+      ],
+      "uk": [
+        "І шо ви переді мною махаєте цією ксивою? Тут загальна черга!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "kumpol",
+    "text": "кумпол",
+    "meaning": "The head.",
+    "examples": {
+      "ru": [
+        "Надень шапку, а то кумпол напечёт!"
+      ],
+      "uk": [
+        "Одягни шапку, бо кумпол напече!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["irony"]
+  },
+  {
+    "id": "kurochit",
+    "text": {
+      "ru": "курочить",
+      "uk": "курочити"
+    },
+    "meaning": "To break or take apart clumsily.",
+    "examples": {
+      "ru": [
+        "Купил новый телефон и сразу начал его курочить!"
+      ],
+      "uk": [
+        "Купив новий телефон і одразу почав його курочити!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "kush",
+    "text": "куш",
+    "meaning": "A big gain, a big haul.",
+    "examples": {
+      "ru": [
+        "Он сорвал хороший куш и на радостях купил тёще шубу."
+      ],
+      "uk": [
+        "Він зірвав добрячий куш і на радощах купив тещі шубу."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["money"]
+  },
+  {
+    "id": "labat",
+    "text": {
+      "ru": "лабать",
+      "uk": "лабати"
+    },
+    "meaning": "To play a musical instrument, for money or for fun.",
+    "examples": {
+      "ru": [
+        "Он днём чинит машины, а вечером лабает в ресторане."
+      ],
+      "uk": [
+        "Він вдень лагодить машини, а ввечері лабає в ресторані."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["culture"]
+  },
+  {
+    "id": "labuh",
+    "text": "лабух",
+    "meaning": "A working musician who plays at weddings and in restaurants.",
+    "examples": {
+      "ru": [
+        "Свадьба без живых лабухов — это поминки с тортом."
+      ],
+      "uk": [
+        "Весілля без живих лабухів — це поминки з тортом."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["culture"]
+  },
+  {
+    "id": "lafa",
+    "text": "лафа",
+    "meaning": "An easy, happy life; an undeserved convenience.",
+    "examples": {
+      "ru": [
+        "Жена на даче, дети на море — не жизнь, а лафа!"
+      ],
+      "uk": [
+        "Жінка на дачі, діти на морі — не життя, а лафа!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["emotion"]
+  },
+  {
+    "id": "lapserdak",
+    "text": "лапсердак",
+    "variants": [
+      "спинджак"
+    ],
+    "meaning": "A jacket or coat, outer clothing.",
+    "examples": {
+      "ru": [
+        "Этот лапсердак после первой стирки разлезется!"
+      ],
+      "uk": [
+        "Цей лапсердак після першого прання розлізеться!"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["clothes"]
+  },
+  {
+    "id": "lechit",
+    "text": {
+      "ru": "лечить",
+      "uk": "лікувати"
+    },
+    "meaning": "To lecture someone, to talk them into something against their will.",
+    "usage": "Usually in the negative: do not do it to me.",
+    "examples": {
+      "ru": [
+        "И не надо меня лечить, я сам знаю, шо мне покупать!"
+      ],
+      "uk": [
+        "І не треба мене лікувати, я сам знаю, шо мені купувати!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "legonechko",
+    "text": {
+      "ru": "легонечко",
+      "uk": "легесенько"
+    },
+    "meaning": "Very carefully, very gently.",
+    "examples": {
+      "ru": [
+        "Легонечко ставь, это же бабушкин сервиз!"
+      ],
+      "uk": [
+        "Легесенько став, це ж бабусин сервіз!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["particle"]
+  },
+  {
+    "id": "lehaim",
+    "text": {
+      "ru": "лехаим",
+      "uk": "лехаїм"
+    },
+    "meaning": "A toast: to life!",
+    "examples": {
+      "ru": [
+        "Ну, за здоровье всех, кто за столом. Лехаим!"
+      ],
+      "uk": [
+        "Ну, за здоров'я всіх, хто за столом. Лехаїм!"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["culture", "greeting"]
+  },
+  {
+    "id": "levak",
+    "text": "левак",
+    "meaning": "Goods or income that are not on the books, an off-the-record deal.",
+    "examples": {
+      "ru": [
+        "А шо, это за левак и без чека?"
+      ],
+      "uk": [
+        "А шо, це за левак і без чека?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["money", "trade"]
+  },
+  {
+    "id": "lezhak",
+    "text": "лежак",
+    "variants": [
+      "тапчан"
+    ],
+    "meaning": "A beach lounger.",
+    "examples": {
+      "ru": [
+        "Идите занимайте лежак, а я пока возьму пшёнку."
+      ],
+      "uk": [
+        "Ідіть займайте лежак, а я поки візьму пшонку."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city"]
+  },
+  {
+    "id": "limon",
+    "text": "лимон",
+    "meaning": "A million.",
+    "examples": {
+      "ru": [
+        "За эту хибару он хочет два лимона! Вы слышали?"
+      ],
+      "uk": [
+        "За цю хібару він хоче два лимони! Ви чули?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["money"]
+  },
+  {
+    "id": "loban",
+    "text": "лобан",
+    "meaning": "A big grey mullet, a prized catch.",
+    "examples": {
+      "ru": [
+        "Взяла на Привозе лобана на два кило: и пожарить хватит, и на уху."
+      ],
+      "uk": [
+        "Взяла на Привозі лобана на два кіло: і посмажити вистачить, і на юшку."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["food"]
+  },
+  {
+    "id": "loh",
+    "text": "лох",
+    "variants": [
+      "фуцан"
+    ],
+    "meaning": "A simpleton, an easy mark.",
+    "examples": {
+      "ru": [
+        "Ну шо вы, я же не лох — я цены знаю!"
+      ],
+      "uk": [
+        "Ну шо ви, я ж не лох — я ціни знаю!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "lomaet",
+    "text": {
+      "ru": "ломает",
+      "uk": "ламає"
+    },
+    "meaning": "It is too much trouble, I cannot be bothered.",
+    "usage": "Impersonal: with the person as its object.",
+    "examples": {
+      "ru": [
+        "Меня ломает ехать через весь город за одной лампочкой."
+      ],
+      "uk": [
+        "Мене ламає їхати через усе місто по одну лампочку."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "lopatnik",
+    "text": "лопатник",
+    "meaning": "A wallet.",
+    "examples": {
+      "ru": [
+        "Он как увидел цену, так сразу спрятал лопатник."
+      ],
+      "uk": [
+        "Він як побачив ціну, так одразу сховав лопатник."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["money"]
+  },
+  {
+    "id": "lozhit",
+    "text": {
+      "ru": "ложить",
+      "uk": "ложити"
+    },
+    "meaning": "To put, to lay down: the colloquial form in place of the standard one.",
+    "examples": {
+      "ru": [
+        "Не ложи рыбу на сахар!"
+      ],
+      "uk": [
+        "Не ложи рибу на цукор!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["grammar"]
+  },
+  {
+    "id": "lupat",
+    "text": {
+      "ru": "лупать",
+      "uk": "лупати"
+    },
+    "meaning": "To blink blankly instead of answering.",
+    "examples": {
+      "ru": [
+        "Я его спрашиваю, где сдача, а он стоит и лупает глазами."
+      ],
+      "uk": [
+        "Я його питаю, де решта, а він стоїть і лупає очима."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "lushpajka",
+    "text": "лушпайка",
+    "variants": [
+      "лушпайки"
+    ],
+    "meaning": "A peel or a husk, for example of potatoes or sunflower seeds.",
+    "examples": {
+      "ru": [
+        "И кто это наплевал лушпаек под лавочкой?"
+      ],
+      "uk": [
+        "І хто це наплював лушпайок під лавкою?"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "luzgat",
+    "text": {
+      "ru": "лузгать",
+      "uk": "лузати"
+    },
+    "meaning": "To crack sunflower seeds with one's teeth.",
+    "examples": {
+      "ru": [
+        "Сидят на лавочке, лузгают семечки и всё за всех знают."
+      ],
+      "uk": [
+        "Сидять на лавці, лузають насіння і все за всіх знають."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city", "food"]
+  },
+  {
+    "id": "lyalechka",
+    "text": "лялечка",
+    "meaning": "A beautiful girl, or a thing of fine quality.",
+    "examples": {
+      "ru": [
+        "Вы посмотрите на эту тачку! Не машина, а лялечка!"
+      ],
+      "uk": [
+        "Ви подивіться на цю тачку! Не машина, а лялечка!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["emotion"]
+  },
+  {
+    "id": "lyasim-tryasim",
+    "text": "лясим-трясим",
+    "meaning": "Idle chatter.",
+    "examples": {
+      "ru": [
+        "Полдня лясим-трясим, а рыба до сих пор не почищена."
+      ],
+      "uk": [
+        "Пів дня лясим-трясим, а риба й досі не почищена."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "lybitsya",
+    "text": {
+      "ru": "лыбиться",
+      "uk": "либитися"
+    },
+    "meaning": "To grin.",
+    "examples": {
+      "ru": [
+        "И шо ты лыбишься? Я ещё ничего смешного не сказал."
+      ],
+      "uk": [
+        "І шо ти либишся? Я ще нічого смішного не сказав."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["emotion"]
+  },
+  {
+    "id": "macat",
+    "text": {
+      "ru": "мацать",
+      "uk": "мацати"
+    },
+    "meaning": "To touch, to feel with the hands.",
+    "examples": {
+      "ru": [
+        "... и не мацайте товар руками."
+      ],
+      "uk": [
+        "... і не мацайте товар руками."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "madam",
+    "text": "мадам",
+    "meaning": "A form of address to a woman, often with a touch of irony.",
+    "examples": {
+      "ru": [
+        "Мадам, и вы шо, стоите на моей ноге? Вам таки удобно?"
+      ],
+      "uk": [
+        "Мадам, і ви шо, стоїте на моїй нозі? Вам такі зручно?"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["address"]
+  },
+  {
+    "id": "malohol-nyj",
+    "text": {
+      "ru": "малохольный",
+      "uk": "малохольний"
+    },
+    "meaning": "Odd, not quite sane.",
+    "examples": {
+      "ru": [
+        "Он зимой ходит без шапки и купается. Ну малохольный, шо с него взять?"
+      ],
+      "uk": [
+        "Він взимку ходить без шапки і купається. Ну малохольний, шо з нього взяти?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "mama",
+    "text": "мама",
+    "meaning": "Mother: the only word an Odesan uses for his own or anybody else's mother.",
+    "usage": "The formal word for 'mother' sounds cold.",
+    "examples": {
+      "ru": [
+        "Как здоровье вашей мамы? Она ещё ходит на Привоз?"
+      ],
+      "uk": [
+        "Як здоров'я вашої мами? Вона ще ходить на Привоз?"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["family"]
+  },
+  {
+    "id": "mamochka",
+    "text": "мамочка",
+    "meaning": "An affectionate or ironic form of address to a woman.",
+    "examples": {
+      "ru": [
+        "Мамочка, я вас умоляю, не нервничайте!"
+      ],
+      "uk": [
+        "Мамочко, я вас умоляю, не нервуйте!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["address"]
+  },
+  {
+    "id": "mandrazh",
+    "text": "мандраж",
+    "meaning": "The jitters, nervous trembling.",
+    "examples": {
+      "ru": [
+        "Перед экзаменом такой мандраж, шо я забыл, как меня зовут."
+      ],
+      "uk": [
+        "Перед екзаменом такий мандраж, шо я забув, як мене звати."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["emotion"]
+  },
+  {
+    "id": "manechka",
+    "text": "манечка",
+    "meaning": "An odd habit, a quirk.",
+    "examples": {
+      "ru": [
+        "У неё новая манечка: моет яблоки с мылом."
+      ],
+      "uk": [
+        "У неї нова манечка: миє яблука з милом."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["irony"]
+  },
+  {
+    "id": "mansy",
+    "text": {
+      "ru": "мансы",
+      "uk": "манси"
+    },
+    "variants": {
+      "ru": [
+        "майсы"
+      ],
+      "uk": [
+        "майси"
+      ]
+    },
+    "meaning": "Doubtful stories, excuses.",
+    "examples": {
+      "ru": [
+        "Ша, не рассказывайте мне мансы!"
+      ],
+      "uk": [
+        "Ша, не розповідайте мені манси!"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "marafet",
+    "text": "марафет",
+    "meaning": "Polish, an applied gloss of beauty.",
+    "examples": {
+      "ru": [
+        "Ой, наведите уже марафет и выходите, все уже ждут!"
+      ],
+      "uk": [
+        "Ой, наведіть вже марафет і виходьте, усі вже чекають!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["clothes"]
+  },
+  {
+    "id": "marcipany",
+    "text": {
+      "ru": "марципаны",
+      "uk": "марципани"
+    },
+    "meaning": "Delicacies; also used ironically for what is good compared with what is bad.",
+    "examples": {
+      "ru": [
+        "Ешь, шо дали, тут тебе не ресторан с марципанами!",
+        "Ему мамин борщ уже не борщ, ему марципаны подавай!"
+      ],
+      "uk": [
+        "Їж, шо дали, тут тобі не ресторан з марципанами!",
+        "Йому мамин борщ вже не борщ, йому марципани подавай!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["food", "irony"]
+  },
+  {
+    "id": "masik",
+    "text": "масик",
+    "meaning": "A little one, a sweetie; also said teasingly to a grown man.",
+    "examples": {
+      "ru": [
+        "Масик, скушай ложечку, шоб мама не волновалась!"
+      ],
+      "uk": [
+        "Масику, з'їж ложечку, шоб мама не хвилювалася!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["address", "family"]
+  },
+  {
+    "id": "ment",
+    "text": "мент",
+    "meaning": "A police officer.",
+    "avoid": "Do not use it as a form of address.",
+    "examples": {
+      "ru": [
+        "Приехали менты, а во дворе уже тихо-мирно."
+      ],
+      "uk": [
+        "Приїхали менти, а у дворі вже тихо-мирно."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city"]
+  },
+  {
+    "id": "mestami",
+    "text": {
+      "ru": "местами",
+      "uk": "місцями"
+    },
+    "meaning": "At times, here and there: said of something that is true only now and then.",
+    "examples": {
+      "ru": [
+        "Ой, он местами бывает таки добрый."
+      ],
+      "uk": [
+        "Ой, він місцями буває такі добрий."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["time"]
+  },
+  {
+    "id": "mikado",
+    "text": "микадо",
+    "meaning": "A tomato variety prized at Odesa markets.",
+    "examples": {
+      "ru": [
+        "Возьмите эти микадо, они шикарныє!"
+      ],
+      "uk": [
+        "Візьміть ці мікадо, вони шикарні!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["food"]
+  },
+  {
+    "id": "mishpuha",
+    "text": {
+      "ru": "мишпуха",
+      "uk": "мішпуха"
+    },
+    "meaning": "The whole family with all its relatives.",
+    "examples": {
+      "ru": [
+        "На дачу приехала вся мишпуха, и таки все осталась аж на неделю."
+      ],
+      "uk": [
+        "На дачу приїхала вся мишпуха, і такі всі залишилася аж на тиждень."
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["family"]
+  },
+  {
+    "id": "mochitsya-get-wet",
+    "text": {
+      "ru": "мочиться",
+      "uk": "мочитися"
+    },
+    "meaning": "To get wet in the rain, or to splash about in water. The comic effect comes from its other, standard meaning, 'to urinate'.",
+    "avoid": "Do not use it where the double meaning would embarrass the reader.",
+    "examples": {
+      "ru": [
+        "И шо вы там мочитесь под дождём? Заходите под навес!"
+      ],
+      "uk": [
+        "І шо ви там мочитесь під дощем? Заходьте під навіс!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 1,
+    "humor": 2,
+    "priority": 0,
+    "tags": ["irony"]
+  },
+  {
+    "id": "morda",
+    "text": "морда",
+    "variants": {
+      "ru": [
+        "фэйс",
+        "портрет"
+      ],
+      "uk": [
+        "фейс",
+        "портрет"
+      ]
+    },
+    "meaning": "A face, in a rude or jocular register.",
+    "avoid": "Do not use it to mock anyone's appearance.",
+    "examples": {
+      "ru": [
+        "И шо ты строишь такую морду, будто я тебе денег должен?"
+      ],
+      "uk": [
+        "І шо ти робиш таку морду, наче я тобі грошей винен?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "moreman",
+    "text": "мореман",
+    "meaning": "A sailor of the merchant fleet, away for months and home with money and stories.",
+    "examples": {
+      "ru": [
+        "Он мореман: полгода в рейсе, полгода за это рассказывает."
+      ],
+      "uk": [
+        "Він мореман: пів року в рейсі, пів року за це розповідає."
+      ]
+    },
+    "origin": "maritime",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["city"]
+  },
+  {
+    "id": "moryachka",
+    "text": "морячка",
+    "meaning": "A sailor's wife, used to living on her own between his voyages.",
+    "examples": {
+      "ru": [
+        "Она морячка, она умеет ждать. И деньги считать тоже."
+      ],
+      "uk": [
+        "Вона морячка, вона вміє чекати. І гроші рахувати теж."
+      ]
+    },
+    "origin": "maritime",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["city", "family"]
+  },
+  {
+    "id": "mudebejcaly",
+    "text": {
+      "ru": "мудебейцалы",
+      "uk": "мудебейцали"
+    },
+    "meaning": "A man's testicles, in a comic made-up blend.",
+    "avoid": "Do not use it toward the reader or the customer.",
+    "examples": {
+      "ru": [
+        "И не крути мне мудебейцалы, говори, где деньги!"
+      ],
+      "uk": [
+        "І не крути мені мудебейцали, кажи, де гроші!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 2,
+    "humor": 2,
+    "priority": 0,
+    "tags": ["euphemism"]
+  },
+  {
+    "id": "nablatykatsya",
+    "text": {
+      "ru": "наблатыкаться",
+      "uk": "наблатикатися"
+    },
+    "meaning": "To pick up a skill by practice, to become a dab hand at something.",
+    "examples": {
+      "ru": [
+        "Постоишь месяц за прилавком — наблатыкаешься."
+      ],
+      "uk": [
+        "Постоїш місяць за прилавком — наблатикаєшся."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "nadybat",
+    "text": {
+      "ru": "надыбать",
+      "uk": "надибати"
+    },
+    "meaning": "To find, to get hold of.",
+    "examples": {
+      "ru": [
+        "А где же вы надыбали такую рыбу? И я хочу!"
+      ],
+      "uk": [
+        "А де ж ви надибали таку рибу? І я хочу!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "naezzhat",
+    "text": {
+      "ru": "наезжать",
+      "uk": "наїжджати"
+    },
+    "meaning": "To threaten, to go at someone aggressively.",
+    "examples": {
+      "ru": [
+        "И шо ты на меня наезжаешь? Я тут сам покупатель!"
+      ],
+      "uk": [
+        "І шо ти на мене наїжджаєш? Я тут сам покупець!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "nalichman",
+    "text": "наличман",
+    "meaning": "Cash.",
+    "examples": {
+      "ru": [
+        "Наличманом — одна цена, карточкой — другая."
+      ],
+      "uk": [
+        "Наличманом — одна ціна, карткою — інша."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["money"]
+  },
+  {
+    "id": "narisovatsya",
+    "text": {
+      "ru": "нарисоваться",
+      "uk": "нарисуватися"
+    },
+    "meaning": "To show up, to appear.",
+    "examples": {
+      "ru": [
+        "Три месяца не звонил — и вот, нарисовался!"
+      ],
+      "uk": [
+        "Три місяці не дзвонив — і от, нарисувався!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "nashkodit",
+    "text": {
+      "ru": "нашкодить",
+      "uk": "нашкодити"
+    },
+    "meaning": "To get up to mischief, to do some petty damage.",
+    "usage": "Mostly about children and pets.",
+    "examples": {
+      "ru": [
+        "Нашкодил и сидит тихо, как будто это не он."
+      ],
+      "uk": [
+        "Нашкодив і сидить тихо, наче це не він."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["family"]
+  },
+  {
+    "id": "nehaj",
+    "text": "нехай",
+    "meaning": "Let it be so; let them.",
+    "examples": {
+      "ru": [
+        "Нехай они говорят, шо хотят, а я таки это куплю."
+      ],
+      "uk": [
+        "Нехай кажуть, шо хочуть, а я такі це куплю."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["particle"]
+  },
+  {
+    "id": "nemnozhko",
+    "text": {
+      "ru": "немножко",
+      "uk": "трошки"
+    },
+    "meaning": "A little; often an ironic understatement for 'a lot'.",
+    "examples": {
+      "ru": [
+        "Он совсем немножко опоздал: мы уже посуду помыли."
+      ],
+      "uk": [
+        "Він зовсім трошки запізнився: ми вже посуд помили."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["irony"]
+  },
+  {
+    "id": "neschastye",
+    "text": {
+      "ru": "несчастье",
+      "uk": "нещастя"
+    },
+    "meaning": "A hapless, clumsy person; often said to one's own child.",
+    "examples": {
+      "ru": [
+        "Несчастье ты моё, опять без ключей ушёл!"
+      ],
+      "uk": [
+        "Нещастя ти моє, знову без ключів пішов!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["address", "family"]
+  },
+  {
+    "id": "nishtyak",
+    "text": "ништяк",
+    "meaning": "Good, fine.",
+    "examples": {
+      "ru": [
+        "— Ну как море? — Ништяк, только холодное."
+      ],
+      "uk": [
+        "— Ну як море? — Ништяк, тільки холодне."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "nivroku",
+    "text": {
+      "ru": "нивроку",
+      "uk": "нівроку"
+    },
+    "meaning": "Touch wood: said with praise so as not to jinx it.",
+    "usage": "Say it next to praise for a child, for health or for luck.",
+    "examples": {
+      "ru": [
+        "Ребёнок поправился, щёчки такие, нивроку!"
+      ],
+      "uk": [
+        "Дитина поправилася, щічки такі, нівроку!"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["health", "particle"]
+  },
+  {
+    "id": "nu",
+    "text": "ну",
+    "meaning": "A prompt with a sceptical or impatient edge: well? and you tell me this?",
+    "examples": {
+      "ru": [
+        "Ну, и шо вы стоите? Берите или идите."
+      ],
+      "uk": [
+        "Ну, і шо ви стоїте? Беріть або йдіть."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 2,
+    "tags": ["particle", "reaction"]
+  },
+  {
+    "id": "nychka",
+    "text": {
+      "ru": "нычка",
+      "uk": "ничка"
+    },
+    "meaning": "A stash, a hiding place.",
+    "examples": {
+      "ru": [
+        "Она нашла его нычку и купила себе туфли."
+      ],
+      "uk": [
+        "Вона знайшла його ничку і купила собі туфлі."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["money"]
+  },
+  {
+    "id": "o",
+    "text": "О!",
+    "meaning": "A universal interjection used when the speaker reaches the point.",
+    "examples": {
+      "ru": [
+        "О! Вот это уже дело."
+      ],
+      "uk": [
+        "О! Оце вже діло."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["particle"]
+  },
+  {
+    "id": "obormot",
+    "text": "обормот",
+    "meaning": "An overgrown lout, usually said to a boy with affection.",
+    "examples": {
+      "ru": [
+        "Вставай, обормот, полдня уже прошло!"
+      ],
+      "uk": [
+        "Вставай, обормоте, пів дня вже минуло!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["family"]
+  },
+  {
+    "id": "oborzet",
+    "text": {
+      "ru": "оборзеть",
+      "uk": "оборзіти"
+    },
+    "meaning": "To become insolent beyond all limits.",
+    "examples": {
+      "ru": [
+        "Поставил машину на тротуар, ещё и сигналит! Совсем оборзел!"
+      ],
+      "uk": [
+        "Поставив машину на тротуар, ще й сигналить! Зовсім оборзів!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "obratno-again",
+    "text": {
+      "ru": "обратно",
+      "uk": "знову"
+    },
+    "meaning": "Again, once more.",
+    "usage": "Not 'back', as in the standard language.",
+    "examples": {
+      "ru": [
+        "Он обратно забыл купить хлеб!"
+      ],
+      "uk": [
+        "Він знову забув купити хліб!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["time"]
+  },
+  {
+    "id": "ofonaret",
+    "text": {
+      "ru": "офонареть",
+      "uk": "офонаріти"
+    },
+    "meaning": "To become very cheeky, to lose all shame.",
+    "examples": {
+      "ru": [
+        "Сто гривен за стакан семечек? Вы шо, совсем офонарели?"
+      ],
+      "uk": [
+        "Сто гривень за склянку насіння? Ви шо, зовсім офонаріли?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "ohlamon",
+    "text": "охламон",
+    "meaning": "A sloppy good-for-nothing.",
+    "avoid": "Do not use it toward the reader or the customer.",
+    "examples": {
+      "ru": [
+        "И этот охламон хочет жениться! Он себе носки найти не может."
+      ],
+      "uk": [
+        "І цей охламон хоче женитися! Він собі шкарпетки знайти не може."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "oj",
+    "text": "ой",
+    "meaning": "An all-purpose interjection of surprise, worry or mock distress.",
+    "examples": {
+      "ru": [
+        "Ой, а шо это вы сегодня такой нарядный?"
+      ],
+      "uk": [
+        "Ой, а шо це ви сьогодні такий нарядний?"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 2,
+    "tags": ["particle", "reaction"]
+  },
+  {
+    "id": "oj-vej",
+    "text": "ой-вей",
+    "variants": [
+      "вей з мир"
+    ],
+    "meaning": "A cry of alarm, surprise or comic despair.",
+    "examples": {
+      "ru": [
+        "Ой-вей, и это они называют ремонтом!"
+      ],
+      "uk": [
+        "Ой-вей, і це вони називають ремонтом!"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["emotion", "particle"]
+  },
+  {
+    "id": "ojc",
+    "text": "ойц",
+    "meaning": "A short cry of trouble: any small misfortune becomes a personal catastrophe.",
+    "usage": "Use it when something goes wrong, not for happy surprise.",
+    "examples": {
+      "ru": [
+        "Ойц, опять трамвай перед носом ушёл!"
+      ],
+      "uk": [
+        "Ойц, знову трамвай перед носом пішов!"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 2,
+    "tags": ["emotion", "particle"]
+  },
+  {
+    "id": "oshmetki",
+    "text": {
+      "ru": "ошметки",
+      "uk": "ошмітки"
+    },
+    "meaning": "Scraps and leftovers, what remains after others have taken the best.",
+    "examples": {
+      "ru": [
+        "И шо, вам остались одни ошметки — раньше надо было!"
+      ],
+      "uk": [
+        "І шо, вам лишилися самі ошмітки — раніше треба було!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "otovarit",
+    "text": {
+      "ru": "отоварить",
+      "uk": "отоварити"
+    },
+    "meaning": "To beat up.",
+    "avoid": "Do not use it to describe real violence.",
+    "examples": {
+      "ru": [
+        "Будешь так с людьми разговаривать — таки отоварят."
+      ],
+      "uk": [
+        "Будеш так з людьми розмовляти — такі отоварять."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "otovaritsya",
+    "text": {
+      "ru": "отовариться",
+      "uk": "отоваритися"
+    },
+    "meaning": "To make a purchase, to stock up on goods.",
+    "examples": {
+      "ru": [
+        "С утра пораньше сходила на Привоз и отоварилась на всю неделю."
+      ],
+      "uk": [
+        "Зранку раніше сходила на Привоз і отоварилася на весь тиждень."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "otvedat",
+    "text": {
+      "ru": "отведать",
+      "uk": "скуштувати"
+    },
+    "meaning": "To taste, to try.",
+    "usage": "Often mock-solemn.",
+    "examples": {
+      "ru": [
+        "А ну отведайте моей икры из синих, и потом скажете!"
+      ],
+      "uk": [
+        "А ну скуштуйте моєї ікри з синіх, і потім скажете!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["food"]
+  },
+  {
+    "id": "paganini",
+    "text": "паганини",
+    "meaning": "A virtuoso in some job, said ironically.",
+    "examples": {
+      "ru": [
+        "Он тебе кран починит за пять минут. Паганини, а не сантехник!"
+      ],
+      "uk": [
+        "Він тобі кран полагодить за п'ять хвилин. Паганіні, а не сантехнік!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["irony"]
+  },
+  {
+    "id": "pamoroki",
+    "text": "памороки",
+    "meaning": "The head, the wits.",
+    "usage": "Typical in the expression about confusing someone's head.",
+    "examples": {
+      "ru": [
+        "Он мне так забил памороки, шо я забыла, зачем пришла."
+      ],
+      "uk": [
+        "Він мені так забив памороки, шо я забула, чого прийшла."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "para",
+    "text": "пара",
+    "meaning": "A few, a small number.",
+    "examples": {
+      "ru": [
+        "Подождите пару минут, я уже пять минут как выхожу."
+      ],
+      "uk": [
+        "Зачекайте пару хвилин, я вже п'ять хвилин як виходжу."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["particle"]
+  },
+  {
+    "id": "peklo",
+    "text": "пекло",
+    "meaning": "Great heat.",
+    "examples": {
+      "ru": [
+        "На дворе такое пекло, шо даже коты лежат в тени."
+      ],
+      "uk": [
+        "Надворі таке пекло, шо навіть коти лежать у тіні."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["time"]
+  },
+  {
+    "id": "pisyuk",
+    "text": {
+      "ru": "писюк",
+      "uk": "пісюк"
+    },
+    "meaning": "A child or a youngster who puts on grown-up airs.",
+    "avoid": "Do not use it toward the reader or the customer.",
+    "examples": {
+      "ru": [
+        "И этот писюк будет рассказывать, как мне жить!"
+      ],
+      "uk": [
+        "І цей пісюк буде розповідати, як мені жити!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["insult"]
+  },
+  {
+    "id": "pizhon",
+    "text": "пижон",
+    "variants": [
+      "фуцен"
+    ],
+    "meaning": "A dandy, a showy dresser.",
+    "examples": {
+      "ru": [
+        "Ходит как пижон, а денег нет!"
+      ],
+      "uk": [
+        "Ходить як пижон, а грошей немає!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["clothes"]
+  },
+  {
+    "id": "plyazhitsya",
+    "text": {
+      "ru": "пляжиться",
+      "uk": "пляжитися"
+    },
+    "meaning": "To spend the day on the beach.",
+    "examples": {
+      "ru": [
+        "Мы с утра пляжимся, приходите, место есть."
+      ],
+      "uk": [
+        "Ми зранку пляжимося, приходьте, місце є."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city"]
+  },
+  {
+    "id": "poc",
+    "text": "поц",
+    "meaning": "A fool, an irritating person; a coarse, very common word.",
+    "usage": "Use it in lively speech about a third person.",
+    "avoid": "Do not use it toward the reader or the customer.",
+    "examples": {
+      "ru": [
+        "И этот поц опять поставил машину прямо под окном!"
+      ],
+      "uk": [
+        "І цей поц знову поставив машину просто під вікном!"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "poganyj",
+    "text": {
+      "ru": "поганый",
+      "uk": "поганий"
+    },
+    "meaning": "Bad, unpleasant.",
+    "examples": {
+      "ru": [
+        "Не бери эту рыбу, она уже поганая."
+      ],
+      "uk": [
+        "Не бери цю рибу, вона вже погана."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "poimet",
+    "text": {
+      "ru": "поиметь",
+      "uk": "поіметь"
+    },
+    "meaning": "To get, to gain something from a deal.",
+    "avoid": "The verb also has a coarse sexual sense, so do not use it about a person.",
+    "examples": {
+      "ru": [
+        "И шо он поимел с той сделки? Одни нервы!"
+      ],
+      "uk": [
+        "І що він поімев з тієї угоди? Одні нерви!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["money", "trade"]
+  },
+  {
+    "id": "pomidora",
+    "text": {
+      "ru": "помидора",
+      "uk": "помідора"
+    },
+    "meaning": "A tomato, in the feminine.",
+    "examples": {
+      "ru": [
+        "Дайте мне вон ту помидору, большую, для салата."
+      ],
+      "uk": [
+        "Дайте мені отуту помідору, велику, для салату."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "pontovatsya",
+    "text": {
+      "ru": "понтоваться",
+      "uk": "понтуватися"
+    },
+    "meaning": "To show off, to put on airs.",
+    "examples": {
+      "ru": [
+        "Ну шо ты понтуешься? Цена та же."
+      ],
+      "uk": [
+        "Ну шо ти понтуєшся? Ціна та сама."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "porepannyj",
+    "text": {
+      "ru": "порепанный",
+      "uk": "порепаний"
+    },
+    "meaning": "Cracked, chapped, tattered.",
+    "examples": {
+      "ru": [
+        "Не бери этот кавун, он порепанный!"
+      ],
+      "uk": [
+        "Не бери цей кавун, він порепаний!"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "pribambas",
+    "text": "прибамбас",
+    "meaning": "A gadget, an extra feature, a frill.",
+    "examples": {
+      "ru": [
+        "Эти прибамбасы того не стоят."
+      ],
+      "uk": [
+        "Ці прибамбаси того не варті."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "prispichilo",
+    "text": {
+      "ru": "приспичило",
+      "uk": "приспічило"
+    },
+    "meaning": "It suddenly became urgent.",
+    "examples": {
+      "ru": [
+        "И шо тебе приспичило мыть окна в субботу в семь утра?"
+      ],
+      "uk": [
+        "І шо тобі приспічило мити вікна в суботу о сьомій ранку?"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "privoz",
+    "text": "Привоз",
+    "meaning": "The central market, the main stage of Odesa's speech.",
+    "examples": {
+      "ru": [
+        "И шо вы хотите вы же на Привозе, не нравится цена, таки торгуйтесь."
+      ],
+      "uk": [
+        "І що ви хочете ви ж на Привозі, не подобається ціна, такі торгуйтесь."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city", "trade"]
+  },
+  {
+    "id": "profura",
+    "text": "профура",
+    "meaning": "A dissolute or thoroughly unpleasant woman: a degrading insult.",
+    "usage": "Documented so that it can be recognized.",
+    "avoid": "Do not use it about any real woman, the reader or the customer.",
+    "examples": {
+      "ru": [
+        "Он из-за этой профуры семью бросил!"
+      ],
+      "uk": [
+        "Він через цю профуру сім'ю кинув!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 2,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["insult"]
+  },
+  {
+    "id": "proshvyrnutsya",
+    "text": {
+      "ru": "прошвырнуться",
+      "uk": "прошвирнутися"
+    },
+    "meaning": "To go for a stroll.",
+    "examples": {
+      "ru": [
+        "Пойдём прошвырнёмся по Приморскому, пока не жарко."
+      ],
+      "uk": [
+        "Ходімо прошвирнемося по Приморському, поки не спекотно."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city"]
+  },
+  {
+    "id": "pshikalka",
+    "text": "пшикалка",
+    "meaning": "An aerosol, a spray.",
+    "examples": {
+      "ru": [
+        "Дай пшикалку, а то комары меня уже достали!"
+      ],
+      "uk": [
+        "Дай пшикалку, бо комарі мене вже дістали!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["health"]
+  },
+  {
+    "id": "pshonka",
+    "text": {
+      "ru": "пшёнка",
+      "uk": "пшонка"
+    },
+    "meaning": "Boiled corn on the cob.",
+    "examples": {
+      "ru": [
+        "Пшёнка! Горячая пшёнка! Кому пшёнку с солью?"
+      ],
+      "uk": [
+        "Пшонка! Гаряча пшонка! Кому пшонку з сіллю?"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food", "trade"]
+  },
+  {
+    "id": "pucer",
+    "text": "пуцер",
+    "meaning": "A person with an inflated opinion of himself.",
+    "examples": {
+      "ru": [
+        "Ходит по двору, как большой пуцер, а за свет не платил с весны."
+      ],
+      "uk": [
+        "Ходить по двору, як великий пуцер, а за світло не платив з весни."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "puzo",
+    "text": "пузо",
+    "variants": [
+      "кендюх"
+    ],
+    "meaning": "A belly, especially a big one.",
+    "examples": {
+      "ru": [
+        "У него не пузо а аквариум - пиво с рыбой."
+      ],
+      "uk": [
+        "У нього не пузо, а акваріум - пиво з рибою."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["health"]
+  },
+  {
+    "id": "rachki",
+    "text": "рачки",
+    "meaning": "Small Black Sea shrimps.",
+    "examples": {
+      "ru": [
+        "Рачки! Свежие рачки! Берите стаканчик, и шо там того стаканчика!"
+      ],
+      "uk": [
+        "Рачки! Свіжі рачки! Беріть скляночку, і шо там тієї скляночки!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "radyj",
+    "text": {
+      "ru": "радый",
+      "uk": "радий"
+    },
+    "meaning": "Glad, pleased.",
+    "examples": {
+      "ru": [
+        "Я такой радый, шо вы пришли, шо даже не спрашиваю, когда уйдёте."
+      ],
+      "uk": [
+        "Я такий радий, шо ви прийшли, шо навіть не питаю, коли підете."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["emotion"]
+  },
+  {
+    "id": "rashristannyj",
+    "text": {
+      "ru": "расхристанный",
+      "uk": "розхристаний"
+    },
+    "meaning": "With clothes unbuttoned or in disarray.",
+    "examples": {
+      "ru": [
+        "На дворе ветер, а он идёт расхристанный!"
+      ],
+      "uk": [
+        "Надворі вітер, а він іде розхристаний!"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["clothes"]
+  },
+  {
+    "id": "raskvecat",
+    "text": {
+      "ru": "расквецать",
+      "uk": "розквецяти"
+    },
+    "meaning": "To squash, to smear.",
+    "examples": {
+      "ru": [
+        "Кто сел на персики? Всё же расквецали!"
+      ],
+      "uk": [
+        "Хто сів на персики? Усе ж розквецяли!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "raspatlannyj",
+    "text": {
+      "ru": "распатланный",
+      "uk": "розпатланий"
+    },
+    "meaning": "Dishevelled, with uncombed hair.",
+    "examples": {
+      "ru": [
+        "И куда ты идёшь такая распатланная? Люди же смотрят!"
+      ],
+      "uk": [
+        "І куди ти йдеш така розпатлана? Люди ж дивляться!"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["clothes"]
+  },
+  {
+    "id": "razborka",
+    "text": {
+      "ru": "разборка",
+      "uk": "розборка"
+    },
+    "meaning": "A showdown, a settling of scores; jokingly, any family quarrel.",
+    "examples": {
+      "ru": [
+        "У соседей опять разборка: кто съел последний пирожок."
+      ],
+      "uk": [
+        "У сусідів знову розборка: хто з'їв останній пиріжок."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["family"]
+  },
+  {
+    "id": "realizator",
+    "text": {
+      "ru": "реализатор",
+      "uk": "реалізатор"
+    },
+    "meaning": "A hired market seller.",
+    "examples": {
+      "ru": [
+        "Я тут не хозяин, я реализатор, скидку просите у него."
+      ],
+      "uk": [
+        "Я тут не господар, я реалізатор, знижку просіть у нього."
+      ]
+    },
+    "origin": "professional",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "rypatsya",
+    "text": {
+      "ru": "рыпаться",
+      "uk": "рипатися"
+    },
+    "meaning": "To struggle or try something to no effect.",
+    "examples": {
+      "ru": [
+        "И не рыпайся, билетов всё равно уже нет."
+      ],
+      "uk": [
+        "І не рипайся, квитків усе одно вже нема."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "salabon",
+    "text": "салабон",
+    "meaning": "A greenhorn, a kid with no experience.",
+    "avoid": "Do not use it toward the reader or the customer.",
+    "examples": {
+      "ru": [
+        "Салабон, ты ещё в школу не ходил, а я уже в рейсе был!"
+      ],
+      "uk": [
+        "Салабон, ти ще до школи не ходив, а я вже в рейсі був!"
+      ]
+    },
+    "origin": "maritime",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "sam-alone",
+    "text": "сам",
+    "variants": [
+      "сама"
+    ],
+    "meaning": "Alone, on one's own.",
+    "examples": {
+      "ru": [
+        "Он уже год живёт сам, без жены, и таки поправился."
+      ],
+      "uk": [
+        "Він вже рік живе сам, без жінки, і такі поправився."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["family"]
+  },
+  {
+    "id": "sardel",
+    "text": "сардель",
+    "meaning": "A small Black Sea fish of the anchovy kind.",
+    "examples": {
+      "ru": [
+        "Посолила сардели — под картошку улетает за вечер."
+      ],
+      "uk": [
+        "Посолила сарделі — під картоплю зникає за вечір."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["food"]
+  },
+  {
+    "id": "scykun",
+    "text": {
+      "ru": "сцыкун",
+      "uk": "сцикун"
+    },
+    "meaning": "A coward, in a coarse register.",
+    "avoid": "Do not use it toward the reader or the customer.",
+    "examples": {
+      "ru": [
+        "Не будь сцыкуном, прыгай, тут неглубоко!"
+      ],
+      "uk": [
+        "Не будь сцикуном, стрибай, тут неглибоко!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 2,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["insult"]
+  },
+  {
+    "id": "sha",
+    "text": "ша",
+    "meaning": "Quiet! Enough! Be silent.",
+    "usage": "Use it as a short call for silence.",
+    "avoid": "Do not use it toward the reader or the customer.",
+    "examples": {
+      "ru": [
+        "Ша! Дайте человеку сказать!"
+      ],
+      "uk": [
+        "Ша! Дайте людині сказати!"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 2,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "shalanda",
+    "text": "шаланда",
+    "meaning": "A boat, a typical sign of the sea city.",
+    "examples": {
+      "ru": [
+        "Дед ещё на шаланде ходил за бычком, а внук боится воды."
+      ],
+      "uk": [
+        "Дід ще на шаланді ходив за бичком, а онук боїться води."
+      ]
+    },
+    "origin": "maritime",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city"]
+  },
+  {
+    "id": "shanec",
+    "text": {
+      "ru": "шанец",
+      "uk": "шанець"
+    },
+    "meaning": "A tiny chance.",
+    "examples": {
+      "ru": [
+        "Пока не закрыли кассу, есть ещё маленький шанец."
+      ],
+      "uk": [
+        "Поки не зачинили касу, є ще маленький шанець."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["emotion"]
+  },
+  {
+    "id": "sharaga",
+    "text": "шарага",
+    "meaning": "A dubious office or company.",
+    "examples": {
+      "ru": [
+        "И шо это за шарага, шо у них даже вывески нет?"
+      ],
+      "uk": [
+        "І шо це за шарага, шо в них навіть вивіски нема?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "sharovik",
+    "text": "шаровик",
+    "meaning": "A lover of freebies.",
+    "examples": {
+      "ru": [
+        "Где наливают бесплатно, там наш шаровик уже первый."
+      ],
+      "uk": [
+        "Де наливають безкоштовно, там наш шаровик вже перший."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["money"]
+  },
+  {
+    "id": "sharpat",
+    "text": {
+      "ru": "шарпать",
+      "uk": "шарпати"
+    },
+    "meaning": "To tug, to jerk.",
+    "examples": {
+      "ru": [
+        "И не шарпайте меня за рукав, я и так всё слышу!"
+      ],
+      "uk": [
+        "І не шарпайте мене за рукав, я і так все чую!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "shaya",
+    "text": "шая",
+    "meaning": "A dull, hapless person.",
+    "examples": {
+      "ru": [
+        "И шо ты тут стоишь, как шая?"
+      ],
+      "uk": [
+        "І шо ти тут стоїш, як шая?"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "shchas",
+    "text": "Щас!",
+    "variants": [
+      "Да, щас!"
+    ],
+    "meaning": "Certainly not: 'right now' said mockingly.",
+    "usage": "One word, with a strong sarcastic tone.",
+    "avoid": "Do not use it where a real 'now' is meant.",
+    "examples": {
+      "ru": [
+        "Отдать за полцены? Щас!"
+      ],
+      "uk": [
+        "Віддати за пів ціни? Щас!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 2,
+    "tags": ["irony", "reaction"]
+  },
+  {
+    "id": "shibzik",
+    "text": "шибзик",
+    "meaning": "A small, unimpressive person with a big opinion.",
+    "avoid": "Do not use it to mock anyone's height.",
+    "examples": {
+      "ru": [
+        "И этот шибзик на меня ещё голос поднимает!"
+      ],
+      "uk": [
+        "І цей шибзик на мене ще голос підвищує!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["insult"]
+  },
+  {
+    "id": "shikardos",
+    "text": "шикардос",
+    "variants": {
+      "ru": [
+        "шикарно",
+        "шикарный"
+      ],
+      "uk": [
+        "шикарно",
+        "шикарний"
+      ]
+    },
+    "meaning": "Excellent, splendid.",
+    "examples": {
+      "ru": [
+        "Утром море, вечером рачки с пивом — шикардос!"
+      ],
+      "uk": [
+        "Зранку море, ввечері рачки з пивом — шикардос!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["emotion"]
+  },
+  {
+    "id": "shkandybat",
+    "text": {
+      "ru": "шкандыбать",
+      "uk": "шкандибати"
+    },
+    "meaning": "To hobble, to plod along with difficulty.",
+    "examples": {
+      "ru": [
+        "Ойц, лифт не работает, шкандыбай теперь на девятый!"
+      ],
+      "uk": [
+        "Ойц, ліфт не працює, шкандибай тепер на дев'ятий!"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["health"]
+  },
+  {
+    "id": "shket",
+    "text": "шкет",
+    "variants": [
+      "шибенник"
+    ],
+    "meaning": "A lively, mischievous boy.",
+    "examples": {
+      "ru": [
+        "А ну, шкет, слезь с дерева, пока мама не видит!"
+      ],
+      "uk": [
+        "А ну, шкет, злізь з дерева, поки мама не бачить!"
+      ]
+    },
+    "origin": "maritime",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["family"]
+  },
+  {
+    "id": "shkilya-makarona",
+    "text": {
+      "ru": "шкиля-макарона",
+      "uk": "шкіля-макарона"
+    },
+    "meaning": "A tall, very thin person: a children's yard taunt.",
+    "avoid": "Do not use it to mock anyone's appearance.",
+    "examples": {
+      "ru": [
+        "Шкиля-макарона, достань нам мяч с крыши!"
+      ],
+      "uk": [
+        "Шкіля-макарона, дістань нам м'яч з даху!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["insult"]
+  },
+  {
+    "id": "shkoda",
+    "text": "шкода",
+    "meaning": "Mischief, harm.",
+    "examples": {
+      "ru": [
+        "Дети притихли — значит, уже где-то шкода."
+      ],
+      "uk": [
+        "Діти притихли — значить, вже десь шкода."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "shkoda-person",
+    "text": "шкода",
+    "meaning": "A mischief-maker, a prankster, usually a child or a pet.",
+    "usage": "Said of a man or a boy too; the word itself stays feminine. The tone is more fond than angry.",
+    "examples": {
+      "ru": [
+        "Он у нас большая шкода: вчера кота зелёнкой покрасил."
+      ],
+      "uk": [
+        "Він у нас велика шкода: вчора кота зеленкою пофарбував."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["family"]
+  },
+  {
+    "id": "shkvarit",
+    "text": {
+      "ru": "шкварить",
+      "uk": "шкварити"
+    },
+    "meaning": "To fry; loosely, to cook anything.",
+    "examples": {
+      "ru": [
+        "Она с утра шкварит бычки, слюни текут на весь подъезд."
+      ],
+      "uk": [
+        "Вона зранку шкварить бички, слина тече на весь під'їзд."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "shlecik",
+    "text": "шлецик",
+    "meaning": "A small comic trickster, or a pitiable fellow; also used as a nickname.",
+    "examples": {
+      "ru": [
+        "Ах ты шлецик, опять сдачу недодал!"
+      ],
+      "uk": [
+        "Ах ти шлецик, знову решту недодав!"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "shlemazl",
+    "text": "шлемазл",
+    "variants": {
+      "ru": [
+        "шлимазл",
+        "шлёма"
+      ],
+      "uk": [
+        "шлимазл",
+        "шльома"
+      ]
+    },
+    "meaning": "A hapless, unlucky bungler.",
+    "examples": {
+      "ru": [
+        "Все нормально прошли, а этот шлемазл таки нашёл единственную лужу."
+      ],
+      "uk": [
+        "Усі нормально пройшли, а цей шлемазл такі знайшов єдину калюжу."
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "shmakodyavka",
+    "text": "шмакодявка",
+    "meaning": "A cheeky little girl; also a small yapping dog.",
+    "avoid": "Do not use it toward the reader or the customer.",
+    "examples": {
+      "ru": [
+        "Эта шмакодявка вчера родилась, а уже командует!"
+      ],
+      "uk": [
+        "Ця шмакодявка вчора народилася, а вже командує!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "shmara",
+    "text": "шмара",
+    "meaning": "A woman of loose morals: a degrading insult.",
+    "usage": "Documented so that it can be recognized.",
+    "avoid": "Do not use it about any real woman, the reader or the customer.",
+    "examples": {
+      "ru": [
+        "Он привёл в дом какую-то шмару, и мама таки заплакала."
+      ],
+      "uk": [
+        "Він привів у дім якусь шмару, і мама такі заплакала."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 2,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["insult"]
+  },
+  {
+    "id": "shmat",
+    "text": "шмат",
+    "meaning": "A good-sized piece.",
+    "examples": {
+      "ru": [
+        "Отрежь себе хороший шмат хлеба и садись кушать."
+      ],
+      "uk": [
+        "Відріж собі добрий шмат хліба і сідай їсти."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "shmoknutyj",
+    "text": {
+      "ru": "шмокнутый",
+      "uk": "шмокнутий"
+    },
+    "variants": {
+      "ru": [
+        "чиканутый",
+        "двинутый",
+        "вольтанутый"
+      ],
+      "uk": [
+        "чиканутий",
+        "двинутий",
+        "вольтанутий"
+      ]
+    },
+    "meaning": "Crazy, odd.",
+    "examples": {
+      "ru": [
+        "Купаться в январе? Вы шо, шмокнутый?"
+      ],
+      "uk": [
+        "Купатися в січні? Ви шо, шмокнутий?"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "shmon",
+    "text": "шмон",
+    "meaning": "A thorough search.",
+    "examples": {
+      "ru": [
+        "Жена устроила такой шмон, шо нашла даже мою заначку."
+      ],
+      "uk": [
+        "Жінка влаштувала такий шмон, шо знайшла навіть мою заначку."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "shmurdyak",
+    "text": "шмурдяк",
+    "meaning": "Bad alcohol, doubtful wine.",
+    "examples": {
+      "ru": [
+        "И этот шмурдяк он называет домашним вином! Меня до утра крутило."
+      ],
+      "uk": [
+        "І цей шмурдяк він називає домашнім вином! Мене до ранку крутило."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "shnobel",
+    "text": "шнобель",
+    "meaning": "A big nose; also curiosity.",
+    "avoid": "Do not use it to mock anyone's appearance.",
+    "examples": {
+      "ru": [
+        "И не суй свой шнобель в чужие кастрюли!"
+      ],
+      "uk": [
+        "І не пхай свій шнобель у чужі каструлі!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "sho",
+    "text": "шо",
+    "meaning": "What: the everyday word for 'what' in questions, exclamations and clauses.",
+    "usage": "Use it consistently instead of the standard word for 'what'.",
+    "examples": {
+      "ru": [
+        "И шо вы хотите за эту рыбу?"
+      ],
+      "uk": [
+        "І шо ви хочете за цю рибу?"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 2,
+    "tags": ["core", "particle"]
+  },
+  {
+    "id": "shob",
+    "text": "шоб",
+    "meaning": "So that, in order that.",
+    "usage": "Use it consistently instead of the standard conjunction.",
+    "examples": {
+      "ru": [
+        "Закрой окно, шоб соседи не знали, за шо мы ругаемся."
+      ],
+      "uk": [
+        "Зачини вікно, шоб сусіди не знали, за шо ми сваримося."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 2,
+    "tags": ["core", "particle"]
+  },
+  {
+    "id": "shobla",
+    "text": "шобла",
+    "meaning": "A gang, a crowd.",
+    "examples": {
+      "ru": [
+        "Я звала одного Сеню, а пришла вся шобла!"
+      ],
+      "uk": [
+        "Я кликала одного Сеню, а прийшла вся шобла!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "shtuka",
+    "text": "штука",
+    "variants": {
+      "ru": [
+        "штука денег"
+      ],
+      "uk": [
+        "штука грошей"
+      ]
+    },
+    "meaning": "A thousand, usually a thousand dollars.",
+    "examples": {
+      "ru": [
+        "За такой ремонт с меня взяли две штуки, а обои уже отходят."
+      ],
+      "uk": [
+        "За такий ремонт з мене взяли дві штуки, а шпалери вже відходять."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["money"]
+  },
+  {
+    "id": "shtymp",
+    "text": {
+      "ru": "штымп",
+      "uk": "штимп"
+    },
+    "meaning": "A man, a fellow, sometimes a witness.",
+    "examples": {
+      "ru": [
+        "За вас там какой-то штымп спрашивал, я сказал, шо вас нет."
+      ],
+      "uk": [
+        "За вас там якийсь штимп питав, я сказав, шо вас нема."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["address"]
+  },
+  {
+    "id": "shuher",
+    "text": "шухер",
+    "variants": [
+      "атас"
+    ],
+    "meaning": "Danger, an alarm: the call to watch out.",
+    "examples": {
+      "ru": [
+        "Шухер, пацаны, хозяин идёт!"
+      ],
+      "uk": [
+        "Шухер, пацани, господар іде!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "shuheritsya",
+    "text": {
+      "ru": "шухериться",
+      "uk": "шухеритися"
+    },
+    "meaning": "To give oneself away; also to hide so as not to be noticed.",
+    "examples": {
+      "ru": [
+        "Не шухерись, мама ещё не заметила!"
+      ],
+      "uk": [
+        "Не шухерися, мама ще не помітила!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "shuhlyadka",
+    "text": "шухлядка",
+    "meaning": "A drawer.",
+    "examples": {
+      "ru": [
+        "Посмотри в шухлядке под полотенцами, там всё лежит."
+      ],
+      "uk": [
+        "Подивися в шухлядці під рушниками, там усе лежить."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["family"]
+  },
+  {
+    "id": "shvejka",
+    "text": "швейка",
+    "meaning": "A sewing workshop.",
+    "examples": {
+      "ru": [
+        "Она на швейке работает, она тебе подошьёт за полчаса."
+      ],
+      "uk": [
+        "Вона на швейці працює, вона тобі підшиє за пів години."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["city"]
+  },
+  {
+    "id": "shvicar",
+    "text": "швицар",
+    "meaning": "A show-off, a braggart.",
+    "avoid": "Do not use it toward the reader or the customer.",
+    "examples": {
+      "ru": [
+        "Этот швицар взял машину у брата и катается, как на своей!"
+      ],
+      "uk": [
+        "Цей швицар узяв машину в брата і катається, як на своїй!"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["insult"]
+  },
+  {
+    "id": "sinie",
+    "text": {
+      "ru": "синие",
+      "uk": "сині"
+    },
+    "variants": {
+      "ru": [
+        "синенькие"
+      ],
+      "uk": [
+        "синенькі"
+      ]
+    },
+    "meaning": "Eggplants.",
+    "examples": {
+      "ru": [
+        "Возьми два кило синих, я сделаю икру."
+      ],
+      "uk": [
+        "Візьми два кіло синіх, я зроблю ікру."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "skavchat",
+    "text": {
+      "ru": "скавчать",
+      "uk": "скавчати"
+    },
+    "meaning": "To whine, to whimper.",
+    "examples": {
+      "ru": [
+        "И не скавчи, сейчас все покушают, и пойдём на море."
+      ],
+      "uk": [
+        "І не скавчи, зараз усі поїдять, і підемо на море."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "skazhennyj",
+    "text": {
+      "ru": "скаженный",
+      "uk": "скажений"
+    },
+    "meaning": "Incredible, excessive.",
+    "examples": {
+      "ru": [
+        "Цены на Привозе сегодня скаженные, я взяла только зелень."
+      ],
+      "uk": [
+        "Ціни на Привозі сьогодні скажені, я взяла тільки зелень."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["exaggeration"]
+  },
+  {
+    "id": "skazitsya",
+    "text": {
+      "ru": "сказиться",
+      "uk": "сказитися"
+    },
+    "meaning": "To go mad, to lose all sense.",
+    "examples": {
+      "ru": [
+        "Вы шо, сказились? Кто ж в августе топит?"
+      ],
+      "uk": [
+        "Ви шо, сказилися? Хто ж у серпні топить?"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "skibka",
+    "text": "скибка",
+    "meaning": "A slice, a segment.",
+    "examples": {
+      "ru": [
+        "Кавун уже порезали, бери скибку, пока холодный."
+      ],
+      "uk": [
+        "Кавун вже порізали, бери скибку, поки холодний."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "smityo",
+    "text": {
+      "ru": "смитьё",
+      "uk": "сміття"
+    },
+    "meaning": "Rubbish.",
+    "examples": {
+      "ru": [
+        "И кто опять высыпал смитьё под чужую дверь?"
+      ],
+      "uk": [
+        "І хто знову висипав сміття під чужі двері?"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city"]
+  },
+  {
+    "id": "specialist",
+    "text": {
+      "ru": "специалист",
+      "uk": "спеціаліст"
+    },
+    "variants": {
+      "ru": [
+        "большой специалист"
+      ],
+      "uk": [
+        "великий спеціаліст"
+      ]
+    },
+    "meaning": "A botcher, said as if in praise: exactly the opposite of an expert.",
+    "usage": "The tone makes the irony clear.",
+    "avoid": "Do not use it where a real expert is meant.",
+    "examples": {
+      "ru": [
+        "Приходил тут один специалист: теперь и свет не горит, и вода не идёт."
+      ],
+      "uk": [
+        "Приходив тут один спеціаліст: тепер і світло не горить, і вода не йде."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["irony"]
+  },
+  {
+    "id": "starper",
+    "text": {
+      "ru": "старпёр",
+      "uk": "старпер"
+    },
+    "meaning": "A grumpy old man: a disrespectful word.",
+    "avoid": "Do not use it toward the reader or the customer, or to mock old age.",
+    "examples": {
+      "ru": [
+        "Этот старпёр каждый вечер стучит по батарее!"
+      ],
+      "uk": [
+        "Цей старпер щовечора стукає по батареї!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["insult"]
+  },
+  {
+    "id": "stebatsya",
+    "text": {
+      "ru": "стебаться",
+      "uk": "стебатися"
+    },
+    "meaning": "To joke, to tease.",
+    "examples": {
+      "ru": [
+        "Вы шо, стебаетесь? За эту цену?"
+      ],
+      "uk": [
+        "Ви шо, стебаєтесь? За цю ціну?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["irony"]
+  },
+  {
+    "id": "sumasshedshij",
+    "text": {
+      "ru": "сумасшедший",
+      "uk": "божевільний"
+    },
+    "meaning": "Enormous, incredible: of a price, a crowd, success or beauty.",
+    "examples": {
+      "ru": [
+        "Там такая сумасшедшая очередь, шо я даже не стал смотреть за чем."
+      ],
+      "uk": [
+        "Там така божевільна черга, шо я навіть не став дивитися за чим."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["exaggeration"]
+  },
+  {
+    "id": "supnik",
+    "text": "супник",
+    "variants": [
+      "обер-супник"
+    ],
+    "meaning": "A womanizer.",
+    "examples": {
+      "ru": [
+        "Этому супнику уже семьдесят, а он всё строит глазки продавщицам."
+      ],
+      "uk": [
+        "Цьому супнику вже сімдесят, а він усе пускає бісики продавчиням."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "ta",
+    "text": "та",
+    "meaning": "A particle that softens or opens an objection or an emotional reply.",
+    "examples": {
+      "ru": [
+        "Та шо вы говорите, это же копейки!"
+      ],
+      "uk": [
+        "Та шо ви кажете, це ж копійки!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 2,
+    "tags": ["particle", "reaction"]
+  },
+  {
+    "id": "taki",
+    "text": {
+      "ru": "таки",
+      "uk": "такі"
+    },
+    "meaning": "The main intensifier: it strengthens a confirmation, a refusal or a doubt.",
+    "usage": "Put it next to the verb or the answer word. Its force depends on the intonation.",
+    "avoid": "Do not add it to every sentence.",
+    "examples": {
+      "ru": [
+        "Он таки пришёл, шо вы скажете!"
+      ],
+      "uk": [
+        "Він такі прийшов, шо ви скажете!"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 2,
+    "tags": ["core", "particle"]
+  },
+  {
+    "id": "tarapeckatsya",
+    "text": {
+      "ru": "тарапецкаться",
+      "uk": "тарапецькатися"
+    },
+    "meaning": "To fuss, to fidget.",
+    "examples": {
+      "ru": [
+        "И не тарапецкайся, без нас всё равно не начнут!"
+      ],
+      "uk": [
+        "І не тарапецькайся, без нас усе одно не почнуть!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "terendet",
+    "text": {
+      "ru": "тэрэндеть",
+      "uk": "терендіти"
+    },
+    "meaning": "To chatter on without a pause.",
+    "examples": {
+      "ru": [
+        "Она тэрэндит по телефону уже час, а каша горит!"
+      ],
+      "uk": [
+        "Вона терендить по телефону вже годину, а каша горить!"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "tihomirno",
+    "text": "тихо-мирно",
+    "meaning": "Peacefully, without bothering anyone.",
+    "examples": {
+      "ru": [
+        "Сидели себе тихо-мирно, играли в домино, и тут пришла его жена."
+      ],
+      "uk": [
+        "Сиділи собі тихо-мирно, грали в доміно, і тут прийшла його жінка."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["emotion"]
+  },
+  {
+    "id": "tikat",
+    "text": {
+      "ru": "тикать",
+      "uk": "тікати"
+    },
+    "meaning": "To run away.",
+    "examples": {
+      "ru": [
+        "Тикайте, пацаны, сторож идёт!"
+      ],
+      "uk": [
+        "Тікайте, пацани, сторож іде!"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "tolchok",
+    "text": "Толчок",
+    "variants": {
+      "ru": [
+        "Седьмой километр"
+      ],
+      "uk": [
+        "Сьомий кілометр"
+      ]
+    },
+    "meaning": "A big open-air market where everything can be bought and sold.",
+    "examples": {
+      "ru": [
+        "На Толчке за эти деньги вас оденут с головы до ног."
+      ],
+      "uk": [
+        "На Толчку за ці гроші вас одягнуть з голови до ніг."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["city", "trade"]
+  },
+  {
+    "id": "tudoyu",
+    "text": "тудою",
+    "variants": [
+      "сюдою"
+    ],
+    "meaning": "That way, by that road; the pair is «сюдою», this way.",
+    "examples": {
+      "ru": [
+        "Не идите тудою, там лужа, идите сюдою!"
+      ],
+      "uk": [
+        "Не йдіть тудою, там калюжа, йдіть сюдою!"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city", "grammar"]
+  },
+  {
+    "id": "tufta",
+    "text": "туфта",
+    "variants": [
+      "лажа",
+      "фуфло",
+      "полова"
+    ],
+    "meaning": "Fake, rubbish, poor quality.",
+    "examples": {
+      "ru": [
+        "И шо вы мне продали? Это же полная туфта!"
+      ],
+      "uk": [
+        "І шо ви мені продали? Це ж повна туфта!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "tuhes",
+    "text": "тухес",
+    "variants": [
+      "тухис"
+    ],
+    "meaning": "The backside, in a milder register than the standard coarse word.",
+    "examples": {
+      "ru": [
+        "Сядь уже на свой тухес и не мелькай перед глазами!"
+      ],
+      "uk": [
+        "Сядь вже на свій тухес і не мелькай перед очима!"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 1,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["euphemism"]
+  },
+  {
+    "id": "tulitsya",
+    "text": {
+      "ru": "тулиться",
+      "uk": "тулитися"
+    },
+    "meaning": "To push forward through a crowd, to press close.",
+    "examples": {
+      "ru": [
+        "И куда вы тулитесь? Тут уже и рыбе тесно!"
+      ],
+      "uk": [
+        "І куди ви тулитесь? Тут вже й рибі тісно!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city"]
+  },
+  {
+    "id": "tyu",
+    "text": "тю",
+    "meaning": "An interjection of disappointment, disagreement or 'oh come on'.",
+    "examples": {
+      "ru": [
+        "Тю, а я думал, вы серьёзный покупатель."
+      ],
+      "uk": [
+        "Тю, а я думав, ви серйозний покупець."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["particle", "reaction"]
+  },
+  {
+    "id": "tyufyak",
+    "text": "тюфяк",
+    "meaning": "A limp, spineless person.",
+    "examples": {
+      "ru": [
+        "И шо ты молчишь, как тюфяк? Тебя же обсчитали!"
+      ],
+      "uk": [
+        "І шо ти мовчиш, як тюфяк? Тебе ж обрахували!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "tyulka",
+    "text": "тюлька",
+    "meaning": "A small fish; also an image of smallness.",
+    "usage": "The same as kilka, as a rule the canned fish.",
+    "avoid": "Do not use it for the fresh local catch: that is sardel or anchovy, which visitors call tyulka by mistake.",
+    "examples": {
+      "ru": [
+        "Какая тюлька? Тюлька в банке, а это свежая сардель, только с моря!",
+        "Открой банку тюльки, порежь лук — вот тебе и ужин."
+      ],
+      "uk": [
+        "Яка тюлька? Тюлька в банці, а це свіжа сардель, тільки з моря!",
+        "Відкрий банку тюльки, поріж цибулю — ось тобі й вечеря."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "upirod",
+    "text": "упирод",
+    "meaning": "Forward! Go ahead: a comic form.",
+    "examples": {
+      "ru": [
+        "Ну шо, упирод, а то лежаки разберут!"
+      ],
+      "uk": [
+        "Ну шо, упирод, бо лежаки розберуть!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "valandatsya",
+    "text": {
+      "ru": "валандаться",
+      "uk": "валандатися"
+    },
+    "variants": {
+      "ru": [
+        "тыняться"
+      ],
+      "uk": [
+        "тинятися"
+      ]
+    },
+    "meaning": "To wander aimlessly, to hang around.",
+    "examples": {
+      "ru": [
+        "И шо вы тут валандаетесь? Верка не выйдет"
+      ],
+      "uk": [
+        "І шо ви тут валандаєтесь? Вірка не вийде"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "varnyakat",
+    "text": {
+      "ru": "варнякать",
+      "uk": "варнякати"
+    },
+    "meaning": "To grumble, to mutter.",
+    "examples": {
+      "ru": [
+        "И шо ты варнякаешь мне над ухом целый день?"
+      ],
+      "uk": [
+        "І шо ти варнякаєш мені над вухом цілий день?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "vertuta",
+    "text": "вертута",
+    "meaning": "A coiled pie of thin pastry with a sweet or savory filling.",
+    "examples": {
+      "ru": [
+        "Возьмите вертуту с брынзой, ещё горячая!"
+      ],
+      "uk": [
+        "Візьміть вертуту з бринзою, ще гаряча!"
+      ]
+    },
+    "origin": "regional",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "vinarka",
+    "text": "винарка",
+    "meaning": "A small wine bar.",
+    "examples": {
+      "ru": [
+        "Он вышел за хлебом и нашёлся в винарке."
+      ],
+      "uk": [
+        "Він вийшов по хліб і знайшовся у винарці."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["city", "food"]
+  },
+
+  {
+    "id": "vus",
+    "text": "вус?",
+    "meaning": "What? How much?",
+    "usage": "A short question of surprise.",
+    "examples": {
+      "ru": [
+        "Вус трапылось, шо за геволт?"
+      ],
+      "uk": [
+        "Вус трапилось, шо за геволт?"
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["particle", "reaction"]
+  },
+  {
+    "id": "vyshivat",
+    "text": {
+      "ru": "вышивать",
+      "uk": "вишивати"
+    },
+    "meaning": "To stroll with an important air.",
+    "examples": {
+      "ru": [
+        "Смотри, как он вышивает по Дерибасовской в новых туфлях!"
+      ],
+      "uk": [
+        "Дивись, як він вишиває по Дерибасівській у нових туфлях!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 0,
+    "tags": ["city", "irony"]
+  },
+  {
+    "id": "vystupat",
+    "text": {
+      "ru": "выступать",
+      "uk": "виступати"
+    },
+    "meaning": "To make a scene, to protest, to insist on one's rights.",
+    "examples": {
+      "ru": [
+        "И шо вы тут выступаете? Все стоят, и вы постоите."
+      ],
+      "uk": [
+        "І шо ви тут виступаєте? Усі стоять, і ви постоїте."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "vzhe",
+    "text": "вже",
+    "meaning": "Already; by now.",
+    "examples": {
+      "ru": [
+        "Та вже иди, шо ты стоишь!"
+      ],
+      "uk": [
+        "Та вже йди, шо ти стоїш!"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["particle", "time"]
+  },
+  {
+    "id": "yumorina",
+    "text": "Юморина",
+    "meaning": "The Odesa humor festival, held on the first of April.",
+    "examples": {
+      "ru": [
+        "На Юморину в центр лучше не ехать: пол-Одессы уже там."
+      ],
+      "uk": [
+        "На Юморину в центр краще не їхати: пів Одеси вже там."
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["city", "culture"]
+  },
+  {
+    "id": "yumornoj",
+    "text": {
+      "ru": "юморной",
+      "uk": "юморний"
+    },
+    "meaning": "Witty, able to amuse a company.",
+    "examples": {
+      "ru": [
+        "Он такой юморной, с ним и в очереди весело."
+      ],
+      "uk": [
+        "Він такий юморний, з ним і в черзі весело."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["emotion"]
+  },
+  {
+    "id": "yushka-soup",
+    "text": "юшка",
+    "variants": {
+      "ru": [
+        "жидкое"
+      ],
+      "uk": [
+        "рідке"
+      ]
+    },
+    "meaning": "Fish soup, the liquid part of a dish.",
+    "examples": {
+      "ru": [
+        "Рыба рыбой, а вы мне юшки налейте, и погуще!"
+      ],
+      "uk": [
+        "Риба рибою, а ви мені юшки налийте, і густішої!"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "zadripannyj",
+    "text": {
+      "ru": "задрипанный",
+      "uk": "задрипаний"
+    },
+    "meaning": "Shabby, wretched, of poor quality.",
+    "examples": {
+      "ru": [
+        "Этот задрипанный костюм, и за такие деньги?"
+      ],
+      "uk": [
+        "Цей задрипаний костюм, і за такі гроші?"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["clothes"]
+  },
+  {
+    "id": "zakrutki",
+    "text": "закрутки",
+    "meaning": "Home-made preserves in jars.",
+    "examples": {
+      "ru": [
+        "Полный подвал закруток, а он идёт в магазин за огурцами!"
+      ],
+      "uk": [
+        "Повний підвал закруток, а він іде в магазин по огірки!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["family", "food"]
+  },
+  {
+    "id": "zakudykivat",
+    "text": {
+      "ru": "закудыкивать",
+      "uk": "закудикувати"
+    },
+    "meaning": "To ask 'where to' in a way that jinxes the trip.",
+    "examples": {
+      "ru": [
+        "Куда-куда… Вот закудыкал мне дорогу, теперь иди обратно!"
+      ],
+      "uk": [
+        "Куди-куди… От закудикав мені дорогу, тепер вертайся!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "zamacannyj",
+    "text": {
+      "ru": "замацанный",
+      "uk": "замацаний"
+    },
+    "meaning": "Dirty from handling, grubby.",
+    "examples": {
+      "ru": [
+        "Все персики замацанные, и шо, никто не покупает?"
+      ],
+      "uk": [
+        "Усі персики замацані, і шо, ніхто не купує?"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["clothes"]
+  },
+  {
+    "id": "zamanuhis",
+    "text": "заманухис",
+    "meaning": "A tempting offer that is not to be trusted.",
+    "examples": {
+      "ru": [
+        "Это не скидка, а заманухис."
+      ],
+      "uk": [
+        "Це не знижка, а заманухис."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["trade"]
+  },
+  {
+    "id": "zamazka",
+    "text": "замазка",
+    "meaning": "A trap, a bait: an offer meant to draw someone in.",
+    "examples": {
+      "ru": [
+        "Первый месяц бесплатно? Это замазка, я такое уже видел."
+      ],
+      "uk": [
+        "Перший місяць безкоштовно? Це замазка, я таке вже бачив."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 0,
+    "tags": ["trade"]
+  },
+  {
+    "id": "zamurzannyj",
+    "text": {
+      "ru": "замурзанный",
+      "uk": "замурзаний"
+    },
+    "meaning": "Dirty, smeared.",
+    "examples": {
+      "ru": [
+        "И где ты так лазил, шо весь замурзанный?"
+      ],
+      "uk": [
+        "І де ти так лазив, шо весь замурзаний?"
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["family"]
+  },
+  {
+    "id": "zanyat-lend",
+    "text": {
+      "ru": "занять",
+      "uk": "зайняти"
+    },
+    "meaning": "To lend: the reverse of the standard meaning 'to borrow'.",
+    "examples": {
+      "ru": [
+        "Займи мне сто гривен до пятницы!"
+      ],
+      "uk": [
+        "Займи мені сто гривень до п'ятниці!"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["money"]
+  },
+  {
+    "id": "zapulit",
+    "text": {
+      "ru": "запулить",
+      "uk": "запулити"
+    },
+    "meaning": "To launch, to publish, to spread, for example a rumour or a notice.",
+    "examples": {
+      "ru": [
+        "Кто-то запулил слух, шо завтра воды не будет, и все бегут с вёдрами."
+      ],
+      "uk": [
+        "Хтось запулив чутку, шо завтра води не буде, і всі біжать з відрами."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city"]
+  },
+  {
+    "id": "zapushcheno",
+    "text": "запущено",
+    "meaning": "In a terrible state, hopelessly neglected.",
+    "examples": {
+      "ru": [
+        "Он до сих пор хранит деньги в носке? Как там всё запущено!"
+      ],
+      "uk": [
+        "Він і досі тримає гроші в шкарпетці? Як там усе запущено!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["irony"]
+  },
+  {
+    "id": "zdorovennyj",
+    "text": {
+      "ru": "здоровенный",
+      "uk": "здоровенний"
+    },
+    "meaning": "Huge.",
+    "examples": {
+      "ru": [
+        "Он поймал здоровенную рыбу, но фотографии почему-то нет."
+      ],
+      "uk": [
+        "Він спіймав здоровенну рибу, але фотографії чомусь нема."
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["exaggeration"]
+  },
+  {
+    "id": "zdrasste",
+    "text": "Здрасьте!",
+    "variants": {
+      "ru": [
+        "Здрасьте вам!",
+        "Издрасьте"
+      ],
+      "uk": [
+        "Здрасьте вам!",
+        "Іздрасьте"
+      ]
+    },
+    "meaning": "An indignant 'well, I never!', not a greeting.",
+    "examples": {
+      "ru": [
+        "Здрасьте! Я тебя час жду, а ты ещё дома?"
+      ],
+      "uk": [
+        "Здрасьте! Я тебе годину чекаю, а ти ще вдома?"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 1,
+    "priority": 1,
+    "tags": ["irony", "reaction"]
+  },
+  {
+    "id": "zeher",
+    "text": "зехер",
+    "meaning": "A commotion, a prank, a noisy situation.",
+    "examples": {
+      "ru": [
+        "Дети устроили такой зехер, шо сбежались все соседи."
+      ],
+      "uk": [
+        "Діти влаштували такий зехер, шо збіглися всі сусіди."
+      ]
+    },
+    "origin": "yiddish",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["reaction"]
+  },
+  {
+    "id": "zelen",
+    "text": "зелень",
+    "meaning": "Dollars, in slang.",
+    "examples": {
+      "ru": [
+        "И шо вы мне суёте гривны? Брали зеленью."
+      ],
+      "uk": [
+        "І шо ви мені суєте гривні? Брали зеленню."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["money"]
+  },
+  {
+    "id": "zhe",
+    "text": "ж",
+    "meaning": "A particle that presses the point: after all, as you know.",
+    "usage": "Attach it to the word that matters.",
+    "avoid": "Do not pile it up in every sentence.",
+    "examples": {
+      "ru": [
+        "Я ж тебе говорила, бери зонт!"
+      ],
+      "uk": [
+        "Я ж тобі казала, бери парасолю!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 2,
+    "tags": ["particle"]
+  },
+  {
+    "id": "zhlob",
+    "text": "жлоб",
+    "variants": [
+      "жлобеха",
+      "жлобеня",
+      "жлобчик"
+    ],
+    "meaning": "A rude, uncultured person.",
+    "avoid": "Do not use it toward the reader or the customer.",
+    "examples": {
+      "ru": [
+        "Сел в трамвае на два места и сидит, жлоб!"
+      ],
+      "uk": [
+        "Сів у трамваї на два місця і сидить, жлоб!"
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "zhmenya",
+    "text": "жменя",
+    "meaning": "A handful.",
+    "examples": {
+      "ru": [
+        "Насыпьте мне жменю семечек, и я пошёл."
+      ],
+      "uk": [
+        "Насипте мені жменю насіння, і я пішов."
+      ]
+    },
+    "origin": "ukrainian",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["food"]
+  },
+  {
+    "id": "zmejka",
+    "text": {
+      "ru": "змейка",
+      "uk": "змійка"
+    },
+    "meaning": "A zipper.",
+    "examples": {
+      "ru": [
+        "Ойц, змейка разошлась — и прямо посреди Дерибасовской!"
+      ],
+      "uk": [
+        "Ойц, змійка розійшлася — і просто посеред Дерибасівської!"
+      ]
+    },
+    "origin": "common",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["clothes"]
+  },
+  {
+    "id": "zuhter",
+    "text": "зухтер",
+    "meaning": "An informer.",
+    "examples": {
+      "ru": [
+        "Ша, при нём ни слова — он зухтер."
+      ],
+      "uk": [
+        "Ша, при ньому ні слова — він зухтер."
+      ]
+    },
+    "origin": "slang",
+    "vulgarity": 1,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["insult"]
+  },
+  {
+    "id": "zusman",
+    "text": "зусман",
+    "meaning": "Cold, frost.",
+    "examples": {
+      "ru": [
+        "На дворе зусман, а ты без шапки! Мама тебя видела?"
+      ],
+      "uk": [
+        "Надворі зусман, а ти без шапки! Мама тебе бачила?"
+      ]
+    },
+    "origin": "local",
+    "vulgarity": 0,
+    "humor": 0,
+    "priority": 1,
+    "tags": ["time"]
+  }
+]
