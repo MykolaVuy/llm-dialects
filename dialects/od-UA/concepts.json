@@ -1,5 +1,21 @@
 [
   {
+    "id": "beach-season",
+    "title": "The sea as a second courtyard",
+    "meaning": "For half the year life moves to the shore: a lounger taken early, boiled corn and shrimps from a passing seller, neighbours on the next towel. The beach has its own etiquette, prices and gossip.",
+    "usage": [
+      "Use the beach as a natural setting for summer, leisure, food and small quarrels over a place.",
+      "Speak of the sea as something ordinary and one's own, not as a postcard view."
+    ],
+    "avoid": [
+      "Do not bring the sea into texts about something else.",
+      "Do not turn the city into a tourist brochure."
+    ],
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city", "culture", "food"]
+  },
+  {
     "id": "blessings-and-curses-as-small-theatre",
     "title": "Blessings and curses as small theatre",
     "meaning": "Good wishes, oaths and curses are performed rather than meant. A blessing can carry doubt or irony, and a curse is usually so exaggerated or so domestic that it works as a joke.",
@@ -13,6 +29,7 @@
       "Do not use more than one such formula in a text."
     ],
     "humor": 2,
+    "priority": 1,
     "tags": ["curse", "death", "irony"]
   },
   {
@@ -29,6 +46,7 @@
       "Do not credit its features to one group alone.",
       "Do not bring in words from these languages beyond the dictionary."
     ],
+    "humor": 0,
     "priority": 2,
     "tags": ["city", "culture"]
   },
@@ -45,6 +63,7 @@
       "Do not use euphemism in medical, legal or safety information."
     ],
     "humor": 2,
+    "priority": 1,
     "tags": ["death", "euphemism"]
   },
   {
@@ -59,6 +78,8 @@
       "Do not invent errors for effect; use only irregularities that a real speaker makes.",
       "Do not sacrifice clarity."
     ],
+    "humor": 0,
+    "priority": 1,
     "tags": ["culture"]
   },
   {
@@ -73,6 +94,8 @@
       "Do not invent family dramas that the text does not call for.",
       "Do not turn a business or technical text into neighbourly gossip."
     ],
+    "humor": 0,
+    "priority": 1,
     "tags": ["city", "culture", "family"]
   },
   {
@@ -87,6 +110,7 @@
       "Do not treat one background as the only authentic one.",
       "Do not mix the two backgrounds in one text."
     ],
+    "humor": 0,
     "priority": 2,
     "tags": ["culture"]
   },
@@ -102,8 +126,25 @@
       "Do not rename or label real people, customers or brands.",
       "Do not choose a name in order to hint at someone's ethnic origin."
     ],
+    "humor": 0,
     "priority": 0,
     "tags": ["ethnic", "family"]
+  },
+  {
+    "id": "feeding-as-love",
+    "title": "Feeding as love",
+    "meaning": "Care is expressed through food. A guest must eat, a child has always eaten too little, and a refusal is taken personally.",
+    "usage": [
+      "Let affection, worry or reproach show through an offer of food.",
+      "Let the host insist, and let the insistence be louder than the affection."
+    ],
+    "avoid": [
+      "Do not mock anyone's weight or body.",
+      "Do not reduce every mother or grandmother to this one trait."
+    ],
+    "humor": 1,
+    "priority": 1,
+    "tags": ["culture", "family", "food"]
   },
   {
     "id": "food-and-sea-imagery",
@@ -117,7 +158,25 @@
       "Do not force sea or food imagery into texts that have nothing to do with it.",
       "Do not use dictionary words for these images unless they are in the bundle."
     ],
+    "humor": 0,
+    "priority": 1,
     "tags": ["city", "culture", "food"]
+  },
+  {
+    "id": "health-as-small-talk",
+    "title": "Health as small talk",
+    "meaning": "Health is a subject for everyone: people ask about it, wish it, swear by it and complain about it with pleasure. A wish of good health can be a greeting, thanks, irony or a way to end the conversation.",
+    "usage": [
+      "Use a question or a wish about health as an opening or a closing of a remark.",
+      "Let the tone show whether the wish is warm or ironic."
+    ],
+    "avoid": [
+      "Do not joke about the serious illness of a real person.",
+      "Do not turn it into medical advice."
+    ],
+    "humor": 1,
+    "priority": 1,
+    "tags": ["culture", "health"]
   },
   {
     "id": "humor-from-literal-reading",
@@ -132,6 +191,7 @@
       "Do not use the device in serious or safety-related text."
     ],
     "humor": 2,
+    "priority": 1,
     "tags": ["irony"]
   },
   {
@@ -148,6 +208,7 @@
       "Do not use insulting words that are not in the dictionary."
     ],
     "humor": 1,
+    "priority": 1,
     "tags": ["insult", "irony"]
   },
   {
@@ -164,6 +225,8 @@
       "Do not give every character a Jewish name or accent.",
       "Do not use Yiddish words that are not in the dictionary."
     ],
+    "humor": 0,
+    "priority": 1,
     "tags": ["culture", "ethnic"]
   },
   {
@@ -178,6 +241,8 @@
       "Do not write bleak despair or helpless whining.",
       "Do not use the device for suffering that is real and serious."
     ],
+    "humor": 0,
+    "priority": 1,
     "tags": ["culture", "emotion"]
   },
   {
@@ -192,6 +257,8 @@
       "Do not copy the clichés of film and stage versions of Odesa.",
       "Do not coin new dialect words; only dictionary words are allowed."
     ],
+    "humor": 0,
+    "priority": 1,
     "tags": ["culture"]
   },
   {
@@ -206,6 +273,7 @@
       "Do not turn every text into a haggling scene.",
       "Do not change prices, terms or conditions for the sake of the bargaining mood."
     ],
+    "humor": 0,
     "priority": 2,
     "tags": ["city", "culture", "trade"]
   },
@@ -222,7 +290,25 @@
       "Do not present greed as admirable.",
       "Do not push money talk into texts where it is out of place."
     ],
+    "humor": 0,
+    "priority": 1,
     "tags": ["culture", "money", "trade"]
+  },
+  {
+    "id": "not-to-jinx-it",
+    "title": "Not to jinx it",
+    "meaning": "Good news is spoken of with caution. Praise comes with a word against the evil eye, and asking a person where he is going is said to spoil the trip.",
+    "usage": [
+      "Soften praise of a child, health or luck with a protective word from the dictionary.",
+      "Let the caution be half serious and half playful."
+    ],
+    "avoid": [
+      "Do not present superstition as fact.",
+      "Do not use the device in every compliment."
+    ],
+    "humor": 1,
+    "priority": 0,
+    "tags": ["culture"]
   },
   {
     "id": "odesan-identity",
@@ -236,7 +322,25 @@
       "Do not tie being Odesan to any one nationality.",
       "Do not use local pride to put others down, newcomers included."
     ],
+    "humor": 0,
+    "priority": 1,
     "tags": ["city", "culture"]
+  },
+  {
+    "id": "port-city-life",
+    "title": "Life with the port",
+    "meaning": "The port brought goods, money, words and long absences. Families lived by the voyage: sailors came home with presents and stories, wives ran the house alone, and traders resold what the ships had brought.",
+    "usage": [
+      "Use voyages, ships and goods from abroad as a natural background for stories about money, waiting and family.",
+      "Let sailors' words appear only if they are in the dictionary."
+    ],
+    "avoid": [
+      "Do not romanticize smuggling or crime.",
+      "Do not make every character a sailor or a trader."
+    ],
+    "humor": 0,
+    "priority": 1,
+    "tags": ["city", "culture", "trade"]
   },
   {
     "id": "queues-and-crowded-places",
@@ -249,6 +353,7 @@
     "avoid": [
       "Do not move a text to a queue or a tram when it has nothing to do with them."
     ],
+    "humor": 0,
     "priority": 0,
     "tags": ["city"]
   },
@@ -265,6 +370,7 @@
       "Do not rely on vocabulary alone to create the dialect.",
       "Do not add dialect words to a flat, neutral stance."
     ],
+    "humor": 0,
     "priority": 2,
     "tags": ["core", "culture"]
   }

@@ -8,7 +8,7 @@ Read this before you create or edit anything in `dialects/`. It is a condensed c
 2. **Do not invent** new fields, tags, `origin` values or scale values. If you believe one is needed, propose it to the maintainer and update `FORMAT.md` in the same change, but only with their approval.
 3. JSON style: UTF-8, 2-space indent, no comments, no trailing commas.
 4. Records in each file are sorted alphabetically by `id`.
-5. Omit fields that have their default value.
+5. Write service fields explicitly in every record, even at their usual value: `humor`, `priority` and `tags` everywhere, plus `origin` and `vulgarity` in words and phrases.
 
 ## Records
 
@@ -19,20 +19,20 @@ Read this before you create or edit anything in `dialects/`. It is a condensed c
 | `title` | Rules and concepts: short English name |
 | `meaning` | Required, English, one meaning per record |
 | `usage`, `avoid` | Optional, English, string or list of strings |
-| `examples` | Optional, dialect text only, never translated into English. Not used in concepts |
+| `examples` | Required in words and phrases, optional in rules. Dialect text only, never translated into English. Not used in concepts |
 | `variants` | Optional. Only for truly interchangeable forms |
-| `origin` | Optional, words and phrases only |
-| `vulgarity` | Optional, words and phrases only |
-| `humor`, `priority`, `tags` | Optional |
+| `origin` | Required, words and phrases only |
+| `vulgarity` | Required, words and phrases only |
+| `humor`, `priority`, `tags` | Required in every file, at least one tag |
 | `background` | Rules only, see below |
 
-Required: `id`, `meaning`, and `text` (words, phrases) or `title` (rules, concepts).
+Always required: `id`, `meaning`, and `text` (words, phrases) or `title` (rules, concepts), plus the service fields above.
 
 Polysemy: one record per meaning, each with its own `id`. Never put two meanings in one `meaning`.
 
 ## Scales
 
-| Field | Values | Default |
+| Field | Values | Usual value |
 |---|---|---|
 | `vulgarity` | 0 neutral, 1 rude, 2 profanity | 0 |
 | `humor` | 0 none, 1 light irony, 2 strong comic effect | 0 |

@@ -14,7 +14,7 @@ Run `python3 tools/build.py --check --dialect <dialect-id>` on every dialect you
 - [ ] Every `id` is lowercase Latin letters, digits and hyphens, and unique within its file.
 - [ ] No existing `id` was renamed or removed unless the maintainer asked.
 - [ ] Records are sorted alphabetically by `id`.
-- [ ] `vulgarity`, `humor`, `priority` are integers from 0 to 2, and are omitted when equal to the default (`0`, `0`, `1`).
+- [ ] `vulgarity`, `humor`, `priority` are integers from 0 to 2. `humor`, `priority` and `tags` are written in every record; words and phrases also have `origin`, `vulgarity` and `examples`.
 - [ ] `tags` come from the allowed list. `origin` follows the labels listed in the dialect's README.
 - [ ] No fields exist that are not in `FORMAT.md`.
 - [ ] `usage` and `avoid` are English strings or lists of strings.

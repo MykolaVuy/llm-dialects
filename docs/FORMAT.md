@@ -49,7 +49,7 @@ Grammar constructions are not a separate file: put them in `phrases.json` with t
 - **No comments:** JSON does not support comments. Explanations belong in this document.
 - **Explanations are in English** (`title`, `meaning`, `usage`, `avoid`). Dialect forms and examples are written in the dialect itself.
 - **Spelling:** write dialect forms the way they are pronounced and commonly written. Do not "correct" them to the standard spelling of the background language.
-- **Defaults.** In `rules.json` and `concepts.json` a field that has its default value is simply not written. In `words.json` and `phrases.json` the opposite holds: `origin`, `vulgarity`, `humor`, `priority` and `tags` are written in **every** record, even when the value is the default, so that bundles can always be filtered reliably.
+- **No implied values.** Service fields are written in **every** record, even when the value is the usual one, so that bundles can always be filtered reliably. In `rules.json` and `concepts.json` these are `humor`, `priority` and `tags`; in `words.json` and `phrases.json` also `origin` and `vulgarity`.
 
 ---
 
@@ -171,7 +171,7 @@ Base-language rules usually come in sets: one rule per background, each with its
 
 These fields are used for filtering when a bundle is built. They are **service fields** and do not appear in the bundle.
 
-| Field | Values | Default | Meaning |
+| Field | Values | Usual value | Meaning |
 |---|---|---|---|
 | `vulgarity` | `0`, `1`, `2` | `0` | `0` neutral, `1` rude, `2` profanity |
 | `humor` | `0`, `1`, `2` | `0` | `0` no humor, `1` light irony, `2` strong comic effect |
@@ -183,7 +183,7 @@ How filters read them:
 - `max-humor N` keeps records with `humor <= N`. Records with `humor` `0` always pass.
 - `min-priority N` keeps records with `priority >= N`.
 
-In `words.json` and `phrases.json` all three fields are always written explicitly. The default values apply only to `rules.json` and `concepts.json`, where an absent field means the default.
+The fields are always written explicitly: `humor` and `priority` in all four files, `vulgarity` in `words.json` and `phrases.json` (rules and concepts do not have it).
 
 ### Choosing values
 
@@ -221,9 +221,9 @@ Fields available in `rules.json`, `words.json`, `phrases.json` and `concepts.jso
 | `background` | string | no | no | **Rules only**, several backgrounds only. See 3.4 |
 | `origin` | string | words, phrases | yes | Where the word or phrase comes from. See 5.5 |
 | `vulgarity` | 0-2 | words, phrases | no | See section 4 |
-| `humor` | 0-2 | words, phrases | no | See section 4 |
-| `priority` | 0-2 | words, phrases | no | See section 4 |
-| `tags` | list of strings | words, phrases | no | Grouping used only for filtering. At least one tag |
+| `humor` | 0-2 | yes | no | See section 4 |
+| `priority` | 0-2 | yes | no | See section 4 |
+| `tags` | list of strings | yes | no | Grouping used only for filtering. At least one tag |
 
 A field marked "words, phrases" is required in those two files and optional in the other files where it is allowed.
 
@@ -339,7 +339,8 @@ Principles of speech: how the dialect thinks and builds sentences. Uses `title`,
 | Field | Required |
 |---|---|
 | `id`, `title`, `meaning` | yes |
-| `usage`, `avoid`, `examples`, `background`, `humor`, `priority`, `tags` | no |
+| `humor`, `priority`, `tags` | yes |
+| `usage`, `avoid`, `examples`, `background` | no |
 
 A rule for every background:
 
@@ -358,7 +359,8 @@ A rule for every background:
     "yy": ["Snik what for?"]
   },
   "humor": 1,
-  "priority": 2
+  "priority": 2,
+  "tags": ["reaction"]
 }
 ```
 
@@ -376,7 +378,9 @@ A pair of rules, one per background, describing the base language:
   ],
   "avoid": "Do not switch whole sentences into another language.",
   "examples": ["Snek, are you buying or not?"],
-  "priority": 2
+  "humor": 0,
+  "priority": 2,
+  "tags": ["core", "grammar"]
 }
 ```
 ```json
@@ -391,7 +395,9 @@ A pair of rules, one per background, describing the base language:
   ],
   "avoid": "Do not switch whole sentences into another language.",
   "examples": ["Snik, are you buying or not?"],
-  "priority": 2
+  "humor": 0,
+  "priority": 2,
+  "tags": ["core", "grammar"]
 }
 ```
 
@@ -522,7 +528,8 @@ Cultural context that explains why the speech sounds the way it does. Uses `titl
 | Field | Required |
 |---|---|
 | `id`, `title`, `meaning` | yes |
-| `usage`, `avoid`, `humor`, `priority`, `tags` | no |
+| `humor`, `priority`, `tags` | yes |
+| `usage`, `avoid` | no |
 
 ```json
 {
@@ -616,6 +623,7 @@ A file is valid when all of this is true.
 - `vulgarity`, `humor`, `priority` are integers from 0 to 2.
 - `tags` come from section 5.6.
 - In `words.json` and `phrases.json` every record has `examples`, `origin`, `vulgarity`, `humor`, `priority` and at least one tag, with no field left out because it equals the default.
+- In `rules.json` and `concepts.json` every record has `humor`, `priority` and at least one tag.
 - `origin` uses the labels of section 5.5.
 
 **Dialect with several backgrounds**
@@ -636,6 +644,7 @@ A file is valid when all of this is true.
 - [ ] `background` is used only in a rule, and only when the rule really applies to one background.
 - [ ] `examples` are natural sentences, not lines copied from authored works; one or more for each background.
 - [ ] In words and phrases, `origin`, `vulgarity`, `humor`, `priority` and `tags` are all written, even at their default values.
+- [ ] In rules and concepts, `humor`, `priority` and `tags` are all written.
 - [ ] `origin` and `tags` follow the allowed lists.
 - [ ] Sensitive content is tagged.
 - [ ] The file is valid JSON and records stay sorted by `id`.

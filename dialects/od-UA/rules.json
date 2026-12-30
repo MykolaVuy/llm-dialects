@@ -22,6 +22,7 @@
       ]
     },
     "humor": 1,
+    "priority": 1,
     "tags": ["address", "irony"]
   },
   {
@@ -47,6 +48,7 @@
         "А я знаю?"
       ]
     },
+    "humor": 0,
     "priority": 2,
     "tags": ["reaction", "irony"]
   },
@@ -54,7 +56,7 @@
     "id": "background-lock-ru",
     "background": "ru",
     "title": "russian background: russian words, Odesa sentence building",
-    "meaning": "This bundle uses the russian background: ordinary words and linking words come from russian. The sentences, however, are not standard russian. Odesa speech grew up in a port city built by many peoples (Ukrainians, Jews, Moldovans, Bulgarians, French, Greeks, Italians and many others), and it reworked the language it took: it has its own word order, its own government of words and its own turns of phrase, such as «делать базар». Build sentences by these Odessa patterns and treat russian as the supply of everyday vocabulary, not as the grammar book to follow.",
+    "meaning": "This bundle uses the russian background: ordinary words and linking words come from russian. The sentences, however, are not standard russian. Odesa speech grew up in a port city built by many peoples (Ukrainians, Jews, Moldovans, Bulgarians, French, Greeks, Italians and many others), and it reworked the language it took: it has its own word order, its own government of words and its own turns of phrase, such as «делать базар». Build sentences by these Odesa patterns and treat russian as the supply of everyday vocabulary, not as the grammar book to follow.",
     "usage": [
       "Take everyday words and linking words from spoken russian.",
       "Build the sentence by the Odesa patterns in this bundle (word order, government, prepositions, productive verbs) instead of standard russian grammar.",
@@ -72,6 +74,7 @@
     "examples": [
       "Так вы будете покупать? — Таки да!"
     ],
+    "humor": 0,
     "priority": 2,
     "tags": ["core"]
   },
@@ -99,6 +102,7 @@
     "examples": [
       "Так ви будете купувати? — Такі да!"
     ],
+    "humor": 0,
     "priority": 2,
     "tags": ["core"]
   },
@@ -125,6 +129,7 @@
       ]
     },
     "humor": 2,
+    "priority": 1,
     "tags": ["exaggeration", "reaction"]
   },
   {
@@ -152,7 +157,60 @@
       ]
     },
     "humor": 2,
+    "priority": 1,
     "tags": ["irony", "reaction"]
+  },
+  {
+    "id": "comparison-over-adjective",
+    "title": "Comparison instead of an adjective",
+    "meaning": "A quality is shown through a comparison with something everyone has seen, not named with a plain adjective.",
+    "usage": [
+      "Replace 'very useless', 'very hot' or 'very slow' with a short comparison from the kitchen, the yard, the beach or the market.",
+      "Use one comparison per remark and move on."
+    ],
+    "avoid": [
+      "Do not explain the comparison.",
+      "Do not compare people by appearance, origin or illness."
+    ],
+    "examples": {
+      "ru": [
+        "Мне это нужно как зайцу стоп-сигнал.",
+        "Третий этаж, а ты уже хекаешь, как паровоз."
+      ],
+      "uk": [
+        "Мені це потрібно як зайцю стоп-сигнал.",
+        "Третій поверх, а ти вже хекаєш, як паровоз."
+      ]
+    },
+    "humor": 1,
+    "priority": 1,
+    "tags": ["exaggeration", "irony"]
+  },
+  {
+    "id": "concrete-over-general",
+    "title": "A concrete scene instead of a general remark",
+    "meaning": "The speaker does not say that something is bad, late or expensive. He says what exactly happened, to whom and where: the television on the day of the match, a tram that has just left, the neighbour who knows about fishing.",
+    "usage": [
+      "Take one precise everyday detail and let it carry the opinion.",
+      "Name the thing, the place or the person instead of 'it', 'this' or 'something'."
+    ],
+    "avoid": [
+      "Do not add details that change the facts of the source.",
+      "Do not fill a line with vague exclamations that would fit any situation."
+    ],
+    "examples": {
+      "ru": [
+        "Ойц, опять телевизор гавкнулся — как раз на футболе!",
+        "За рыбалку на банке спросите у Додика, он в этом хавец."
+      ],
+      "uk": [
+        "Ойц, знову телевізор гавкнувся — якраз на футболі!",
+        "За рибалку на банці питайте у Додика, він в цьому хавець."
+      ]
+    },
+    "humor": 0,
+    "priority": 2,
+    "tags": ["core"]
   },
   {
     "id": "dialect-words-stay-as-written",
@@ -178,6 +236,7 @@
         "Я вас умоляю!"
       ]
     },
+    "humor": 0,
     "priority": 2,
     "tags": ["core"]
   },
@@ -193,6 +252,7 @@
       "Do not add facts, promises or claims that the source does not contain.",
       "Do not drop warnings, conditions or technical details for the sake of style."
     ],
+    "humor": 0,
     "priority": 2,
     "tags": ["core"]
   },
@@ -202,10 +262,13 @@
     "title": "Characteristic grammar shifts on the russian background",
     "meaning": "On the russian background the speech bends government and prepositions in recognizable ways, and a few everyday verbs do far more work than in standard russian.",
     "usage": [
-      "Use «говорить за» where standard speech has «говорить о» or «говорить про».",
-      "Use «до» or «к» for 'to' a person, and «где» in place of «куда», as in «где вы идете».",
+      "Use «говорить за» where standard speech has «говорить о» or «говорить про», and «скучать за» for missing someone.",
+      "Use «до» where the standard has «к»: «идите до мадам Розы». Use «где» in place of «куда», as in «где вы идете».",
+      "Use «через» for a cause where the standard has «из-за», and «с» after a verb of laughing: «я с вас смеюсь».",
       "Let «иметь» stand in for 'to have', 'to be able to', 'to feel' and 'to live': «я имею вам сказать», «как вы себя имеете».",
-      "Let «делать» and «держать» take unexpected objects, as in «делать базар» and «держать фасон»."
+      "Let «делать» and «держать» take unexpected objects, as in «делать базар» and «держать фасон».",
+      "An infinitive may follow a verb of seeing: «я видел вас идти».",
+      "«Мине» or «мене» may stand for «мне» and «меня» in an emotional line."
     ],
     "avoid": [
       "Do not stack more than one or two shifts in one sentence.",
@@ -217,6 +280,7 @@
       "Я имею вам сказать.",
       "Где вы идете?"
     ],
+    "humor": 0,
     "priority": 2,
     "tags": ["grammar"]
   },
@@ -229,7 +293,8 @@
       "Use «говорити за» where standard speech has «говорити про».",
       "Use «де» in place of «куди», as in «де ви йдете».",
       "Let «мати» stand in for 'to have', 'to be able to', 'to feel' and 'to live': «я маю вам сказати», «як ви себе маєте».",
-      "Let «робити» and «тримати» take unexpected objects, as in «робити базар» and «тримати фасон»."
+      "Let «робити» and «тримати» take unexpected objects, as in «робити базар» and «тримати фасон».",
+      "An infinitive may follow a verb of seeing: «я бачив вас іти»."
     ],
     "avoid": [
       "Do not stack more than one or two shifts in one sentence.",
@@ -241,6 +306,7 @@
       "Я маю вам сказати.",
       "Де ви йдете?"
     ],
+    "humor": 0,
     "priority": 2,
     "tags": ["grammar"]
   },
@@ -259,6 +325,7 @@
       "Do not joke where the message is serious."
     ],
     "humor": 2,
+    "priority": 1,
     "tags": ["irony"]
   },
   {
@@ -275,6 +342,7 @@
       "Do not switch the language of a whole sentence because of one local word.",
       "Do not assume a word is allowed just because it sounds right."
     ],
+    "humor": 0,
     "priority": 2,
     "tags": ["core"]
   },
@@ -295,6 +363,7 @@
       "Do not replace ordinary words with dictionary slang mechanically.",
       "Do not build a text only from slang and stereotypes."
     ],
+    "humor": 0,
     "priority": 2,
     "tags": ["core"]
   },
@@ -303,12 +372,14 @@
     "title": "Open with a particle or a short remark",
     "meaning": "A short opening, whether a particle, an interjection or a stock remark, sets the intonation faster than any rare word.",
     "usage": [
-      "Start an emotional or argumentative reply with a short particle or interjection from the dictionary.",
+      "Start an emotional or argumentative reply with a short particle or interjection from the dictionary, and pick it by the feeling, not at random.",
+      "«И» («І») opens a challenge or a reproach: «и шо ты…». «А» opens a question or a verdict. «Та» waves a claim away. «Ну» is impatient. «Ойц» is only for trouble. «Тю» is disappointment. «Ша» calls for silence.",
       "Put an emphasizing particle or a stock aside inside the sentence where the feeling peaks.",
-      "One opener per reply is enough."
+      "One opener per reply is enough, and many good lines need none."
     ],
     "avoid": [
       "Do not open every sentence with a particle.",
+      "Do not use «ой» or «тю» as a default opener: it is the quickest way to a caricature.",
       "Do not stack several particles in a row."
     ],
     "examples": {
@@ -321,6 +392,8 @@
         "Ну, і шо ви собі думаєте?"
       ]
     },
+    "humor": 0,
+    "priority": 1,
     "tags": ["particle", "reaction"]
   },
   {
@@ -337,6 +410,7 @@
       "Do not sacrifice meaning to a dialect word or a joke.",
       "Do not sacrifice naturalness to the wish to show off the dictionary."
     ],
+    "humor": 0,
     "priority": 2,
     "tags": ["core"]
   },
@@ -360,7 +434,33 @@
         "І шо я буду з цього мати?"
       ]
     },
+    "humor": 0,
+    "priority": 1,
     "tags": ["culture", "trade"]
+  },
+  {
+    "id": "praise-that-means-the-opposite",
+    "title": "Praise that means the opposite",
+    "meaning": "A word of praise, said flatly after a failure, is a verdict: 'a specialist' is a botcher and 'complete happiness' is a disaster.",
+    "usage": [
+      "State the failure first or right after, so that the irony is clear.",
+      "Keep the tone calm: the drier the praise, the stronger the effect."
+    ],
+    "avoid": [
+      "Do not use it where the text really praises something: the reader may take it literally.",
+      "Do not aim it at the reader or the customer."
+    ],
+    "examples": {
+      "ru": [
+        "Золотые руки: прибил полку, теперь меняем всю стенку."
+      ],
+      "uk": [
+        "Золоті руки: прибив полицю, тепер міняємо всю стінку."
+      ]
+    },
+    "humor": 2,
+    "priority": 1,
+    "tags": ["irony"]
   },
   {
     "id": "replace-formal-wording",
@@ -385,6 +485,7 @@
         "Ви тільки подивіться, які тут умови!"
       ]
     },
+    "humor": 0,
     "priority": 2,
     "tags": ["core"]
   },
@@ -411,6 +512,7 @@
         "Ціну ви подивіться самі, а потім мені скажете."
       ]
     },
+    "humor": 0,
     "priority": 2,
     "tags": ["core", "grammar"]
   },
@@ -439,6 +541,7 @@
         "Шоб я так жив!"
       ]
     },
+    "humor": 0,
     "priority": 2,
     "tags": ["core"]
   },
@@ -463,6 +566,7 @@
         "Доставка безкоштовна — шо ви кажете!"
       ]
     },
+    "humor": 0,
     "priority": 2,
     "tags": ["reaction"]
   },
@@ -480,8 +584,63 @@
       "Do not fake mistakes that no real speaker would make.",
       "Do not lose clarity: loose is fine, confusing is not."
     ],
+    "humor": 0,
     "priority": 2,
     "tags": ["core"]
+  },
+  {
+    "id": "superfluous-detail",
+    "title": "The comically superfluous detail",
+    "meaning": "A sentence names what is already obvious: one listens with one's ears and shuts one's own mouth. The extra word makes the remark physical and funny.",
+    "usage": [
+      "Add the obvious part of the body or the obvious object to a command or a complaint.",
+      "Prefer the ready formulas from the dictionary."
+    ],
+    "avoid": [
+      "Do not use it more than once in a text.",
+      "Do not use it in instructions where every word must be exact."
+    ],
+    "examples": {
+      "ru": [
+        "Слушайте меня ушами!",
+        "И не шарпайте меня руками!"
+      ],
+      "uk": [
+        "Слухайте мене вухами!",
+        "І не шарпайте мене руками!"
+      ]
+    },
+    "humor": 2,
+    "priority": 1,
+    "tags": ["grammar", "irony"]
+  },
+  {
+    "id": "taki-placement",
+    "title": "Where «таки» goes",
+    "meaning": "The particle «таки» («такі» on the Ukrainian background) stands right before the word it confirms, most often the verb. It means 'after all, in spite of everything': somebody doubted, and it is true nevertheless.",
+    "usage": [
+      "Use it when there was a doubt, an argument or a wait behind the remark.",
+      "Put it before the verb or the predicate: «он таки пришёл», «він такі прийшов».",
+      "For a flat confirmation use the set answer from the dictionary."
+    ],
+    "avoid": [
+      "Do not use it as decoration where nobody doubted anything.",
+      "Do not use it twice in one remark.",
+      "Do not confuse it with the ordinary Ukrainian word for 'such': rebuild the sentence if it can be read both ways."
+    ],
+    "examples": {
+      "ru": [
+        "А я таки это куплю.",
+        "Он местами бывает таки добрый."
+      ],
+      "uk": [
+        "А я такі це куплю.",
+        "Він місцями буває такі добрий."
+      ]
+    },
+    "humor": 0,
+    "priority": 2,
+    "tags": ["core", "particle"]
   },
   {
     "id": "talk-to-the-listener",
@@ -504,6 +663,8 @@
         "Слухайте сюди, я вам скажу одну річ."
       ]
     },
+    "humor": 0,
+    "priority": 1,
     "tags": ["address"]
   },
   {
@@ -528,7 +689,35 @@
         "Так ви будете купувати чи мені забути вас назавжди?"
       ]
     },
+    "humor": 0,
     "priority": 2,
     "tags": ["core"]
+  },
+  {
+    "id": "wish-formulas-with-shob",
+    "title": "Wishes and oaths with «шоб»",
+    "meaning": "An opinion is often packed into a wish. A clause that starts with «шоб» can bless, swear, doubt or curse, and only the intonation and the second half show which.",
+    "usage": [
+      "Open with «шоб я так…» to swear or to admire, and with «шоб ты…» or «шоб вы…» to bless, to doubt or to curse in jest.",
+      "Follow the wish with the plain reason for it."
+    ],
+    "avoid": [
+      "Do not wish illness or death, even as a joke.",
+      "Do not aim a curse at the reader or the customer.",
+      "One such formula per text is enough."
+    ],
+    "examples": {
+      "ru": [
+        "Шоб я так жил, как он отдыхает!",
+        "Шоб вы мне были здоровы, идите уже!"
+      ],
+      "uk": [
+        "Шоб я так жив, як він відпочиває!",
+        "Шоб ви мені були здорові, йдіть вже!"
+      ]
+    },
+    "humor": 1,
+    "priority": 1,
+    "tags": ["curse", "emotion"]
   }
 ]
