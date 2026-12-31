@@ -1,0 +1,64 @@
+name: Bundles on GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Test the tool and check the data
+        run: |
+          python3 -m unittest discover -s tools/tests -t tools
+          python3 tools/build.py --check
+
+      - name: Prepare the page
+        run: |
+          mkdir -p _site
+          cp site/index.html _site/
+          zip -qr _site/app.zip tools/src dialects -x '*__pycache__*'
+
+      - name: Build ready-made bundles
+        run: |
+          for bg in uk ru; do
+            for ext in txt json; do
+              build="python3 tools/build.py --dialect od-UA --background $bg"
+              $build -o "_site/od-UA/$bg-full.$ext"
+              $build --max-vulgarity 0 -o "_site/od-UA/$bg-clean.$ext"
+              $build --max-vulgarity 0 --max-tokens 3000 -o "_site/od-UA/$bg-short.$ext"
+            done
+          done
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

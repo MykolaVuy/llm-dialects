@@ -3,7 +3,8 @@ import argparse
 from ..render.registry import FORMAT_NAMES
 
 DESCRIPTION = """Build a compact dialect bundle (JSON or text) for LLM prompts.
-Every option is optional. An option that is not given restricts nothing."""
+Every option is optional. An option that is not given restricts nothing.
+The field origin is left out unless you ask for it with --keep origin."""
 
 EXAMPLES = """examples:
   python3 tools/build.py --background uk --max-vulgarity 0 -o od-UA.json
@@ -31,7 +32,8 @@ def make_parser() -> argparse.ArgumentParser:
 
     shape = p.add_argument_group("shape and size")
     shape.add_argument("--max-examples", dest="max_examples", type=int, help="examples per entry")
-    shape.add_argument("--drop", help="comma-separated fields to remove, e.g. origin,avoid")
+    shape.add_argument("--drop", help="comma-separated fields to remove, e.g. examples,avoid")
+    shape.add_argument("--keep", help="fields to include that are left out by default: origin")
     shape.add_argument("--max-entities", dest="max_entities", type=int, help="limit on the number of entries")
     shape.add_argument("--max-tokens", dest="max_tokens", type=int, help="limit on the estimated size in tokens")
     shape.add_argument("--share", help="split of the limit between kinds, e.g. rules=40,words=30")
@@ -40,7 +42,7 @@ def make_parser() -> argparse.ArgumentParser:
     out.add_argument("--format", choices=FORMAT_NAMES, help="json (default) or text; taken from the -o extension if absent")
     out.add_argument("--pretty", action="store_true", help="indent the JSON")
     out.add_argument("--no-header", action="store_true", help="no header line in the text format")
-    out.add_argument("-o", "--output", help="output file (default: standard output)")
+    out.add_argument("-o", "--output", help="output file (default: standard output); a name without a folder goes to bundles/")
     out.add_argument("--quiet", action="store_true", help="no summary on standard error")
 
     src = p.add_argument_group("data source")
