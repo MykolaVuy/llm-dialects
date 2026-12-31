@@ -47,7 +47,7 @@ The project is at an early stage:
 
 ## Building a bundle
 
-Bundles are not stored anywhere: everyone builds the one they need. Python 3.8+ is enough, there is nothing to install.
+Bundles are not stored anywhere: everyone builds the one they need. Python 3.8+ is enough, there is nothing to install. Run the commands from the root of the repository:
 
 ```bash
 python3 tools/build.py --background uk --max-vulgarity 0 -o od-UA.json

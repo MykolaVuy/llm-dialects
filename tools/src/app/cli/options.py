@@ -26,7 +26,8 @@ def request_from_args(args) -> BuildRequest:
     criteria = Criteria(
         max_vulgarity=args.max_vulgarity, max_humor=args.max_humor, min_priority=args.min_priority,
         include_tags=include, exclude_tags=exclude, match_all_tags=(args.match == "all"), kinds=kinds)
-    resolve = ResolveOptions(drop=frozenset(_words(args.drop)), max_examples=args.max_examples)
+    resolve = ResolveOptions(drop=frozenset(_words(args.drop)), keep=frozenset(_words(args.keep)),
+                             max_examples=args.max_examples)
     shares = parse_shares(args.share) if args.share else dict(DEFAULT_SHARES)
     budget = Budget(max_tokens=args.max_tokens, max_entities=args.max_entities, shares=shares)
     return BuildRequest(

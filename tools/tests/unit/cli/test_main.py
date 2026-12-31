@@ -5,6 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from app.cli.commands import output_path
 from app.cli.main import main
 from app.errors import DataError
 from tests.support import factory
@@ -24,6 +25,10 @@ class MainTest(unittest.TestCase):
         self.assertEqual((code, len(json.loads(out)["words"])), (0, 1))
         self.assertIn("4 entries", err)
 
+    def test_keep_origin(self):
+        self.assertNotIn("origin", json.loads(self.run_main("--background", "xx")[1])["words"][0])
+        self.assertIn("origin", json.loads(self.run_main("--background", "xx", "--keep", "origin")[1])["words"][0])
+
     def test_missing_background_is_an_error(self):
         code, out, err = self.run_main()
         self.assertEqual((code, out), (2, ""))
@@ -36,8 +41,14 @@ class MainTest(unittest.TestCase):
             self.assertTrue(path.read_text(encoding="utf-8").startswith("Dialect: dialect-one"))
             self.assertEqual(self.run_main("--background", "yy", "-o", folder)[0], 2)
 
+    def test_bare_file_name_goes_to_the_bundles_folder(self):
+        self.assertEqual(output_path("a.txt"), Path("bundles/a.txt"))
+        self.assertEqual(output_path("./a.txt"), Path("a.txt"))
+        self.assertEqual(output_path("x/a.txt"), Path("x/a.txt"))
+        self.assertEqual(output_path("/x/a.txt"), Path("/x/a.txt"))
+
     def test_bad_option_values(self):
-        for argv in (["--max-tokens", "0"], ["--max-entities", "-1"], ["--drop", "text"], ["--kinds", "x"],
+        for argv in (["--max-tokens", "0"], ["--max-entities", "-1"], ["--drop", "text"], ["--keep", "id"], ["--kinds", "x"],
                      ["--share", "x"], ["--tags", "a", "-a"]):
             with self.subTest(argv):
                 code, _, err = self.run_main("--background", "xx", *argv)

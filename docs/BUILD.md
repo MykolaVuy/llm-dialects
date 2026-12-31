@@ -1,8 +1,10 @@
 # Building a bundle
 
-`tools/build.py` turns the data of a dialect into a compact bundle for a prompt, as JSON or text. Bundles are not stored in the repository or in releases: everyone builds the one they need. The tool needs Python 3.8+ and nothing else.
+`tools/build.py` turns the data of a dialect into a compact bundle for a prompt, as JSON or text. Bundles are not stored in the repository or in releases: everyone builds the one they need. To get a bundle by link, without Python, see [`PAGES.md`](PAGES.md). The tool needs Python 3.8+ and nothing else.
 
 ## Quick start
+
+Run the commands from the root of the repository:
 
 ```bash
 python3 tools/build.py --background uk -o od-UA.json
@@ -10,12 +12,14 @@ python3 tools/build.py --background uk --max-vulgarity 0 --max-tokens 3000 --for
 python3 tools/build.py --background ru --tags trade -insult
 ```
 
-The bundle goes to standard output, or to a file with `-o`. A short summary goes to standard error.
+The bundle goes to standard output, or to a file with `-o`. A name without a folder, such as `-o od-UA.json`, is saved in `bundles/` in the current folder, which git ignores. To save elsewhere, give a path: `-o ./od-UA.json` or `-o some/folder/od-UA.json`. Missing folders are created. A short summary goes to standard error.
 
 **Every option is optional, and an option that is not given restricts nothing.** There are two exceptions, where the tool refuses to guess:
 
 - the dialect has several backgrounds: `--background` is required, because a bundle cannot hold two of them;
 - there are several dialects: `--dialect` is required.
+
+The field `origin` is left out by default: it costs tokens and says little about how to speak. Add it with `--keep origin`.
 
 ## Options
 
@@ -28,7 +32,8 @@ The bundle goes to standard output, or to a file with `-o`. A short summary goes
 | `--match any\|all` | An entry needs any (default) or all of the included tags |
 | `--max-vulgarity N`, `--max-humor N`, `--min-priority N` | Filters by scale, `0` to `2` |
 | `--max-examples N` | At most N examples per entry |
-| `--drop origin,avoid` | Remove fields: `variants`, `usage`, `avoid`, `examples`, `origin` |
+| `--drop examples,avoid` | Remove fields: `variants`, `usage`, `avoid`, `examples` |
+| `--keep origin` | Include `origin`, which is left out by default |
 | `--max-entities N`, `--max-tokens N` | Size limits, see below |
 | `--share rules=40,words=30` | How the limit is split between kinds |
 | `--format json\|text` | Default: by the extension of `-o` (`.json`, `.txt`, `.md`), otherwise `json` |

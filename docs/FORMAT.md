@@ -219,7 +219,7 @@ Fields available in `rules.json`, `words.json`, `phrases.json` and `concepts.jso
 | `examples` | object or list | no | yes | See 3.3 and 5.2 |
 | `variants` | list or object | no | yes | Interchangeable forms. See 5.3 |
 | `background` | string | no | no | **Rules only**, several backgrounds only. See 3.4 |
-| `origin` | string | words, phrases | yes | Where the word or phrase comes from. See 5.5 |
+| `origin` | string | words, phrases | on request | Where the word or phrase comes from. See 5.5 |
 | `vulgarity` | 0-2 | words, phrases | no | See section 4 |
 | `humor` | 0-2 | yes | no | See section 4 |
 | `priority` | 0-2 | yes | no | See section 4 |
@@ -227,7 +227,7 @@ Fields available in `rules.json`, `words.json`, `phrases.json` and `concepts.jso
 
 A field marked "words, phrases" is required in those two files and optional in the other files where it is allowed.
 
-"In bundle" describes the default. Any bundled field can be removed on request when building (for example `origin`).
+"In bundle" describes the default. The fields `variants`, `usage`, `avoid` and `examples` can be removed when building. `origin` is left out to save tokens and is added only on request.
 
 Which files use which fields:
 
@@ -559,7 +559,8 @@ For a dialect with several backgrounds, the user picks one. The builder then:
 2. Drops records filtered out by `vulgarity`, `humor`, `priority` and `tags`.
 3. Resolves every object keyed by background to the chosen background.
 4. Removes service fields: `id`, `background`, `vulgarity`, `humor`, `priority`, `tags`.
-5. Removes empty fields.
+5. Removes `origin`, unless it was asked for.
+6. Removes empty fields.
 
 A dialect with no or one background needs no choice.
 
@@ -585,8 +586,7 @@ becomes, for background `yy`:
 {
   "text": "snik",
   "meaning": "Intensifier that strengthens affirmation, negation or doubt.",
-  "examples": ["Snik yes!"],
-  "origin": "slang"
+  "examples": ["Snik yes!"]
 }
 ```
 

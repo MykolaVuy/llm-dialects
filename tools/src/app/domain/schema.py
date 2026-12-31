@@ -11,6 +11,7 @@ SERVICE_FIELDS = frozenset({"id", "background", "vulgarity", "humor", "priority"
 CONTENT_FIELDS = ("title", "text", "variants", "meaning", "usage", "avoid", "examples", "origin")
 LOCALIZED_FIELDS = ("text", "variants", "examples")          # may depend on the background
 DROPPABLE_FIELDS = frozenset({"variants", "usage", "avoid", "examples", "origin"})
+OMITTED_BY_DEFAULT = frozenset({"origin"})                   # in a bundle only on request
 
 _LEXICAL_FIELDS = frozenset({"id", "text", "variants", "meaning", "usage", "avoid", "examples", "origin",
                              "vulgarity", "humor", "priority", "tags"})

@@ -2,6 +2,10 @@
 /.idea
 /draft
 
+# Built bundles
+/bundles/
+/_site/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -172,9 +176,6 @@ conda-meta/
 
 # Rope project settings
 .ropeproject
-
-# mkdocs/Zensical documentation
-/site
 
 # mypy
 .mypy_cache/

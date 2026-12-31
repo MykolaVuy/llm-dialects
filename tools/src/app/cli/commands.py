@@ -1,4 +1,5 @@
 """One class per command. Each gets its dependencies through the constructor, so they are easy to test."""
+import os
 import sys
 from abc import ABC, abstractmethod
 from pathlib import Path
@@ -11,6 +12,12 @@ from ..validation.runner import Validator, errors_of, warnings_of
 from .options import request_from_args
 
 OK, FAILED = 0, 1
+BUNDLES_FOLDER = "bundles"
+
+
+def output_path(name: str) -> Path:
+    """A bare file name goes to the bundles folder. A name with a folder, even './a.txt', is used as it is."""
+    return Path(name) if os.path.dirname(name) else Path(BUNDLES_FOLDER, name)
 
 
 class Command(ABC):
@@ -28,7 +35,7 @@ class BuildCommand(Command):
     def run(self, args) -> int:
         result = BundleBuilder(self.source).build(request_from_args(args))
         if args.output:
-            self._write_file(Path(args.output), result.text)
+            self._write_file(output_path(args.output), result.text)
         else:
             self.out.write(result.text)
         if not args.quiet:
@@ -36,6 +43,8 @@ class BuildCommand(Command):
             self.err.write("[%s | background %s | %s] %d entries (%s), ~%d tokens; candidates %d; source %s\n" % (
                 result.dialect_id, result.background or "-", result.format, result.entries, counts,
                 result.tokens, result.candidates, result.source))
+            if args.output:
+                self.err.write("saved to %s\n" % output_path(args.output))
             if result.unknown_tags:
                 self.err.write("note: tags not found in the data: %s\n" % ", ".join(result.unknown_tags))
         return OK

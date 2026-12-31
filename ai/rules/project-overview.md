@@ -22,6 +22,9 @@ LICENSE-CODE            # MIT, for the code
 ai/rules/               # instructions for AI agents (you are reading one)
 docs/FORMAT.md          # specification of the data format
 docs/BUILD.md           # how to build a bundle and check the data
+docs/PAGES.md           # how bundles are published by link
+site/index.html         # page that builds a bundle in the browser
+.github/workflows/      # publishes the page and the ready-made bundles
 tools/build.py          # entry point of the build tool
 tools/src/app/          # its code
 tools/tests/            # its tests
