@@ -4,6 +4,8 @@
 
 Standard translators and language models handle standard languages well. Living dialects are a different story: regional speech, city slang and local ways of thinking are usually missing, flattened into the standard language, or turned into caricature.
 
+**[Build a bundle in your browser](https://mykolavuy.github.io/llm-dialects/)**: choose the options, copy the result into a prompt. Nothing to install.
+
 This project collects dialects as clean, documented JSON data: words, expressions, speech rules and cultural context, each with a plain-English explanation, examples and guidance on when **not** to use it. The data can be dropped into a prompt, so an AI can rewrite text or prepare a voice-over in a dialect that it would otherwise not know.
 
 ## Why this project exists
@@ -44,10 +46,17 @@ The project is at an early stage:
 - [x] Data format specification
 - [ ] First dialect (Odessa): initial set of rules, words, phrases and concepts
 - [x] Build tool that assembles a compact bundle by filters
+- [x] [Bundle builder in the browser](https://mykolavuy.github.io/llm-dialects/)
 
 ## Building a bundle
 
-Bundles are not stored anywhere: everyone builds the one they need. Python 3.8+ is enough, there is nothing to install. Run the commands from the root of the repository:
+Bundles are not stored anywhere: everyone builds the one they need. There are two ways.
+
+**In the browser.** Open the [bundle builder](https://mykolavuy.github.io/llm-dialects/), choose the options, then copy the bundle or download the file.
+
+More about the links is in [`docs/PAGES.md`](docs/PAGES.md).
+
+**With Python.** Python 3.8+ is enough, there is nothing to install. Run the commands from the root of the repository:
 
 ```bash
 python3 tools/build.py --background uk --max-vulgarity 0 -o od-UA.json
