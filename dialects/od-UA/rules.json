@@ -128,7 +128,7 @@
         "Ойц, вітер!"
       ]
     },
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["exaggeration", "reaction"]
   },
@@ -156,8 +156,8 @@
         "Не дочекаєтесь!"
       ]
     },
-    "humor": 2,
-    "priority": 1,
+    "humor": 1,
+    "priority": 2,
     "tags": ["irony", "reaction"]
   },
   {
@@ -324,7 +324,7 @@
       "Do not make fun of the reader or the customer.",
       "Do not joke where the message is serious."
     ],
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["irony"]
   },
@@ -435,7 +435,7 @@
       ]
     },
     "humor": 0,
-    "priority": 1,
+    "priority": 2,
     "tags": ["culture", "trade"]
   },
   {
@@ -458,7 +458,7 @@
         "Золоті руки: прибив полицю, тепер міняємо всю стінку."
       ]
     },
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["irony"]
   },
@@ -610,7 +610,7 @@
         "І не шарпайте мене руками!"
       ]
     },
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["grammar", "irony"]
   },

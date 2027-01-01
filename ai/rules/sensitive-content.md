@@ -7,10 +7,9 @@ Read this when an entry is rude, insulting or touches ethnicity, religion or dea
 | Value | Use for |
 |---|---|
 | 0 | Ordinary language, safe for any product text |
-| 1 | Rude, coarse or insulting, but not obscene |
-| 2 | Obscene language or profanity |
+| 1 | Rude, coarse, insulting or obscene |
 
-When you are unsure between two levels, choose the **higher** one.
+When you are unsure, choose `1`. If the word is obscene, say so in `meaning` or `avoid`: the number does not show it.
 
 ## Sensitive tags
 

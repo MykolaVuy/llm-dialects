@@ -30,7 +30,8 @@ The field `origin` is left out by default: it costs tokens and says little about
 | `--kinds rules,words` | Only these kinds of entries: `rules`, `concepts`, `phrases`, `words` |
 | `--tags trade -insult` | Include and exclude tags, see below |
 | `--match any\|all` | An entry needs any (default) or all of the included tags |
-| `--max-vulgarity N`, `--max-humor N`, `--min-priority N` | Filters by scale, `0` to `2` |
+| `--max-vulgarity N`, `--max-humor N` | Keep entries up to this level, `0` or `1` |
+| `--min-priority N` | Keeps entries with this priority and higher: `2` the core only, `1` the core and the normal entries, `0` everything |
 | `--max-examples N` | At most N examples per entry |
 | `--drop examples,avoid` | Remove fields: `variants`, `usage`, `avoid`, `examples` |
 | `--keep origin` | Include `origin`, which is left out by default |
@@ -53,7 +54,7 @@ A tag without a sign includes, a tag with `-` excludes. Quotes are optional.
 
 ### Size
 
-Without a limit everything that passed the filters is included. With a limit, each kind first fills its own share (by default rules 45%, concepts 10%, phrases 20%, words 25%), entries with a higher `priority` first. Space that a kind did not use goes to the best remaining entries of the other kinds. The result is always the same for the same input.
+Without a limit everything that passed the filters is included. With a limit, each kind first fills its own share (by default rules 45%, concepts 10%, phrases 20%, words 25%), entries with a higher `priority` first and, among equal ones, those with the tag `core`. Space that a kind did not use goes to the best remaining entries of the other kinds. The result is always the same for the same input.
 
 `--max-tokens` works with an **estimate**, because every model counts tokens differently. Leave a margin if your limit is hard.
 

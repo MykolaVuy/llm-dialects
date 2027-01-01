@@ -1,9 +1,9 @@
 from dataclasses import dataclass
-from typing import Any, FrozenSet, Mapping, Optional
+from typing import Any, FrozenSet, Mapping, Optional, Tuple
 
 from ..domain.entry import Entry
 from ..domain.kinds import Kind
-from ..domain.schema import CONTENT_FIELDS, DROPPABLE_FIELDS, LOCALIZED_FIELDS, OMITTED_BY_DEFAULT
+from ..domain.schema import CONTENT_FIELDS, CORE_TAG, DROPPABLE_FIELDS, LOCALIZED_FIELDS, OMITTED_BY_DEFAULT
 from ..errors import OptionError
 
 
@@ -30,11 +30,17 @@ class ResolveOptions:
 
 @dataclass(frozen=True)
 class ResolvedEntry:
-    """What goes into the bundle (data), and what is needed only to order entries (id, priority)."""
+    """What goes into the bundle (data), and what is needed only to order entries (id, priority, core)."""
     kind: Kind
     id: str
     priority: int
     data: Mapping[str, Any]
+    core: bool = False
+
+    @property
+    def rank(self) -> Tuple[int, bool]:
+        """Sorts the most important entries first: by priority, then those with the tag core."""
+        return -self.priority, not self.core
 
 
 class Resolver:
@@ -55,4 +61,4 @@ class Resolver:
                 value = value[:self.options.max_examples]
             if value:
                 data[name] = value
-        return ResolvedEntry(entry.kind, entry.id, entry.priority, data)
+        return ResolvedEntry(entry.kind, entry.id, entry.priority, data, CORE_TAG in entry.tags)

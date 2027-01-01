@@ -13,14 +13,14 @@ class FilterTest(unittest.TestCase):
         self.assertFalse(chosen.accepts(rejected))
 
     def test_no_criteria_restrict_nothing(self):
-        self.assertTrue(build_filter(Criteria(), None).accepts(entry(vulgarity=2, humor=2, priority=0)))
+        self.assertTrue(build_filter(Criteria(), None).accepts(entry(vulgarity=1, humor=1, priority=0)))
 
     def test_background(self):
         self.assert_filter({}, entry(Kind.RULES, background="xx"), entry(Kind.RULES, background="yy"))
 
     def test_scales(self):
         self.assert_filter({"max_vulgarity": 0}, entry(), entry(vulgarity=1))
-        self.assert_filter({"max_humor": 1}, entry(humor=1), entry(humor=2))
+        self.assert_filter({"max_humor": 0}, entry(), entry(humor=1))
         self.assert_filter({"min_priority": 2}, entry(priority=2), entry())
 
     def test_kinds(self):

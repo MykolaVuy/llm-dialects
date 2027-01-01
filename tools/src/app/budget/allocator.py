@@ -25,7 +25,7 @@ class _Meter:
 
 
 class Allocator:
-    """Chooses entries by priority. First each kind fills its own share of the limit; then whatever
+    """Chooses entries by rank. First each kind fills its own share of the limit; then whatever
     is left over goes to the best remaining entries of any kind. The result is deterministic."""
 
     def __init__(self, estimator: TokenEstimator, renderer: Renderer):
@@ -45,7 +45,7 @@ class Allocator:
 
         fractions = budget.fractions(kinds)
         queue = sorted((e for e in entries if fractions.get(e.kind, 0) > 0),
-                       key=lambda e: (-e.priority, kinds.index(e.kind), e.id))
+                       key=lambda e: (e.rank, kinds.index(e.kind), e.id))
         total = _Meter(tokens, budget.max_entities)
         shares = {kind: _Meter(None if tokens is None else tokens * part,
                                None if budget.max_entities is None else budget.max_entities * part)

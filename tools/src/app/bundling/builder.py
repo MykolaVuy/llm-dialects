@@ -40,7 +40,7 @@ class BundleBuilder:
         reserved = self.estimator.count(renderer.fixed_part(info, kinds))
         chosen = Allocator(self.estimator, renderer).allocate(resolved, kinds, request.budget, reserved)
 
-        sections = {k: sorted((e for e in chosen if e.kind is k), key=lambda e: (-e.priority, e.id)) for k in kinds}
+        sections = {k: sorted((e for e in chosen if e.kind is k), key=lambda e: (e.rank, e.id)) for k in kinds}
         text = renderer.render(BundleDocument(info, kinds, sections))
         return BuildResult(
             text=text, dialect_id=dialect_id, background=background, format=request.format,

@@ -23,6 +23,10 @@ class AllocatorTest(unittest.TestCase):
         entries = [resolved("a", priority=0), resolved("b", priority=2), resolved("c")]
         self.assertEqual([e.id for e in self.allocate(entries, max_entities=2)], ["b", "c"])
 
+    def test_core_goes_first_within_a_priority(self):
+        entries = [resolved("a", priority=2), resolved("b", priority=2, core=True), resolved("c", core=True)]
+        self.assertEqual([e.id for e in self.allocate(entries, max_entities=2)], ["b", "a"])
+
     def test_every_kind_gets_its_share(self):
         entries = [resolved("%s-%02d" % (k.value, i), k) for k in KINDS for i in range(30)]
         chosen = self.allocate(entries, max_entities=20)

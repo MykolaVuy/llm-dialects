@@ -5,7 +5,7 @@ from .kinds import Kind
 
 SCALE_FIELDS = ("vulgarity", "humor", "priority")
 SCALE_DEFAULTS = {"vulgarity": 0, "humor": 0, "priority": 1}
-SCALE_VALUES = (0, 1, 2)
+SCALE_VALUES = {"vulgarity": (0, 1), "humor": (0, 1), "priority": (0, 1, 2)}
 
 SERVICE_FIELDS = frozenset({"id", "background", "vulgarity", "humor", "priority", "tags"})
 CONTENT_FIELDS = ("title", "text", "variants", "meaning", "usage", "avoid", "examples", "origin")
@@ -42,8 +42,9 @@ EXPLICIT_FIELDS = {
 REQUIRED_META_FIELDS = ("id", "name", "description", "backgrounds", "status")
 DIALECT_STATUSES = frozenset({"draft", "reviewed", "stable"})
 
+CORE_TAG = "core"                                            # goes first among entries of equal priority
 KNOWN_TAGS = frozenset({
-    "core", "grammar", "particle", "reaction", "address", "greeting", "culture",
+    CORE_TAG, "grammar", "particle", "reaction", "address", "greeting", "culture",
     "irony", "exaggeration", "curse", "euphemism", "insult",
     "money", "food", "family", "health", "clothes", "city", "emotion", "time", "trade",
     "ethnic", "death", "religion",

@@ -1,5 +1,6 @@
 import argparse
 
+from ..domain.schema import SCALE_VALUES
 from ..render.registry import FORMAT_NAMES
 
 DESCRIPTION = """Build a compact dialect bundle (JSON or text) for LLM prompts.
@@ -26,9 +27,10 @@ def make_parser() -> argparse.ArgumentParser:
     flt = p.add_argument_group("filters")
     flt.add_argument("--tags", help='"trade" includes, "-insult" excludes; e.g. --tags trade -insult')
     flt.add_argument("--match", choices=("any", "all"), default="any", help="include tags: any of them (default) or all")
-    flt.add_argument("--max-vulgarity", dest="max_vulgarity", type=int, choices=(0, 1, 2))
-    flt.add_argument("--max-humor", dest="max_humor", type=int, choices=(0, 1, 2))
-    flt.add_argument("--min-priority", dest="min_priority", type=int, choices=(0, 1, 2))
+    flt.add_argument("--max-vulgarity", dest="max_vulgarity", type=int, choices=SCALE_VALUES["vulgarity"])
+    flt.add_argument("--max-humor", dest="max_humor", type=int, choices=SCALE_VALUES["humor"])
+    flt.add_argument("--min-priority", dest="min_priority", type=int, choices=SCALE_VALUES["priority"],
+                     help="this priority and higher: 2 is the core, 1 adds the normal entries, 0 is everything")
 
     shape = p.add_argument_group("shape and size")
     shape.add_argument("--max-examples", dest="max_examples", type=int, help="examples per entry")

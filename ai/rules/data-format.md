@@ -34,8 +34,8 @@ Polysemy: one record per meaning, each with its own `id`. Never put two meanings
 
 | Field | Values | Usual value |
 |---|---|---|
-| `vulgarity` | 0 neutral, 1 rude, 2 profanity | 0 |
-| `humor` | 0 none, 1 light irony, 2 strong comic effect | 0 |
+| `vulgarity` | 0 neutral, 1 rude or obscene | 0 |
+| `humor` | 0 none, 1 irony or comic effect | 0 |
 | `priority` | 0 rare, 1 normal, 2 core | 1 |
 
 ## Backgrounds
