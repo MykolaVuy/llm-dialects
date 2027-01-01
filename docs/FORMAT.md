@@ -173,9 +173,9 @@ These fields are used for filtering when a bundle is built. They are **service f
 
 | Field | Values | Usual value | Meaning |
 |---|---|---|---|
-| `vulgarity` | `0`, `1`, `2` | `0` | `0` neutral, `1` rude, `2` profanity |
-| `humor` | `0`, `1`, `2` | `0` | `0` no humor, `1` light irony, `2` strong comic effect |
-| `priority` | `0`, `1`, `2` | `1` | `0` rare or lowest, `1` normal, `2` core |
+| `vulgarity` | `0`, `1` | `0` | `0` neutral, `1` rude or obscene |
+| `humor` | `0`, `1` | `0` | `0` no humor, `1` irony or comic effect |
+| `priority` | `0`, `1`, `2` | `1` | `0` rare, `1` normal, `2` core |
 
 How filters read them:
 
@@ -189,17 +189,15 @@ The fields are always written explicitly: `humor` and `priority` in all four fil
 
 **vulgarity**
 - `0`: ordinary language, safe for any product text.
-- `1`: rude, coarse or insulting, but not obscene.
-- `2`: obscene language.
+- `1`: rude, coarse, insulting or obscene. If the language is obscene, say so in `meaning` or `avoid`.
 
 **humor**
 - `0`: works in a serious, business or technical text.
-- `1`: adds irony or a light tone.
-- `2`: the comic effect is the main point of the entry.
+- `1`: adds irony, a light tone or a comic effect.
 
 **priority**
 - `2`: without it the text will not sound like the dialect.
-- `1`: common and useful.
+- `1`: common and useful. Most entries.
 - `0`: rare, local or decorative. Included only in "everything" bundles.
 
 ---
@@ -220,9 +218,9 @@ Fields available in `rules.json`, `words.json`, `phrases.json` and `concepts.jso
 | `variants` | list or object | no | yes | Interchangeable forms. See 5.3 |
 | `background` | string | no | no | **Rules only**, several backgrounds only. See 3.4 |
 | `origin` | string | words, phrases | on request | Where the word or phrase comes from. See 5.5 |
-| `vulgarity` | 0-2 | words, phrases | no | See section 4 |
-| `humor` | 0-2 | yes | no | See section 4 |
-| `priority` | 0-2 | yes | no | See section 4 |
+| `vulgarity` | 0 or 1 | words, phrases | no | See section 4 |
+| `humor` | 0 or 1 | yes | no | See section 4 |
+| `priority` | 0, 1 or 2 | yes | no | See section 4 |
 | `tags` | list of strings | yes | no | Grouping used only for filtering. At least one tag |
 
 A field marked "words, phrases" is required in those two files and optional in the other files where it is allowed.
@@ -303,6 +301,8 @@ Tags group records for filtering and are never included in a bundle. Use lowerca
 | Tone | `irony`, `exaggeration`, `curse`, `euphemism`, `insult` |
 | Topics | `money`, `food`, `family`, `health`, `clothes`, `city`, `emotion`, `time`, `trade` |
 | Sensitive | `ethnic`, `death`, `religion` |
+
+**`core` affects the order.** Among entries of equal `priority`, those tagged `core` enter a size-limited bundle first.
 
 **Sensitive tags are important.** Mark every record that touches ethnicity, death, religion or personal insults, so that products can exclude them.
 
@@ -494,7 +494,7 @@ A phrase adapted per background:
   },
   "origin": "common",
   "vulgarity": 0,
-  "humor": 2,
+  "humor": 1,
   "priority": 2,
   "tags": ["reaction", "irony"]
 }
@@ -620,7 +620,7 @@ A file is valid when all of this is true.
 - Valid JSON, UTF-8.
 - Every record has `id`, and every `id` is unique within its file.
 - Every record has `meaning`, and `text` (words, phrases) or `title` (rules, concepts).
-- `vulgarity`, `humor`, `priority` are integers from 0 to 2.
+- `vulgarity` and `humor` are `0` or `1`, `priority` is `0`, `1` or `2`.
 - `tags` come from section 5.6.
 - In `words.json` and `phrases.json` every record has `examples`, `origin`, `vulgarity`, `humor`, `priority` and at least one tag, with no field left out because it equals the default.
 - In `rules.json` and `concepts.json` every record has `humor`, `priority` and at least one tag.

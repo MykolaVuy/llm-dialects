@@ -32,7 +32,8 @@ class ValidationTest(unittest.TestCase):
     def test_words(self):
         cases = [
             ({"id": "Snek"}, "lowercase"), ({"meaning": " "}, "non-empty"), ({"usage": []}, "'usage' must"),
-            ({"vulgarity": 3}, "0, 1 or 2"), ({"humor": True}, "0, 1 or 2"), ({"priority": "1"}, "0, 1 or 2"),
+            ({"vulgarity": 2}, "one of: 0, 1"), ({"humor": 2}, "one of: 0, 1"), ({"humor": True}, "one of: 0, 1"),
+            ({"priority": 3}, "one of: 0, 1, 2"), ({"priority": "1"}, "one of: 0, 1, 2"),
             ({"tags": ["nonsense"]}, "unknown tag"), ({"tags": "money"}, "list of strings"),
             ({"origin": "Old slang"}, "'origin' must"), ({"extra": 1}, "not allowed"),
             ({"background": "xx"}, "not allowed"),

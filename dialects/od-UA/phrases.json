@@ -19,7 +19,7 @@
     "origin": "common",
     "vulgarity": 0,
     "humor": 0,
-    "priority": 1,
+    "priority": 2,
     "tags": ["reaction"]
   },
   {
@@ -39,8 +39,8 @@
       ]
     },
     "origin": "slang",
-    "vulgarity": 2,
-    "humor": 2,
+    "vulgarity": 1,
+    "humor": 1,
     "priority": 0,
     "tags": ["money", "reaction"]
   },
@@ -63,8 +63,8 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
-    "priority": 1,
+    "humor": 1,
+    "priority": 2,
     "tags": ["irony", "reaction"]
   },
   {
@@ -127,7 +127,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["irony", "reaction"]
   },
@@ -272,7 +272,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 0,
     "tags": ["irony", "reaction"]
   },
@@ -299,7 +299,7 @@
     "origin": "local",
     "vulgarity": 0,
     "humor": 0,
-    "priority": 1,
+    "priority": 2,
     "tags": ["grammar"]
   },
   {
@@ -593,7 +593,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 0,
     "tags": ["death", "euphemism"]
   },
@@ -616,7 +616,7 @@
     "origin": "common",
     "vulgarity": 0,
     "humor": 0,
-    "priority": 1,
+    "priority": 2,
     "tags": ["culture", "emotion"]
   },
   {
@@ -689,7 +689,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 0,
     "tags": ["death", "exaggeration", "money"]
   },
@@ -713,8 +713,8 @@
       ]
     },
     "origin": "ukrainian",
-    "vulgarity": 2,
-    "humor": 2,
+    "vulgarity": 1,
+    "humor": 1,
     "priority": 0,
     "tags": ["reaction"]
   },
@@ -755,7 +755,7 @@
     },
     "origin": "local",
     "vulgarity": 1,
-    "humor": 2,
+    "humor": 1,
     "priority": 0,
     "tags": ["insult"]
   },
@@ -845,7 +845,7 @@
     },
     "origin": "yiddish",
     "vulgarity": 1,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["insult", "irony"]
   },
@@ -867,7 +867,7 @@
     "origin": "local",
     "vulgarity": 0,
     "humor": 1,
-    "priority": 1,
+    "priority": 2,
     "tags": ["irony", "trade"]
   },
   {
@@ -888,7 +888,7 @@
     "origin": "common",
     "vulgarity": 0,
     "humor": 1,
-    "priority": 1,
+    "priority": 2,
     "tags": ["emotion", "exaggeration"]
   },
   {
@@ -910,8 +910,8 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
-    "priority": 1,
+    "humor": 1,
+    "priority": 2,
     "tags": ["irony", "money"]
   },
   {
@@ -1021,7 +1021,7 @@
     "origin": "local",
     "vulgarity": 0,
     "humor": 0,
-    "priority": 1,
+    "priority": 2,
     "tags": ["address", "grammar"]
   },
   {
@@ -1106,7 +1106,7 @@
     },
     "origin": "yiddish",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["exaggeration", "irony"]
   },
@@ -1234,7 +1234,7 @@
     "origin": "common",
     "vulgarity": 0,
     "humor": 0,
-    "priority": 1,
+    "priority": 2,
     "tags": ["reaction"]
   },
   {
@@ -1256,7 +1256,7 @@
     "origin": "common",
     "vulgarity": 0,
     "humor": 1,
-    "priority": 1,
+    "priority": 2,
     "tags": ["irony", "reaction"]
   },
   {
@@ -1301,7 +1301,7 @@
     },
     "origin": "local",
     "vulgarity": 1,
-    "humor": 2,
+    "humor": 1,
     "priority": 0,
     "tags": ["euphemism", "insult"]
   },
@@ -1366,7 +1366,7 @@
     },
     "origin": "local",
     "vulgarity": 1,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["irony", "reaction"]
   },
@@ -1499,7 +1499,7 @@
     "origin": "local",
     "vulgarity": 0,
     "humor": 1,
-    "priority": 1,
+    "priority": 2,
     "tags": ["irony", "reaction"]
   },
   {
@@ -1529,7 +1529,7 @@
     "origin": "local",
     "vulgarity": 0,
     "humor": 0,
-    "priority": 1,
+    "priority": 2,
     "tags": ["greeting", "health"]
   },
   {
@@ -1635,7 +1635,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 0,
     "tags": ["exaggeration", "irony"]
   },
@@ -1803,7 +1803,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 0,
     "tags": ["irony"]
   },
@@ -1853,7 +1853,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["address", "grammar"]
   },
@@ -1902,7 +1902,7 @@
     "origin": "common",
     "vulgarity": 0,
     "humor": 1,
-    "priority": 1,
+    "priority": 2,
     "tags": ["emotion", "reaction"]
   },
   {
@@ -1945,7 +1945,7 @@
     "origin": "common",
     "vulgarity": 0,
     "humor": 0,
-    "priority": 1,
+    "priority": 2,
     "tags": ["address", "particle"]
   },
   {
@@ -1987,7 +1987,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 0,
     "tags": ["address"]
   },
@@ -2031,7 +2031,7 @@
     "origin": "common",
     "vulgarity": 0,
     "humor": 0,
-    "priority": 1,
+    "priority": 2,
     "tags": ["particle", "reaction"]
   },
   {
@@ -2075,7 +2075,7 @@
     "origin": "slang",
     "vulgarity": 0,
     "humor": 1,
-    "priority": 1,
+    "priority": 2,
     "tags": ["money"]
   },
   {
@@ -2179,7 +2179,7 @@
     "origin": "common",
     "vulgarity": 0,
     "humor": 0,
-    "priority": 1,
+    "priority": 2,
     "tags": ["emotion"]
   },
   {
@@ -2201,8 +2201,8 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
-    "priority": 1,
+    "humor": 1,
+    "priority": 2,
     "tags": ["exaggeration", "irony"]
   },
   {
@@ -2224,7 +2224,7 @@
     "origin": "local",
     "vulgarity": 0,
     "humor": 1,
-    "priority": 1,
+    "priority": 2,
     "tags": ["irony", "reaction"]
   },
   {
@@ -2255,7 +2255,7 @@
     "origin": "local",
     "vulgarity": 0,
     "humor": 1,
-    "priority": 1,
+    "priority": 2,
     "tags": ["emotion", "reaction"]
   },
   {
@@ -2276,7 +2276,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["exaggeration"]
   },
@@ -2299,7 +2299,7 @@
     "origin": "common",
     "vulgarity": 0,
     "humor": 1,
-    "priority": 1,
+    "priority": 2,
     "tags": ["irony", "reaction"]
   },
   {
@@ -2339,7 +2339,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["irony"]
   },
@@ -2362,7 +2362,7 @@
     },
     "origin": "local",
     "vulgarity": 1,
-    "humor": 2,
+    "humor": 1,
     "priority": 0,
     "tags": ["euphemism"]
   },
@@ -2385,7 +2385,7 @@
     "origin": "common",
     "vulgarity": 0,
     "humor": 0,
-    "priority": 1,
+    "priority": 2,
     "tags": ["reaction"]
   },
   {
@@ -2447,7 +2447,7 @@
     },
     "origin": "common",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["irony", "reaction"]
   },
@@ -2512,7 +2512,7 @@
     "origin": "local",
     "vulgarity": 0,
     "humor": 1,
-    "priority": 1,
+    "priority": 2,
     "tags": ["address", "irony"]
   },
   {
@@ -2533,7 +2533,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["exaggeration", "irony"]
   },
@@ -2621,7 +2621,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["irony", "reaction"]
   },
@@ -2644,7 +2644,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["emotion", "exaggeration"]
   },
@@ -2708,7 +2708,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["irony", "reaction"]
   },
@@ -2730,7 +2730,7 @@
     },
     "origin": "local",
     "vulgarity": 1,
-    "humor": 2,
+    "humor": 1,
     "priority": 0,
     "tags": ["euphemism"]
   },
@@ -2752,7 +2752,7 @@
     "origin": "local",
     "vulgarity": 0,
     "humor": 1,
-    "priority": 1,
+    "priority": 2,
     "tags": ["grammar", "reaction"]
   },
   {
@@ -2822,7 +2822,7 @@
     },
     "origin": "yiddish",
     "vulgarity": 1,
-    "humor": 2,
+    "humor": 1,
     "priority": 0,
     "tags": ["insult"]
   },
@@ -2867,7 +2867,7 @@
     "origin": "local",
     "vulgarity": 0,
     "humor": 1,
-    "priority": 1,
+    "priority": 2,
     "tags": ["irony", "reaction"]
   },
   {
@@ -2888,7 +2888,7 @@
     "origin": "local",
     "vulgarity": 0,
     "humor": 0,
-    "priority": 1,
+    "priority": 2,
     "tags": ["reaction"]
   },
   {
@@ -2962,7 +2962,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["euphemism", "family"]
   },
@@ -3089,7 +3089,7 @@
     },
     "origin": "common",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["irony"]
   },
@@ -3110,7 +3110,7 @@
     },
     "origin": "common",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["irony"]
   },
@@ -3196,7 +3196,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["emotion", "exaggeration"]
   },
@@ -3314,7 +3314,7 @@
     },
     "origin": "local",
     "vulgarity": 1,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["irony", "reaction"]
   },
@@ -3357,7 +3357,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 2,
     "tags": ["irony", "reaction"]
   },
@@ -3549,7 +3549,7 @@
     "origin": "local",
     "vulgarity": 0,
     "humor": 1,
-    "priority": 1,
+    "priority": 2,
     "tags": ["emotion", "irony"]
   },
   {
@@ -3571,7 +3571,7 @@
     "origin": "local",
     "vulgarity": 0,
     "humor": 1,
-    "priority": 1,
+    "priority": 2,
     "tags": ["irony"]
   },
   {
@@ -3593,7 +3593,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 0,
     "tags": ["curse", "family"]
   },
@@ -3616,7 +3616,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 0,
     "tags": ["curse", "money"]
   },
@@ -3639,7 +3639,7 @@
     "origin": "local",
     "vulgarity": 0,
     "humor": 1,
-    "priority": 1,
+    "priority": 2,
     "tags": ["health", "irony"]
   },
   {
@@ -3702,7 +3702,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["irony", "reaction"]
   },
@@ -3723,7 +3723,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 0,
     "tags": ["exaggeration", "money"]
   },
@@ -3754,7 +3754,7 @@
     "origin": "common",
     "vulgarity": 0,
     "humor": 0,
-    "priority": 1,
+    "priority": 2,
     "tags": ["money", "trade"]
   },
   {
@@ -3820,7 +3820,7 @@
     },
     "origin": "local",
     "vulgarity": 1,
-    "humor": 2,
+    "humor": 1,
     "priority": 0,
     "tags": ["city", "irony"]
   },
@@ -3872,8 +3872,8 @@
       ]
     },
     "origin": "local",
-    "vulgarity": 2,
-    "humor": 2,
+    "vulgarity": 1,
+    "humor": 1,
     "priority": 0,
     "tags": ["money", "trade"]
   },
@@ -3998,7 +3998,7 @@
     },
     "origin": "local",
     "vulgarity": 1,
-    "humor": 2,
+    "humor": 1,
     "priority": 0,
     "tags": ["reaction"]
   },
@@ -4050,7 +4050,7 @@
     "origin": "common",
     "vulgarity": 0,
     "humor": 1,
-    "priority": 1,
+    "priority": 2,
     "tags": ["irony"]
   },
   {
@@ -4112,7 +4112,7 @@
     },
     "origin": "yiddish",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 0,
     "tags": ["death", "irony"]
   },
@@ -4253,7 +4253,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["irony", "reaction"]
   },
@@ -4340,7 +4340,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["irony"]
   },
@@ -4386,7 +4386,7 @@
     "origin": "common",
     "vulgarity": 0,
     "humor": 0,
-    "priority": 1,
+    "priority": 2,
     "tags": ["address", "reaction"]
   },
   {
@@ -4408,7 +4408,7 @@
     },
     "origin": "local",
     "vulgarity": 0,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["irony", "religion"]
   },
@@ -4533,7 +4533,7 @@
     "origin": "local",
     "vulgarity": 0,
     "humor": 1,
-    "priority": 1,
+    "priority": 2,
     "tags": ["address"]
   },
   {
@@ -4602,7 +4602,7 @@
     "origin": "common",
     "vulgarity": 0,
     "humor": 0,
-    "priority": 1,
+    "priority": 2,
     "tags": ["reaction"]
   },
   {
@@ -4709,7 +4709,7 @@
     "origin": "yiddish",
     "vulgarity": 0,
     "humor": 0,
-    "priority": 1,
+    "priority": 2,
     "tags": ["greeting", "health"]
   },
   {
@@ -4730,7 +4730,7 @@
     },
     "origin": "local",
     "vulgarity": 1,
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["grammar", "reaction"]
   },
@@ -4794,8 +4794,8 @@
     },
     "origin": "common",
     "vulgarity": 0,
-    "humor": 2,
-    "priority": 1,
+    "humor": 1,
+    "priority": 2,
     "tags": ["irony", "reaction"]
   },
   {

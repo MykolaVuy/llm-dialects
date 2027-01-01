@@ -43,5 +43,5 @@ def entry(kind=Kind.WORDS, **data):
     return Entry(kind, data)
 
 
-def resolved(id, kind=Kind.WORDS, priority=1, **data):
-    return ResolvedEntry(kind, id, priority, data or {"text": id, "meaning": "Meaning."})
+def resolved(id, kind=Kind.WORDS, priority=1, core=False, **data):
+    return ResolvedEntry(kind, id, priority, data or {"text": id, "meaning": "Meaning."}, core)

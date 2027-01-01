@@ -17,7 +17,7 @@ def build(request, estimator=None, **parts):
 
 class BuilderTest(unittest.TestCase):
     def test_everything_by_default(self):
-        words = [factory.word("a", vulgarity=2), factory.word("b", priority=0), factory.word("c", humor=2)]
+        words = [factory.word("a", vulgarity=1), factory.word("b", priority=0), factory.word("c", humor=1)]
         result = build(BuildRequest(background="xx"), words=words)
         self.assertEqual((result.entries, result.candidates), (6, 6))
 

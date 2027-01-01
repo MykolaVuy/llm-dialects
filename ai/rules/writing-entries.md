@@ -35,7 +35,7 @@ Use `variants` only for forms that are truly interchangeable: same meaning, regi
 ## Choosing values
 
 - `priority` 2 only for what the dialect cannot sound right without. Most entries are 1. Rare and decorative entries are 0.
-- `humor` 2 only when the comic effect is the point of the entry.
+- `humor`: 1 when the entry adds irony or a comic effect, 0 when it fits a serious text.
 - Rate `vulgarity` honestly. See [`sensitive-content.md`](sensitive-content.md).
 
 ## Which file

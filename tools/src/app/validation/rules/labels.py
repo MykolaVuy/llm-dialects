@@ -8,8 +8,8 @@ class ScalesRule(EntryRule):
     def check_entry(self, entry, meta):
         for name in SCALE_FIELDS:
             value = entry.data.get(name, 0)
-            if type(value) is not int or value not in SCALE_VALUES:      # True is an int too
-                yield error(place(entry), "'%s' must be 0, 1 or 2" % name)
+            if type(value) is not int or value not in SCALE_VALUES[name]:      # True is an int too
+                yield error(place(entry), "'%s' must be one of: %s" % (name, ", ".join(map(str, SCALE_VALUES[name]))))
 
 
 class TagsRule(EntryRule):

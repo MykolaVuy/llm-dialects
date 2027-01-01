@@ -28,7 +28,7 @@
       "Do not use formulas that touch the illness or death of real people.",
       "Do not use more than one such formula in a text."
     ],
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["curse", "death", "irony"]
   },
@@ -62,7 +62,7 @@
       "Do not joke about real recent tragedies, war, serious illness or loss.",
       "Do not use euphemism in medical, legal or safety information."
     ],
-    "humor": 2,
+    "humor": 1,
     "priority": 1,
     "tags": ["death", "euphemism"]
   },
@@ -95,7 +95,7 @@
       "Do not turn a business or technical text into neighbourly gossip."
     ],
     "humor": 0,
-    "priority": 1,
+    "priority": 2,
     "tags": ["city", "culture", "family"]
   },
   {
@@ -143,7 +143,7 @@
       "Do not reduce every mother or grandmother to this one trait."
     ],
     "humor": 1,
-    "priority": 1,
+    "priority": 2,
     "tags": ["culture", "family", "food"]
   },
   {
@@ -190,8 +190,8 @@
       "Do not explain the joke.",
       "Do not use the device in serious or safety-related text."
     ],
-    "humor": 2,
-    "priority": 1,
+    "humor": 1,
+    "priority": 2,
     "tags": ["irony"]
   },
   {
@@ -242,7 +242,7 @@
       "Do not use the device for suffering that is real and serious."
     ],
     "humor": 0,
-    "priority": 1,
+    "priority": 2,
     "tags": ["culture", "emotion"]
   },
   {
