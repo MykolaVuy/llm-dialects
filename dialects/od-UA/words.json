@@ -2326,7 +2326,7 @@
     "vulgarity": 0,
     "humor": 1,
     "priority": 2,
-    "tags": ["particle", "reaction"]
+    "tags": ["core", "particle", "reaction"]
   },
   {
     "id": "interesnyj-handsome",
@@ -3922,7 +3922,7 @@
     "vulgarity": 0,
     "humor": 0,
     "priority": 2,
-    "tags": ["particle", "reaction"]
+    "tags": ["core", "particle", "reaction"]
   },
   {
     "id": "nychka",
@@ -4080,7 +4080,7 @@
     "vulgarity": 0,
     "humor": 0,
     "priority": 2,
-    "tags": ["particle", "reaction"]
+    "tags": ["core", "particle", "reaction"]
   },
   {
     "id": "oj-vej",
@@ -5047,7 +5047,7 @@
     "vulgarity": 0,
     "humor": 1,
     "priority": 2,
-    "tags": ["irony", "reaction"]
+    "tags": ["core", "irony", "reaction"]
   },
   {
     "id": "shibzik",
@@ -5872,7 +5872,7 @@
     "vulgarity": 0,
     "humor": 0,
     "priority": 2,
-    "tags": ["particle", "reaction"]
+    "tags": ["core", "particle", "reaction"]
   },
   {
     "id": "taki",
@@ -6698,7 +6698,7 @@
     "vulgarity": 0,
     "humor": 0,
     "priority": 2,
-    "tags": ["particle"]
+    "tags": ["core", "particle"]
   },
   {
     "id": "zhlob",
