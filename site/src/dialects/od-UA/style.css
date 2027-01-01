@@ -1,0 +1,17 @@
+/* An old Odesa courtyard: a plastered wall, a washing line and a blue enamel plate with the name. */
+.dialect-od-UA {
+    color-scheme: light dark;
+    --header: light-dark(#f2b63c, #232c52);
+    --header-ink: light-dark(#14233f, #eaf0fa);
+    --ground: light-dark(#ffffff, #111a2e);
+    --ink: light-dark(#14233f, #eaf0fa);
+    --soft-ink: light-dark(#4b5975, #aab6cf);
+    --sheet: light-dark(#eef3fb, #1a2540);
+    --accent: light-dark(#15489a, #6ea3ea);
+}
+.dialect-od-UA h1 {
+    padding: 14px 28px 12px; border: 3px solid #fff; border-radius: 6px; outline: 6px solid #15489a; margin: 6px; white-space: nowrap;
+    font: 800 clamp(40px, 5vw, 66px)/1 "Fira Sans Extra Condensed", "Arial Narrow", sans-serif;
+    color: #fff; background: linear-gradient(160deg, #1f5cbd, #15489a 55%); box-shadow: 0 0 0 1px #fff3, 6px 12px 0 6px #0002;
+}
+.dialect-od-UA h2 { font: 800 36px/1 "Fira Sans Extra Condensed", "Arial Narrow", sans-serif; }

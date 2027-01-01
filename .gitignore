@@ -4,7 +4,6 @@
 
 # Built bundles
 /bundles/
-/_site/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
@@ -226,3 +225,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# The page
+node_modules/
+/site/public/app.zip

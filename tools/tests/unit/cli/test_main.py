@@ -49,7 +49,7 @@ class MainTest(unittest.TestCase):
 
     def test_bad_option_values(self):
         for argv in (["--max-tokens", "0"], ["--max-entities", "-1"], ["--drop", "text"], ["--keep", "id"], ["--kinds", "x"],
-                     ["--share", "x"], ["--tags", "a", "-a"]):
+                     ["--share", "x"], ["--tags", "a", "-a"], ["--min-priority", "2", "--max-priority", "1"]):
             with self.subTest(argv):
                 code, _, err = self.run_main("--background", "xx", *argv)
                 self.assertEqual(code, 2)

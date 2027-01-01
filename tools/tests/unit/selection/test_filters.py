@@ -22,6 +22,8 @@ class FilterTest(unittest.TestCase):
         self.assert_filter({"max_vulgarity": 0}, entry(), entry(vulgarity=1))
         self.assert_filter({"max_humor": 0}, entry(), entry(humor=1))
         self.assert_filter({"min_priority": 2}, entry(priority=2), entry())
+        self.assert_filter({"max_priority": 1}, entry(), entry(priority=2))
+        self.assert_filter({"min_priority": 1, "max_priority": 1}, entry(), entry(priority=0))
 
     def test_kinds(self):
         self.assert_filter({"kinds": (Kind.WORDS,)}, entry(), entry(Kind.RULES))

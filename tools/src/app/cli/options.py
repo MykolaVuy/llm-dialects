@@ -25,6 +25,7 @@ def request_from_args(args) -> BuildRequest:
     kinds = tuple(Kind.parse(k) for k in _words(args.kinds)) or None
     criteria = Criteria(
         max_vulgarity=args.max_vulgarity, max_humor=args.max_humor, min_priority=args.min_priority,
+        max_priority=args.max_priority,
         include_tags=include, exclude_tags=exclude, match_all_tags=(args.match == "all"), kinds=kinds)
     resolve = ResolveOptions(drop=frozenset(_words(args.drop)), keep=frozenset(_words(args.keep)),
                              max_examples=args.max_examples)

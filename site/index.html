@@ -3,122 +3,14 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="Build a compact dialect bundle for an AI prompt, right in the browser.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2315489a' d='M0 4h32v24H0z'/%3E%3Cpath fill='none' stroke='%23fff' stroke-width='2' d='M3 7h26v18H3z'/%3E%3Cpath stroke='%23fff' stroke-width='3' d='M8 13h16M8 19h10'/%3E%3C/svg%3E">
     <title>LLM Dialects: bundle builder</title>
-    <style>
-        :root { color-scheme: light dark; }
-        body { font: 16px/1.5 system-ui, sans-serif; max-width: 860px; margin: 0 auto; padding: 24px 16px; }
-        form { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
-        label { display: grid; gap: 4px; font-size: 14px; }
-        input, select, button { font: inherit; padding: 8px; min-width: 0; }
-        details { grid-column: 1 / -1; }
-        .more { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-top: 12px; }
-        .row { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
-        pre { white-space: pre-wrap; overflow-wrap: anywhere; border: 1px solid #8886; border-radius: 6px; padding: 12px; max-height: 60vh; overflow-y: auto; }
-    </style>
 </head>
 <body>
-<h1>Dialect bundle builder</h1>
-<p>Choose the options. The link in the address bar keeps your choice, so you can share it.</p>
-<form id="form">
-    <label>Dialect <input name="dialect" value="od-UA"></label>
-    <label>Background
-        <select name="background"><option value="uk">Ukrainian</option><option value="ru">russian</option></select></label>
-    <label>Format <select name="format"><option value="text">text</option><option value="json">JSON</option></select></label>
-    <label>Vulgarity, at most
-        <select name="max-vulgarity"><option value="">no limit</option><option>0</option></select></label>
-    <label>Humor, at most
-        <select name="max-humor"><option value="">no limit</option><option>0</option></select></label>
-    <label>Priority, at least
-        <select name="min-priority"><option value="">0: everything</option><option value="1">1: core and normal</option><option value="2">2: core only</option></select></label>
-    <label>Token limit <input name="max-tokens" type="number" min="1" placeholder="no limit"></label>
-    <label>Tags <input name="tags" placeholder="trade food -insult"></label>
-    <details id="more"><summary>More options</summary><div class="more">
-        <label>Kinds <input name="kinds" placeholder="rules,concepts,phrases,words"></label>
-        <label>An entry needs
-            <select name="match"><option value="">any of the tags</option><option value="all">all of the tags</option></select></label>
-        <label>Examples per entry, at most <input name="max-examples" type="number" min="0" placeholder="no limit"></label>
-        <label>Remove fields <input name="drop" placeholder="examples,avoid"></label>
-        <label>Add fields <input name="keep" placeholder="origin"></label>
-        <label>Entry limit <input name="max-entities" type="number" min="1" placeholder="no limit"></label>
-        <label>Split of the limit <input name="share" placeholder="rules=40,words=30"></label>
-    </div></details>
-</form>
-<div class="row">
-    <button id="copy" disabled>Copy the bundle</button>
-    <button id="save" disabled>Download the file</button>
-</div>
-<p id="status" role="status">Loading the builder. The first time takes a few seconds…</p>
-<pre id="result"></pre>
-
-<script type="module">
-    import { loadPyodide } from "https://cdn.jsdelivr.net/pyodide/v314.0.8/full/pyodide.mjs";
-
-    // Only these options may come from the link. The names are the same as in tools/build.py.
-    const OPTIONS = ["dialect", "background", "format", "kinds", "tags", "match", "max-vulgarity", "max-humor",
-        "min-priority", "max-examples", "drop", "keep", "max-entities", "max-tokens", "share"];
-    const $ = id => document.getElementById(id);
-    const form = $("form");
-    const params = new URLSearchParams(location.search);
-    for (const field of form.elements) if (params.has(field.name)) field.value = params.get(field.name);
-    $("more").open = [...$("more").querySelectorAll("input, select")].some(field => field.value);
-
-    function options() {
-        const chosen = new URLSearchParams();
-        for (const name of OPTIONS) {
-            const value = form.elements[name] ? form.elements[name].value : params.get(name);
-            if (value) chosen.set(name, value.trim());
-        }
-        return chosen;
-    }
-
-    let run;
-    function build() {
-        const chosen = options();
-        history.replaceState(null, "", "?" + chosen);
-        const [code, text, message] = run([...chosen].map(([name, value]) => `--${name}=${value}`)).toJs();
-        $("result").textContent = text;
-        $("status").textContent = message;
-        $("copy").disabled = $("save").disabled = code !== 0;
-    }
-
-    try {
-        const python = await loadPyodide();
-        const response = await fetch("app.zip");
-        if (!response.ok) throw new Error("app.zip: HTTP " + response.status);
-        python.unpackArchive(await response.arrayBuffer(), "zip", { extractDir: "/bundle" });
-        run = python.runPython(`
-import contextlib, io, sys
-sys.path.insert(0, "/bundle/tools/src")
-from app.cli.main import main
-
-def run(options):
-    out, err = io.StringIO(), io.StringIO()
-    with contextlib.redirect_stderr(err):
-        try:
-            code = main(["--data-dir=/bundle/dialects", *options], out, err)
-        except SystemExit as e:
-            code = e.code
-    return code, out.getvalue(), err.getvalue().strip()
-run`);
-        form.addEventListener("change", build);
-        form.addEventListener("submit", e => { e.preventDefault(); build(); });
-        build();
-    } catch (e) {
-        $("status").textContent = "Could not start the builder: " + e.message;
-    }
-
-    $("copy").onclick = async () => {
-        await navigator.clipboard.writeText($("result").textContent);
-        $("status").textContent = "Copied.";
-    };
-    $("save").onclick = () => {
-        const chosen = options();
-        const link = document.createElement("a");
-        link.href = URL.createObjectURL(new Blob([$("result").textContent], { type: "text/plain;charset=utf-8" }));
-        link.download = `${chosen.get("dialect")}-${chosen.get("background")}.${chosen.get("format") === "json" ? "json" : "txt"}`;
-        link.click();
-        setTimeout(() => URL.revokeObjectURL(link.href), 1000);
-    };
-</script>
+<div id="app"></div>
+<noscript>This page builds the bundle in your browser and needs JavaScript.</noscript>
+<script type="module" src="/src/main.ts"></script>
 </body>
 </html>
