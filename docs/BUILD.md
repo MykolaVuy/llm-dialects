@@ -32,6 +32,7 @@ The field `origin` is left out by default: it costs tokens and says little about
 | `--match any\|all` | An entry needs any (default) or all of the included tags |
 | `--max-vulgarity N`, `--max-humor N` | Keep entries up to this level, `0` or `1` |
 | `--min-priority N` | Keeps entries with this priority and higher: `2` the core only, `1` the core and the normal entries, `0` everything |
+| `--max-priority N` | Keeps entries with this priority and lower. Below `2` the core entries are left out, and with them the main rules |
 | `--max-examples N` | At most N examples per entry |
 | `--drop examples,avoid` | Remove fields: `variants`, `usage`, `avoid`, `examples` |
 | `--keep origin` | Include `origin`, which is left out by default |

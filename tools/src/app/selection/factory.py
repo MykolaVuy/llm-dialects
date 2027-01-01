@@ -16,6 +16,8 @@ def build_filter(criteria: Criteria, background: Optional[str]) -> Filter:
         filters.append(MaxScaleFilter("humor", criteria.max_humor))
     if criteria.min_priority is not None:
         filters.append(MinScaleFilter("priority", criteria.min_priority))
+    if criteria.max_priority is not None:
+        filters.append(MaxScaleFilter("priority", criteria.max_priority))
     if criteria.include_tags:
         filters.append(IncludeTagsFilter(criteria.include_tags, criteria.match_all_tags))
     if criteria.exclude_tags:

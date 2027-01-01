@@ -27,15 +27,22 @@ jobs:
           python3 -m unittest discover -s tools/tests -t tools
           python3 tools/build.py --check
 
-      - name: Prepare the page
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Build the page
+        working-directory: site
         run: |
-          mkdir -p _site
-          cp site/index.html _site/
-          zip -qr _site/app.zip tools/src dialects -x '*__pycache__*'
+          npm ci
+          npm test
+          npm run build
 
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: _site
+          path: site/dist
 
   deploy:
     needs: build

@@ -31,6 +31,8 @@ def make_parser() -> argparse.ArgumentParser:
     flt.add_argument("--max-humor", dest="max_humor", type=int, choices=SCALE_VALUES["humor"])
     flt.add_argument("--min-priority", dest="min_priority", type=int, choices=SCALE_VALUES["priority"],
                      help="this priority and higher: 2 is the core, 1 adds the normal entries, 0 is everything")
+    flt.add_argument("--max-priority", dest="max_priority", type=int, choices=SCALE_VALUES["priority"],
+                     help="this priority and lower; below 2 the core entries are left out")
 
     shape = p.add_argument_group("shape and size")
     shape.add_argument("--max-examples", dest="max_examples", type=int, help="examples per entry")

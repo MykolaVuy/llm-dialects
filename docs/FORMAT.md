@@ -182,6 +182,7 @@ How filters read them:
 - `max-vulgarity N` keeps records with `vulgarity <= N`.
 - `max-humor N` keeps records with `humor <= N`. Records with `humor` `0` always pass.
 - `min-priority N` keeps records with `priority >= N`.
+- `max-priority N` keeps records with `priority <= N`.
 
 The fields are always written explicitly: `humor` and `priority` in all four files, `vulgarity` in `words.json` and `phrases.json` (rules and concepts do not have it).
 

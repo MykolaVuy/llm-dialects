@@ -1,0 +1,32 @@
+{
+  "name": "llm-dialects-site",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "pack": "node scripts/pack.ts",
+    "predev": "npm run pack",
+    "dev": "vite",
+    "prebuild": "npm run pack",
+    "check": "vue-tsc",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fontsource-variable/rubik": "^6.0.1",
+    "@fontsource/fira-sans-extra-condensed": "^6.0.3",
+    "antdv-next": "^1.9.0",
+    "vue": "^3.5.49"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "@vue/tsconfig": "^0.9.1",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.6",
+    "vue-tsc": "^3.4.5"
+  }
+}

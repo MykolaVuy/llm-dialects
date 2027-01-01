@@ -23,7 +23,8 @@ ai/rules/               # instructions for AI agents (you are reading one)
 docs/FORMAT.md          # specification of the data format
 docs/BUILD.md           # how to build a bundle and check the data
 docs/PAGES.md           # how to get a bundle by link
-site/index.html         # page that builds a bundle in the browser
+site/                   # page that builds a bundle in the browser (TypeScript, Vue, Vite)
+site/src/dialects/      # design and texts of the page, one folder per dialect
 .github/workflows/      # publishes the page
 tools/build.py          # entry point of the build tool
 tools/src/app/          # its code
