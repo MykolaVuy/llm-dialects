@@ -19,7 +19,7 @@ Read this before you create or edit anything in `dialects/`. It is a condensed c
 | `title` | Rules and concepts: short English name |
 | `meaning` | Required, English, one meaning per record |
 | `usage`, `avoid` | Optional, English, string or list of strings |
-| `examples` | Required in words and phrases, optional in rules. Dialect text only, never translated into English. Not used in concepts |
+| `examples` | Required in words and phrases, optional in rules. Dialect text only, never translated into English. In rules, an example may also be a pair in one string: `"<standard text> → <dialect text>"`. Not used in concepts |
 | `variants` | Optional. Only for truly interchangeable forms |
 | `origin` | Required, words and phrases only |
 | `vulgarity` | Required, words and phrases only |

@@ -5,6 +5,7 @@ import "@fontsource/fira-sans-extra-condensed/800.css";
 import type { Design } from "../../types.ts";
 import Courtyard from "./Courtyard.vue";
 import "./style.css";
+import prompts from "./prompts.ts";
 import ru from "./texts.ru.ts";
 import uk from "./texts.uk.ts";
 
@@ -14,6 +15,7 @@ export default {
         ru: { name: "Одесский", texts: ru, locale: ruLocale },
     },
     backgrounds: { uk: "Український", ru: "русский" },
+    prompts,
     defaults: { priority: [1, 2] },
     limits: { tokens: { min: 1000, max: 40000, step: 500 } },
     picture: Courtyard,

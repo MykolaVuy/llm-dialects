@@ -35,6 +35,14 @@ export interface Options {
     maxTokens: number | null;
     maxEntities: number | null;
     share: string;
+    /** Put the prompt of the dialect around the bundle. The page does it, not the build tool. */
+    prompt: boolean;
+}
+
+/** A task for an AI: what stands before the bundle and after it. The text of the user comes last. */
+export interface Prompt {
+    before: string;
+    after: string;
 }
 
 /** What the builder answers: a bundle, an error in the options, or a failure to start. */
@@ -83,6 +91,8 @@ export interface Texts {
     fromLink: string;
     maxEntities: string;
     share: string;
+    prompt: string;
+    promptHelp: string;
     reset: string;
     result: string;
     entries: string;
@@ -106,6 +116,8 @@ export interface Design {
     languages: Record<string, { name: string; texts: Texts; locale: ConfigProviderProps["locale"] }>;
     /** The names of the backgrounds, in the order of the form. They are the same in every language of the page. */
     backgrounds: Record<string, string>;
+    /** The prompts by background. Without a prompt for the chosen background the form has no switch for it. */
+    prompts?: Record<string, Prompt>;
     /** What is chosen when the page is opened without options. The rest is not restricted. */
     defaults: Partial<Options>;
     limits: { tokens: { min: number; max: number; step: number } };

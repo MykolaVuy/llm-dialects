@@ -1,12 +1,13 @@
 // The options of a bundle: reading them from the address and writing them back.
 // Names and values in the address are the same as in tools/build.py, without "--".
-import type { Field, Format, Kind, Match, Options, PriorityRange } from "./types.ts";
+// "ui" and "prompt" belong to the page: the build tool does not know them.
+import type { Field, Format, Kind, Match, Options, PriorityRange, Prompt } from "./types.ts";
 
 export const KINDS: Kind[] = ["rules", "concepts", "phrases", "words"];
 export const FIELDS: Field[] = ["usage", "avoid", "examples", "variants"];
 export const TOP_PRIORITY = 2;
 
-const NOT_BUILD_OPTIONS = ["ui", "dialect"];
+const NOT_BUILD_OPTIONS = ["ui", "dialect", "prompt"];
 type Value = string | null | undefined;
 const words = (text: Value): string[] => (text || "").split(/[\s,]+/).filter(Boolean);
 const oneOf = <T>(value: unknown, allowed: T[], fallback: T): T => (allowed.includes(value as T) ? value as T : fallback);
@@ -24,13 +25,13 @@ export function unrestricted(background: string | undefined): Options {
     return {
         background, format: "text", clean: false, serious: false, priority: [0, TOP_PRIORITY],
         include: [], exclude: [], match: "any", kinds: [...KINDS], drop: [], origin: false,
-        maxExamples: null, maxTokens: null, maxEntities: null, share: "",
+        maxExamples: null, maxTokens: null, maxEntities: null, share: "", prompt: false,
     };
 }
 
 /** An address without options gets the defaults of the dialect. An address with options means exactly what it says. */
 export function readOptions(params: URLSearchParams, { backgrounds, background, defaults }: Settings): Options {
-    const options = unrestricted(background);
+    const options = { ...unrestricted(background), prompt: params.get("prompt") === "1" };
     if (![...params.keys()].some(name => !NOT_BUILD_OPTIONS.includes(name))) return { ...options, ...structuredClone(defaults) };
 
     const tags = words(params.get("tags"));
@@ -57,7 +58,7 @@ export function readOptions(params: URLSearchParams, { backgrounds, background, 
     };
 }
 
-/** Only what restricts something, as [name, value] pairs. */
+/** The options of the build tool: only what restricts something, as [name, value] pairs. */
 export function writeOptions(dialect: string, o: Options): [string, string][] {
     const all: [string, string | number | null | undefined][] = [
         ["dialect", dialect],
@@ -79,6 +80,9 @@ export function writeOptions(dialect: string, o: Options): [string, string][] {
     ];
     return all.filter(([, value]) => value !== null && value !== undefined && value !== "").map(([name, value]) => [name, String(value)]);
 }
+
+/** The bundle with the prompt around it. The end is left open for the text of the user. */
+export const withPrompt = (bundle: string, { before, after }: Prompt): string => `${before}\n\n${bundle.trim()}\n\n${after}\n`;
 
 /** The language of the page: from the address, then from the browser, then the first one of the dialect. */
 export function chooseLanguage(asked: string | null, browserLanguages: readonly string[], available: string[]): string {

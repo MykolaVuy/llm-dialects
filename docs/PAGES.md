@@ -10,7 +10,7 @@ GitHub Pages lets anyone get a bundle without installing Python. The page runs t
 | [`site/src/Builder.vue`](../site/src/Builder.vue) | The form and the result |
 | [`site/src/options.ts`](../site/src/options.ts) | Reads the options from the address and writes them back |
 | [`site/src/builder/`](../site/src/builder) | Runs the build tool in a background thread |
-| [`site/src/dialects/`](../site/src/dialects) | One folder per dialect: languages of the page, texts, colours, picture, settings |
+| [`site/src/dialects/`](../site/src/dialects) | One folder per dialect: languages of the page, texts, prompts, colours, picture, settings |
 
 The page is made with TypeScript, Vue, Vite and [antdv-next](https://github.com/antdv-next/antdv-next).
 
@@ -30,7 +30,7 @@ https://mykolavuy.github.io/llm-dialects/?background=ru&tags=trade+food+-insult&
 https://mykolavuy.github.io/llm-dialects/?background=uk&drop=examples
 ```
 
-The options have the same names as in [`BUILD.md`](BUILD.md), without `--`: `dialect`, `background`, `format`, `kinds`, `tags`, `match`, `max-vulgarity`, `max-humor`, `min-priority`, `max-priority`, `max-examples`, `drop`, `keep`, `max-entities`, `max-tokens`, `share`. In `tags`, `+` stands for a space. One more, `ui`, is the language of the page. Other options and bad values are ignored.
+The options have the same names as in [`BUILD.md`](BUILD.md), without `--`: `dialect`, `background`, `format`, `kinds`, `tags`, `match`, `max-vulgarity`, `max-humor`, `min-priority`, `max-priority`, `max-examples`, `drop`, `keep`, `max-entities`, `max-tokens`, `share`. In `tags`, `+` stands for a space. Two more belong to the page only: `ui` is its language, and `prompt=1` puts the prompt of the dialect around the bundle. Other options and bad values are ignored.
 
 - **A link with options means exactly what it says:** an option that is not there restricts nothing. The format is `text` if it is not given.
 - **A link without options** opens the dialect with its own defaults. For `od-UA` that is the core and the normal entries, `min-priority=1`.
@@ -64,5 +64,6 @@ npm run dev
 - **A new dialect:** add a folder `site/src/dialects/<dialect-id>/` with an `index.ts` like the one of [`od-UA`](../site/src/dialects/od-UA/index.ts). Until it exists the dialect is not on the page, and the build says so. With two or more dialects the page starts with a choice.
 - **Texts and settings** have types in [`site/src/types.ts`](../site/src/types.ts): a missing text stops the build.
 - **Languages of the page:** each dialect has its own, in `languages`. With one language there is no switch, and with one background there is no choice of background. `npm test` checks that all languages of a dialect have the same texts and a name for every tag.
+- **Prompts:** `prompts.ts` of a dialect holds one prompt per background: the part before the bundle and the part after it. A dialect without backgrounds uses the key `""`. Without `prompts` the form has no switch. The page adds the prompt itself, so it is not counted in the tokens, and JSON with a prompt is saved as `.txt`.
 - **A new option of the build tool:** add it to `readOptions` and `writeOptions` in `site/src/options.ts`, and a field to `site/src/Builder.vue`.
 - **A new Pyodide version:** change the number in `site/src/builder/worker.ts`.
