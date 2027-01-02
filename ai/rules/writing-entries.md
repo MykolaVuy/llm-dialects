@@ -26,6 +26,7 @@ Bad: `"Very typical for the dialect."`
 - Ordinary sentences of the kind people really say.
 - One to three examples are enough. Prefer a full natural sentence over a bare word.
 - Written in the dialect, not translated into English.
+- In rules, an example may show a transformation: `"<standard text> → <dialect text>"`. Take the dialect part from the maintainer or from existing material, do not invent it.
 - Different backgrounds get their own examples. They do not have to be translations of each other.
 
 ## Variants

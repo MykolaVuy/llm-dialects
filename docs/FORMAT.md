@@ -254,7 +254,15 @@ Which files use which fields:
 - Lists do not have to match between backgrounds in content or length. They are not translations of each other, but each background needs at least one.
 - Examples are ordinary sentences of the kind people really say. Do not use lines from books, plays, films, songs, or authored jokes and aphorisms.
 - One to three short examples are enough. Prefer a full natural sentence to a bare word.
+- In `rules.json`, an example may show a transformation in one string: `"<standard text> → <dialect text>"`. The part before the arrow is ordinary text in the standard background language, and the part after it is the same content in the dialect. Words and phrases do not use this form.
 - Concepts have no examples.
+
+```json
+"examples": {
+  "xx": ["The lift is out of order. → Snek, the lift is sleeping!"],
+  "yy": ["The lift is not working. → Snik, the lift is sleeping!"]
+}
+```
 
 ### 5.3 `variants`
 

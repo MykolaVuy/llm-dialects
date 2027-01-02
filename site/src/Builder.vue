@@ -4,7 +4,7 @@ import { Button, CheckboxGroup, ConfigProvider, InputNumber, Segmented, Select, 
 import Field from "./components/Field.vue";
 import PrioritySlider from "./components/PrioritySlider.vue";
 import { createBuilder } from "./builder/index.ts";
-import { chooseLanguage, FIELDS, KINDS, readOptions, TOP_PRIORITY, writeOptions } from "./options.ts";
+import { chooseLanguage, FIELDS, KINDS, readOptions, TOP_PRIORITY, withPrompt, writeOptions } from "./options.ts";
 import type { Answer, Design, Dialect, Field as FieldName } from "./types.ts";
 
 const props = defineProps<{ dialect: Dialect; design: Design; canLeave: boolean }>();
@@ -56,7 +56,7 @@ const builder = createBuilder(answer => {
 let timer: ReturnType<typeof setTimeout>;
 function update() {
     const chosen = writeOptions(props.dialect.id, options);
-    history.replaceState(null, "", "?" + new URLSearchParams([...chosen, ["ui", language.value]]));
+    history.replaceState(null, "", "?" + new URLSearchParams([...chosen, ...(options.prompt ? [["prompt", "1"]] : []), ["ui", language.value]]));
     return chosen;
 }
 function build() {
@@ -74,7 +74,11 @@ watch(language, () => {
 watch(language, update);
 build();
 
-const text = computed(() => result.value?.text || "");
+const prompt = computed(() => props.design.prompts?.[options.background ?? ""]);
+const text = computed(() => {
+    const bundle = result.value?.text || "";
+    return bundle && options.prompt && prompt.value ? withPrompt(bundle, prompt.value) : bundle;
+});
 const ready = computed(() => Boolean(text.value) && !pending.value);
 const problem = computed(() => {
     const { failure, error, entries } = result.value || {};
@@ -94,9 +98,10 @@ async function copy() {
     setTimeout(() => { copied.value = ""; }, 2500);
 }
 function save() {
+    // JSON with a prompt around it is no longer JSON.
     const link = document.createElement("a");
     link.href = URL.createObjectURL(new Blob([text.value], { type: "text/plain;charset=utf-8" }));
-    link.download = [props.dialect.id, options.background].filter(Boolean).join("-") + (options.format === "json" ? ".json" : ".txt");
+    link.download = [props.dialect.id, options.background].filter(Boolean).join("-") + (options.format === "json" && !(options.prompt && prompt.value) ? ".json" : ".txt");
     link.click();
     setTimeout(() => URL.revokeObjectURL(link.href), 1000);
 }
@@ -190,6 +195,12 @@ onBeforeUnmount(() => {
                             <Tag v-if="options.share" closable @close="options.share = ''">{{ t.share }} {{ options.share }}</Tag>
                         </div>
                     </Field>
+                    <div v-if="prompt" class="field">
+                        <div class="switches">
+                            <label><Switch v-model:checked="options.prompt" />{{ t.prompt }}</label>
+                        </div>
+                        <p v-if="options.prompt" class="help">{{ t.promptHelp }}</p>
+                    </div>
                     <Button @click="reset">{{ t.reset }}</Button>
                 </form>
 

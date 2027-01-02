@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { chooseLanguage, readOptions, writeOptions, type Settings } from "../src/options.ts";
+import { chooseLanguage, readOptions, withPrompt, writeOptions, type Settings } from "../src/options.ts";
 import type { Options } from "../src/types.ts";
 
 const settings: Settings = { backgrounds: ["ru", "uk"], background: "uk", defaults: { priority: [2, 2] } };
@@ -39,6 +39,14 @@ test("the defaults are not changed through the form", () => {
 test("a dialect without a choice of backgrounds", () => {
     const options = readOptions(new URLSearchParams("background=uk"), { backgrounds: [], background: undefined, defaults: {} });
     assert.equal(write(options), "dialect=od-UA&format=text");
+});
+
+test("the prompt belongs to the page, not to the build tool", () => {
+    assert.equal(read("").prompt, false);
+    assert.equal(read("background=ru&prompt=1").prompt, true);
+    assert.deepEqual(read("prompt=1"), { ...read(""), prompt: true });
+    assert.equal(write(read("prompt=1")), write(read("")));
+    assert.equal(withPrompt("bundle\n", { before: "task", after: "Text:" }), "task\n\nbundle\n\nText:\n");
 });
 
 test("the language of the page", () => {

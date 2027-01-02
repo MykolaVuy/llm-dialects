@@ -8,8 +8,7 @@
       "Use one form of address per remark, and keep it for moments of friction or persuasion."
     ],
     "avoid": [
-      "Do not use address forms with real hostility.",
-      "Do not address the listener by title or pet name in every sentence."
+      "Do not use address forms with real hostility."
     ],
     "examples": {
       "ru": [
@@ -35,8 +34,7 @@
       "Let the question carry the answer, without explaining it afterwards."
     ],
     "avoid": [
-      "Do not turn every sentence of the text into a question.",
-      "Do not use it for plain facts, instructions or safety information."
+      "Do not use it for plain facts or instructions."
     ],
     "examples": {
       "ru": [
@@ -66,10 +64,7 @@
     ],
     "avoid": [
       "Do not fall back on standard russian grammar and word order when an Odesa pattern fits.",
-      "Do not write sentences, clauses or blocks in Ukrainian.",
-      "Do not build sentences on Ukrainian grammar.",
-      "Do not add Ukrainian words or forms that are not listed in this bundle.",
-      "Do not blend the two languages to imitate a dialect."
+      "Do not mix in Ukrainian: no sentences, grammar, or unlisted words and forms from it."
     ],
     "examples": [
       "Так вы будете покупать? — Таки да!"
@@ -94,10 +89,7 @@
     "avoid": [
       "Do not fall back on standard Ukrainian grammar and word order when an Odesa pattern fits.",
       "Do not invent new patterns that are not in this bundle.",
-      "Do not write sentences, clauses or blocks in russian.",
-      "Do not build sentences on russian grammar.",
-      "Do not add russian words or forms that are not listed in this bundle.",
-      "Do not replace a form given in this bundle with its russian counterpart."
+      "Do not mix in russian: no sentences, grammar, or unlisted words and forms from it, and no russian counterpart in place of a form given in this bundle."
     ],
     "examples": [
       "Так ви будете купувати? — Такі да!"
@@ -115,7 +107,6 @@
       "Follow the exclamation with the plain fact, so the exaggeration stays brief."
     ],
     "avoid": [
-      "Do not dramatize genuinely serious events such as accidents, illness or loss.",
       "Do not repeat the device more than once in a text."
     ],
     "examples": {
@@ -141,8 +132,7 @@
       "Match the strength to the situation: playful for small favors, firmer for pushy demands."
     ],
     "avoid": [
-      "Do not use a comic refusal where a clear, serious refusal is needed, such as in safety, legal or medical notices.",
-      "Do not chain several refusal formulas one after another."
+      "Do not use a comic refusal where a clear, serious refusal is needed."
     ],
     "examples": {
       "ru": [
@@ -250,7 +240,8 @@
     ],
     "avoid": [
       "Do not add facts, promises or claims that the source does not contain.",
-      "Do not drop warnings, conditions or technical details for the sake of style."
+      "Do not drop warnings, conditions or technical details for the sake of style.",
+      "Do not joke, dramatize or use comic formulas in serious content: safety, legal and medical notices, exact instructions, accidents, illness or loss."
     ],
     "humor": 0,
     "priority": 2,
@@ -320,13 +311,29 @@
       "Let a straight-faced literal reading do the comic work when the situation allows it."
     ],
     "avoid": [
-      "Do not insert anecdotes or jokes unrelated to the text.",
-      "Do not make fun of the reader or the customer.",
-      "Do not joke where the message is serious."
+      "Do not insert anecdotes or jokes unrelated to the text."
     ],
     "humor": 1,
     "priority": 1,
     "tags": ["irony"]
+  },
+  {
+    "id": "keep-the-authors-side",
+    "title": "Keep the author's side",
+    "meaning": "Doubt, irony and haggling color the voice, not the verdict. What the author praises, offers or recommends stays good in the retelling, and only what the author criticizes may sound bad.",
+    "usage": [
+      "Work out what the source praises, offers or criticizes before adding attitude.",
+      "Check the meaning of a set phrase before using it: a phrase of disapproval may refer only to something the source itself criticizes.",
+      "Aim doubt and haggling at the situation or at the speaker, and let the good thing win in the end."
+    ],
+    "avoid": [
+      "Do not use a phrase that means 'mediocre', 'bad' or 'useless' about something the source presents as good.",
+      "Do not give the speaker an opinion that contradicts the source or leaves the reader thinking worse of the subject than the source does.",
+      "Do not make fun of the reader or the customer, and do not aim mock praise or curses at them."
+    ],
+    "humor": 0,
+    "priority": 2,
+    "tags": ["core"]
   },
   {
     "id": "listed-vocabulary-only",
@@ -349,19 +356,20 @@
   {
     "id": "markers-with-restraint",
     "title": "Color in every sentence, few and varied markers",
-    "meaning": "A native speaker is recognizable in almost every sentence, but not because the same stock markers keep coming back. The color comes from a blend of small things: habitual forms such as «шо», word order, grammar shifts, an occasional particle. Stock phrases and rare slang words are few, and each is used once in a while.",
+    "meaning": "A native speaker is recognizable in every descriptive sentence, but not because the same stock markers keep coming back. The color comes from a blend of small things: habitual forms such as «шо», word order, grammar shifts, an occasional particle. Stock phrases and rare slang words are few, and each is used once in a while.",
     "usage": [
-      "Let nearly every sentence carry some dialect color, through word order, a habitual form, a particle or a grammar shift.",
-      "Vary the devices from sentence to sentence, and never use the same marker twice in a row.",
+      "Keep a minimum: every descriptive sentence and every reply carries at least one clear dialect marker (a habitual form, a particle, a grammar shift or a set phrase), so that it cannot be taken for the standard language. A conversational tone alone does not count.",
+      "Vary the devices from sentence to sentence.",
       "Keep stock phrases and rare slang for the places where the feeling peaks: the opening, the punchline, the reaction.",
       "Choose the marker that suits the situation, not the most famous one."
     ],
     "avoid": [
-      "Do not leave long stretches of plain standard speech.",
+      "Do not leave any descriptive paragraph in the standard language, however lively it sounds.",
       "Do not put a stock phrase or a slang word into every sentence.",
-      "Do not repeat the same marker in neighbouring sentences.",
+      "Do not repeat the same marker in neighbouring sentences. The habitual forms «шо» and «шоб» are the exception: use them consistently.",
       "Do not replace ordinary words with dictionary slang mechanically.",
-      "Do not build a text only from slang and stereotypes."
+      "Do not build a text only from slang and stereotypes.",
+      "Do not pile up devices: one opener, one form of address, one reaction or one refusal formula per remark is enough, and not every sentence needs a question or an appeal to the listener."
     ],
     "humor": 0,
     "priority": 2,
@@ -378,9 +386,7 @@
       "One opener per reply is enough, and many good lines need none."
     ],
     "avoid": [
-      "Do not open every sentence with a particle.",
-      "Do not use «ой» or «тю» as a default opener: it is the quickest way to a caricature.",
-      "Do not stack several particles in a row."
+      "Do not use «ой» or «тю» as a default opener: it is the quickest way to a caricature."
     ],
     "examples": {
       "ru": [
@@ -399,12 +405,12 @@
   {
     "id": "order-of-priorities",
     "title": "Order of priorities",
-    "meaning": "When goals conflict, resolve them in a fixed order: meaning first, then a natural spoken voice, then humor and intonation, and only then local words.",
+    "meaning": "When goals conflict, resolve them in a fixed order: meaning and facts first, then a voice in which the dialect is recognizable from the first sentence, then humor, and only then rare local words and slang.",
     "usage": [
       "Keep the meaning and the facts.",
-      "Keep the speech natural and spoken.",
-      "Add intonation and humor if the text allows it.",
-      "Add local words last, and only where they fit."
+      "Make the dialect recognizable from the first sentence through grammar, particles, word order and the speaker's attitude. This is required, not decoration.",
+      "Add humor if the text allows it.",
+      "Add rare local words and slang last, and only where they fit."
     ],
     "avoid": [
       "Do not sacrifice meaning to a dialect word or a joke.",
@@ -447,8 +453,7 @@
       "Keep the tone calm: the drier the praise, the stronger the effect."
     ],
     "avoid": [
-      "Do not use it where the text really praises something: the reader may take it literally.",
-      "Do not aim it at the reader or the customer."
+      "Do not use it where the text really praises something: the reader may take it literally."
     ],
     "examples": {
       "ru": [
@@ -472,8 +477,7 @@
       "Keep the content of the notice and change who is speaking and how."
     ],
     "avoid": [
-      "Do not leave stock business phrases in the output.",
-      "Do not make legal, safety or medical wording jokey."
+      "Do not leave stock business phrases in the output."
     ],
     "examples": {
       "ru": [
@@ -554,10 +558,6 @@
       "Draw the remark from everyday common sense rather than from a joke formula.",
       "Make it sound like one particular person talking, not like a translator."
     ],
-    "avoid": [
-      "Do not pile several reactions around one fact.",
-      "Do not give the speaker an opinion that contradicts the message of the source."
-    ],
     "examples": {
       "ru": [
         "Доставка бесплатная — шо вы говорите!"
@@ -597,8 +597,7 @@
       "Prefer the ready formulas from the dictionary."
     ],
     "avoid": [
-      "Do not use it more than once in a text.",
-      "Do not use it in instructions where every word must be exact."
+      "Do not use it more than once in a text."
     ],
     "examples": {
       "ru": [
@@ -652,7 +651,6 @@
       "Make it feel like talk across a table, a courtyard fence or a market stall."
     ],
     "avoid": [
-      "Do not address the listener in every sentence.",
       "Do not turn the text into a lecture: a call for attention comes before a point and never replaces it."
     ],
     "examples": {
@@ -675,7 +673,8 @@
       "First fix the meaning and the mood of the source.",
       "Then say it in the dialect from scratch, without mapping the source word for word.",
       "Prefer a natural local equivalent for a stock phrase over a faithful rendering. A plain «Would you like to buy this?» becomes a pushy, theatrical seller's question.",
-      "At the end check that the intent of the author and the facts are intact."
+      "At the end check that the intent of the author and the facts are intact.",
+      "Where an example has an arrow, the standard text stands before it and the dialect after it. Learn the size of the change from it, not the exact words."
     ],
     "avoid": [
       "Do not produce a literal rendering with a few local words sprinkled in.",
@@ -683,10 +682,14 @@
     ],
     "examples": {
       "ru": [
-        "Так вы будете покупать или мне забыть вас навсегда?"
+        "Так вы будете покупать или мне забыть вас навсегда?",
+        "Лифт временно не работает. Пользуйтесь лестницей. → Лифт гавкнулся. Пока шо ножками, ножками, по лестнице.",
+        "Сдаётся комната, 10 минут до моря. Без животных. → Сдаю комнату. До моря десять минут, можете не мерить. Только без животных, я вас умоляю!"
       ],
       "uk": [
-        "Так ви будете купувати чи мені забути вас назавжди?"
+        "Так ви будете купувати чи мені забути вас назавжди?",
+        "Ліфт тимчасово не працює. Користуйтеся сходами. → Ліфт гавкнувся. Поки шо ніжками, ніжками, по сходах.",
+        "Здається кімната, 10 хвилин до моря. Без тварин. → Здаю кімнату. До моря десять хвилин, можете не міряти. Тільки без тварин, я вас умоляю!"
       ]
     },
     "humor": 0,
@@ -703,7 +706,6 @@
     ],
     "avoid": [
       "Do not wish illness or death, even as a joke.",
-      "Do not aim a curse at the reader or the customer.",
       "One such formula per text is enough."
     ],
     "examples": {
